@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-11-24T02:55:09.539665+00:00",
+  "generated_at": "2026-12-01T06:37:12.935969+00:00",
   "transcript_source_url": "https://podscripts.co/podcasts/no-such-thing-as-a-fish",
   "podcast_feed_url": "https://audioboom.com/channels/2399216.rss",
   "latest_transcript": {
-    "title": "No Such Thing As A Fish - Little Fish: Star-crossed blubber",
-    "date": "November 23, 2026",
-    "date_iso": "2026-11-23",
-    "url": "https://audioboom.com/posts/8979709",
-    "slug": "little-fish-star-crossed-blubber"
+    "title": "No Such Thing As A Fish - Little Fish: Mount Keverest",
+    "date": "November 29, 2026",
+    "date_iso": "2026-11-29",
+    "url": "https://audioboom.com/posts/8982169",
+    "slug": "little-fish-mount-keverest"
   },
   "latest_podcast_episode": {
-    "title": "Little Fish: Star-crossed blubber",
-    "published_at": "2026-11-23T00:00:00+00:00",
-    "published_date": "2026-11-23",
-    "url": "https://audioboom.com/posts/8979709",
-    "audio_url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8979709.mp3?modified=1795222166&sid=2399216&source=rss"
+    "title": "Little Fish: Mount Keverest",
+    "published_at": "2026-11-29T23:58:00+00:00",
+    "published_date": "2026-11-29",
+    "url": "https://audioboom.com/posts/8982169",
+    "audio_url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8982169.mp3?modified=1795791284&sid=2399216&source=rss"
   },
   "is_transcript_source_lagging": false,
   "lag_days": 0,
