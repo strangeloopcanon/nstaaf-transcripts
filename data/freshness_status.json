@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-01T06:37:12.935969+00:00",
+  "generated_at": "2026-12-08T05:01:31.192875+00:00",
   "transcript_source_url": "https://podscripts.co/podcasts/no-such-thing-as-a-fish",
   "podcast_feed_url": "https://audioboom.com/channels/2399216.rss",
   "latest_transcript": {
-    "title": "No Such Thing As A Fish - Little Fish: Mount Keverest",
-    "date": "November 29, 2026",
-    "date_iso": "2026-11-29",
-    "url": "https://audioboom.com/posts/8982169",
-    "slug": "little-fish-mount-keverest"
+    "title": "No Such Thing As A Fish - Little Fish: Zing City",
+    "date": "December 6, 2026",
+    "date_iso": "2026-12-06",
+    "url": "https://audioboom.com/posts/8984796",
+    "slug": "little-fish-zing-city"
   },
   "latest_podcast_episode": {
-    "title": "Little Fish: Mount Keverest",
-    "published_at": "2026-11-29T23:58:00+00:00",
-    "published_date": "2026-11-29",
-    "url": "https://audioboom.com/posts/8982169",
-    "audio_url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8982169.mp3?modified=1795791284&sid=2399216&source=rss"
+    "title": "Little Fish: Zing City",
+    "published_at": "2026-12-06T23:59:00+00:00",
+    "published_date": "2026-12-06",
+    "url": "https://audioboom.com/posts/8984796",
+    "audio_url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8984796.mp3?modified=1796386560&sid=2399216&source=rss"
   },
   "is_transcript_source_lagging": false,
   "lag_days": 0,

@@ -1,0 +1,2468 @@
+{
+  "slug": "little-fish-zing-city",
+  "title": "No Such Thing As A Fish - Little Fish: Zing City",
+  "url": "https://audioboom.com/posts/8984796",
+  "audio_url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8984796.mp3?modified=1796386560&sid=2399216&source=rss",
+  "source_type": "machine_generated_asr",
+  "transcript_source": "Faster Whisper small.en transcription from official RSS audio",
+  "quality_note": "Machine-generated transcript; may contain transcription errors.",
+  "generated_at": "2026-12-08T05:01:30.859456+00:00",
+  "episode_date": "December 6, 2026",
+  "episode_date_iso": "2026-12-06",
+  "published_at": "2026-12-06T23:59:00+00:00",
+  "asr_model": "small.en",
+  "asr_backend": "faster-whisper",
+  "segment_count": 612,
+  "word_count": 6207,
+  "segments": [
+    {
+      "timestamp": "00:00",
+      "text": "Hello, and welcome to another episode of Little Fish. My name is Andrew Hunter Murray, and"
+    },
+    {
+      "timestamp": "00:18",
+      "text": "I'm here with Dan Schreiber and James Harkin."
+    },
+    {
+      "timestamp": "00:21",
+      "text": "Andy."
+    },
+    {
+      "timestamp": "00:22",
+      "text": "Hello. And we're here to discuss your fantastic facts. They've been flooding into the inbox"
+    },
+    {
+      "timestamp": "00:25",
+      "text": "at podcastatkyoi.com. The inbox has been bulging. And now we're going to share with you some"
+    },
+    {
+      "timestamp": "00:34",
+      "text": "of those good emails."
+    },
+    {
+      "timestamp": "00:36",
+      "text": "We're going to devulge it."
+    },
+    {
+      "timestamp": "00:37",
+      "text": "We're going to devulge it. We're going to drain it. Drain the swamp."
+    },
+    {
+      "timestamp": "00:40",
+      "text": "We're going to lance it."
+    },
+    {
+      "timestamp": "00:42",
+      "text": "That's the boil."
+    },
+    {
+      "timestamp": "00:44",
+      "text": "Who's got a fax to stop this introduction?"
+    },
+    {
+      "timestamp": "00:47",
+      "text": "I'll go first."
+    },
+    {
+      "timestamp": "00:48",
+      "text": "I've got one from Aisha Hargi, who says,"
+    },
+    {
+      "timestamp": "00:51",
+      "text": "I recently found out that along with great apes,"
+    },
+    {
+      "timestamp": "00:53",
+      "text": "elephants have been shown to medicate themselves."
+    },
+    {
+      "timestamp": "00:56",
+      "text": "And I looked into this. It's amazing."
+    },
+    {
+      "timestamp": "00:59",
+      "text": "So one of the things they've been observed doing is"
+    },
+    {
+      "timestamp": "01:01",
+      "text": "whenever it looks like one of their young are sick,"
+    },
+    {
+      "timestamp": "01:04",
+      "text": "they'll go to very specific plants,"
+    },
+    {
+      "timestamp": "01:06",
+      "text": "and they'll pick the plants, and then they will almost"
+    },
+    {
+      "timestamp": "01:09",
+      "text": "most become a pharmacist, they'll mix it up."
+    },
+    {
+      "timestamp": "01:11",
+      "text": "What plants do they go to?"
+    },
+    {
+      "timestamp": "01:13",
+      "text": "Do they go to the Calpol plant?"
+    },
+    {
+      "timestamp": "01:15",
+      "text": "Yes, ibuprofen flower."
+    },
+    {
+      "timestamp": "01:18",
+      "text": "Well, that's a very good joke, of course, Dan."
+    },
+    {
+      "timestamp": "01:20",
+      "text": "But of course, aspirin is derived from plant tree bark, isn't it?"
+    },
+    {
+      "timestamp": "01:24",
+      "text": "But is ibuprofen?"
+    },
+    {
+      "timestamp": "01:25",
+      "text": "No, so that's what made it a good joke, I suppose."
+    },
+    {
+      "timestamp": "01:28",
+      "text": "Dan was taking the amusing idea that you get ibuprofen"
+    },
+    {
+      "timestamp": "01:32",
+      "text": "from a plant, which is very closely related to one"
+    },
+    {
+      "timestamp": "01:35",
+      "text": "of the main, you know."
+    },
+    {
+      "timestamp": "01:36",
+      "text": "But listen, this is amazing."
+    },
+    {
+      "timestamp": "01:38",
+      "text": "Let's stop with the hilarity, Andy. It's up to 35 different plants that they've been witnessed"
+    },
+    {
+      "timestamp": "01:43",
+      "text": "by locals of having used for various different things. And when I say they mix it up, what"
+    },
+    {
+      "timestamp": "01:47",
+      "text": "they'll do sometimes is they'll take a plant and they'll chew it up and then they'll get"
+    },
+    {
+      "timestamp": "01:51",
+      "text": "rid of like the planty bits and spit it out and then the babies will eat it. Or they'll"
+    },
+    {
+      "timestamp": "01:56",
+      "text": "even mix it in with their own milk and then they'll give it to you."
+    },
+    {
+      "timestamp": "01:59",
+      "text": "Oh, that's clever. Like when you're trying to get a dog medicine or something."
+    },
+    {
+      "timestamp": "02:02",
+      "text": "Yeah, exactly. Or a kid medicine. Yeah, yeah, yeah, yeah, yeah, yeah. Because normally"
+    },
+    {
+      "timestamp": "02:07",
+      "text": "when you say self-medicating, it's often that you're, you know, you're sort of self-medicating"
+    },
+    {
+      "timestamp": "02:11",
+      "text": "with booze or something. You're trying to forget. As we know, elephants can't do that."
+    },
+    {
+      "timestamp": "02:15",
+      "text": "So another zinger. And no, this is what's amazing is that we don't know for sure, you"
+    },
+    {
+      "timestamp": "02:22",
+      "text": "know, obviously it's early days that this has been observed. So people are saying it"
+    },
+    {
+      "timestamp": "02:26",
+      "text": "clearly looks like they're doing it, but we need to study it more. But certain doctors"
+    },
+    {
+      "timestamp": "02:29",
+      "text": "are thinking, are we going to discover new medicines, new ways of applicating diseases?"
+    },
+    {
+      "timestamp": "02:34",
+      "text": "that's, this is in the article, BBC article, but then it'll have been tested on animals"
+    },
+    {
+      "timestamp": "02:40",
+      "text": "and that will make it unethical all over again."
+    },
+    {
+      "timestamp": "02:43",
+      "text": "Are you saying that we're going to have elephants as surgeons and doctors?"
+    },
+    {
+      "timestamp": "02:47",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "02:48",
+      "text": "Oh my God."
+    },
+    {
+      "timestamp": "02:49",
+      "text": "A Baba surgeon."
+    },
+    {
+      "timestamp": "02:50",
+      "text": "Exactly."
+    },
+    {
+      "timestamp": "02:51",
+      "text": "The NHS is under huge strain."
+    },
+    {
+      "timestamp": "02:52",
+      "text": "We need more."
+    },
+    {
+      "timestamp": "02:53",
+      "text": "Baba is an elephant."
+    },
+    {
+      "timestamp": "02:54",
+      "text": "Yes."
+    },
+    {
+      "timestamp": "02:55",
+      "text": "And you'd be having maybe Baba bariatric surgery."
+    },
+    {
+      "timestamp": "02:57",
+      "text": "No, like a Baba surgeon was used to those."
+    },
+    {
+      "timestamp": "03:01",
+      "text": "That's another zinger."
+    },
+    {
+      "timestamp": "03:02",
+      "text": "It's very good."
+    },
+    {
+      "timestamp": "03:03",
+      "text": "It feels like we're in Zing City, guys."
+    },
+    {
+      "timestamp": "03:06",
+      "text": "This is sort of the stars of a line."
+    },
+    {
+      "timestamp": "03:08",
+      "text": "I feel like we need a sound effect for these Zingas, because at the moment, the sound effect"
+    },
+    {
+      "timestamp": "03:13",
+      "text": "seems to be a little bit of silence."
+    },
+    {
+      "timestamp": "03:16",
+      "text": "That's us respecting the space for where the sound effect is going to go."
+    },
+    {
+      "timestamp": "03:19",
+      "text": "Absolutely."
+    },
+    {
+      "timestamp": "03:20",
+      "text": "Let's have another fact."
+    },
+    {
+      "timestamp": "03:21",
+      "text": "Okay, so I have a fact here from Rebecca Strap, and it comes with a prop, which I have bought."
+    },
+    {
+      "timestamp": "03:28",
+      "text": "So Rebecca says there is a perfume called Somba by the Parfumery Strangers who sent notes"
+    },
+    {
+      "timestamp": "03:34",
+      "text": "are vomit, mould, nocturnal animals are called, pus, mud, sweat, champagne, or is butter,"
+    },
+    {
+      "timestamp": "03:42",
+      "text": "don't know what that is, jasmine, tuberose, don't know what that is, and rose."
+    },
+    {
+      "timestamp": "03:47",
+      "text": "And it's to evoke horror films."
+    },
+    {
+      "timestamp": "03:52",
+      "text": "And then Rebecca gives us some more of these experimental perfumes in her email, and I've"
+    },
+    {
+      "timestamp": "03:59",
+      "text": "managed to get hold of a couple of them."
+    },
+    {
+      "timestamp": "04:01",
+      "text": "So I wondered if you might like to smell them."
+    },
+    {
+      "timestamp": "04:04",
+      "text": "I mean, this is not great audio I have to say."
+    },
+    {
+      "timestamp": "04:06",
+      "text": "No, this is the next step for podcasting."
+    },
+    {
+      "timestamp": "04:08",
+      "text": "Oh, the smell realm."
+    },
+    {
+      "timestamp": "04:11",
+      "text": "Because people are videoing podcasts quite a lot, aren't they?"
+    },
+    {
+      "timestamp": "04:13",
+      "text": "But no one's really doing smell-o-vision yet."
+    },
+    {
+      "timestamp": "04:15",
+      "text": "No."
+    },
+    {
+      "timestamp": "04:16",
+      "text": "A lot of people write in saying this podcast stinks."
+    },
+    {
+      "timestamp": "04:18",
+      "text": "So..."
+    },
+    {
+      "timestamp": "04:19",
+      "text": "Of what?"
+    },
+    {
+      "timestamp": "04:20",
+      "text": "let's find out animal what was it animal excrement i didn't say that i said nocturnal animals"
+    },
+    {
+      "timestamp": "04:27",
+      "text": "accord yes i think we could read between those lines um so i got two here they the label says"
+    },
+    {
+      "timestamp": "04:33",
+      "text": "what they are so don't read the label okay whoa but what does it smells like absolute horror well"
+    },
+    {
+      "timestamp": "04:38",
+      "text": "it is it's commercially available this is something i bought um from a company called spiritica"
+    },
+    {
+      "timestamp": "04:44",
+      "text": "Oh, mine actually smells quite nice. It's quite linksy, quite fruity, but there's a chemical"
+    },
+    {
+      "timestamp": "04:52",
+      "text": "tang in there."
+    },
+    {
+      "timestamp": "04:53",
+      "text": "Okay, Andy, so why don't you read what the name of yours is?"
+    },
+    {
+      "timestamp": "04:57",
+      "text": "Spyritica jeffrey."
+    },
+    {
+      "timestamp": "04:58",
+      "text": "Okay."
+    },
+    {
+      "timestamp": "04:59",
+      "text": "It's not that jeffrey, is it? Only a couple of jeffrey's have sprung to mind, but neither"
+    },
+    {
+      "timestamp": "05:04",
+      "text": "of them I want to smell like."
+    },
+    {
+      "timestamp": "05:05",
+      "text": "Okay, Dan, any ideas which jeffrey it might be?"
+    },
+    {
+      "timestamp": "05:08",
+      "text": "Archer?"
+    },
+    {
+      "timestamp": "05:09",
+      "text": "It's amazing when jeffrey archer is the less bad jeffrey that you're thinking of."
+    },
+    {
+      "timestamp": "05:13",
+      "text": "My first thought was Jeffrey from Rainbow."
+    },
+    {
+      "timestamp": "05:16",
+      "text": "That's much nicer."
+    },
+    {
+      "timestamp": "05:17",
+      "text": "The giraffe from Toys R Us."
+    },
+    {
+      "timestamp": "05:19",
+      "text": "Oh, yeah, it's neither of those. Go for the bad ones, Andy."
+    },
+    {
+      "timestamp": "05:22",
+      "text": "I can't think of any other Jeffrey from Epstein. I'm really sorry."
+    },
+    {
+      "timestamp": "05:25",
+      "text": "It's not Epstein. It's Jeffrey Dahmer, the serial killer."
+    },
+    {
+      "timestamp": "05:30",
+      "text": "Oh, God."
+    },
+    {
+      "timestamp": "05:31",
+      "text": "This is..."
+    },
+    {
+      "timestamp": "05:33",
+      "text": "Why have you made me smell that? That's pretty personal. He's in my nose."
+    },
+    {
+      "timestamp": "05:36",
+      "text": "Why? What is it?"
+    },
+    {
+      "timestamp": "05:37",
+      "text": "It doesn't smell of him. It's supposed to... It's a horror sense,"
+    },
+    {
+      "timestamp": "05:40",
+      "text": "So it's supposed to evoke the kind of horrible things that Jeffrey Dana did."
+    },
+    {
+      "timestamp": "05:45",
+      "text": "Dan, do you want to smell yours?"
+    },
+    {
+      "timestamp": "05:46",
+      "text": "I sprayed this down my pants."
+    },
+    {
+      "timestamp": "05:49",
+      "text": "Okay, my one smells a bit more toilet-y,"
+    },
+    {
+      "timestamp": "05:51",
+      "text": "like something that you would have as an air freshener on the inside of your toilet."
+    },
+    {
+      "timestamp": "05:56",
+      "text": "I'm going to say that."
+    },
+    {
+      "timestamp": "05:57",
+      "text": "Toilet duck."
+    },
+    {
+      "timestamp": "05:57",
+      "text": "Toilet duck, yeah."
+    },
+    {
+      "timestamp": "05:59",
+      "text": "It's not that."
+    },
+    {
+      "timestamp": "06:00",
+      "text": "Can you read the label?"
+    },
+    {
+      "timestamp": "06:02",
+      "text": "Spiritica Leonardo DiCaprio."
+    },
+    {
+      "timestamp": "06:08",
+      "text": "Is Leonardo DiCaprio?"
+    },
+    {
+      "timestamp": "06:09",
+      "text": "Yeah, it's Leonardo DiCaprio."
+    },
+    {
+      "timestamp": "06:10",
+      "text": "No, you're not going to get this. It's Leonardo Cianciulli, who was the first Italian serial"
+    },
+    {
+      "timestamp": "06:16",
+      "text": "killer, also known as the soap maker of Correggio. It's just, you know, so we're not being sexist"
+    },
+    {
+      "timestamp": "06:23",
+      "text": "on this podcast. We've got lady serial killers and male serial killers."
+    },
+    {
+      "timestamp": "06:27",
+      "text": "Well, I guess the fact that Rebecca is saying in her email is that there is this new trend"
+    },
+    {
+      "timestamp": "06:32",
+      "text": "of sort of perfumes that are supposed to evoke sort of horror and terrible things."
+    },
+    {
+      "timestamp": "06:38",
+      "text": "So do you spray it on yourself as you're about to watch a movie about Leonardo,"
+    },
+    {
+      "timestamp": "06:42",
+      "text": "the soap manufacturing serial killer, or?"
+    },
+    {
+      "timestamp": "06:44",
+      "text": "It's hard to say what market they're aiming for, I must say, Dan."
+    },
+    {
+      "timestamp": "06:48",
+      "text": "I'm going to say possibly weirdos, but maybe not."
+    },
+    {
+      "timestamp": "06:51",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "06:52",
+      "text": "I don't know."
+    },
+    {
+      "timestamp": "06:53",
+      "text": "I mean, I will say it's a nice smell."
+    },
+    {
+      "timestamp": "06:54",
+      "text": "They're not bad smells."
+    },
+    {
+      "timestamp": "06:55",
+      "text": "No, yeah, they're nice smells."
+    },
+    {
+      "timestamp": "06:56",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "06:57",
+      "text": "You know, I'd wear that if I didn't know that I was associating myself with a serial killer."
+    },
+    {
+      "timestamp": "07:01",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "07:01",
+      "text": "I'll wear it anyway."
+    },
+    {
+      "timestamp": "07:03",
+      "text": "Yeah, you don't need to tell everyone."
+    },
+    {
+      "timestamp": "07:05",
+      "text": "No, that could be your little secret."
+    },
+    {
+      "timestamp": "07:06",
+      "text": "What if someone just comes up to you on the tube and says, wow, it's not nice."
+    },
+    {
+      "timestamp": "07:13",
+      "text": "What's that?"
+    },
+    {
+      "timestamp": "07:13",
+      "text": "What are you wearing?"
+    },
+    {
+      "timestamp": "07:14",
+      "text": "And you got to get a quiz."
+    },
+    {
+      "timestamp": "07:15",
+      "text": "It's a Jeffery."
+    },
+    {
+      "timestamp": "07:19",
+      "text": "All right."
+    },
+    {
+      "timestamp": "07:19",
+      "text": "Can I give you guys a fact?"
+    },
+    {
+      "timestamp": "07:20",
+      "text": "Yes, please."
+    },
+    {
+      "timestamp": "07:21",
+      "text": "This is from Tony Gordon."
+    },
+    {
+      "timestamp": "07:23",
+      "text": "Tony writes, I was listening to a past episode where you talked"
+    },
+    {
+      "timestamp": "07:25",
+      "text": "about Boston's syrup flood."
+    },
+    {
+      "timestamp": "07:28",
+      "text": "Oh, they usually call that the molasses flood."
+    },
+    {
+      "timestamp": "07:30",
+      "text": "Exactly."
+    },
+    {
+      "timestamp": "07:31",
+      "text": "And that was ages ago."
+    },
+    {
+      "timestamp": "07:32",
+      "text": "It wasn't a hundred years ago or so."
+    },
+    {
+      "timestamp": "07:33",
+      "text": "Oh yeah."
+    },
+    {
+      "timestamp": "07:34",
+      "text": "Well, Tony writes, well, did you know hearing"
+    },
+    {
+      "timestamp": "07:36",
+      "text": "In Wisconsin, we had a strange flood as well, in 1991."
+    },
+    {
+      "timestamp": "07:41",
+      "text": "Oh, can I guess, Wisconsin, Derry State?"
+    },
+    {
+      "timestamp": "07:44",
+      "text": "Ding, ding, ding."
+    },
+    {
+      "timestamp": "07:46",
+      "text": "We're going to need to differentiate between the zinger buzzer and the dinger buzzer, because"
+    },
+    {
+      "timestamp": "07:51",
+      "text": "you've got it."
+    },
+    {
+      "timestamp": "07:52",
+      "text": "Some kind of dairy, though."
+    },
+    {
+      "timestamp": "07:53",
+      "text": "I don't know which one."
+    },
+    {
+      "timestamp": "07:54",
+      "text": "Ooh, and let's play round two."
+    },
+    {
+      "timestamp": "07:56",
+      "text": "So James, you've proceeded to round two."
+    },
+    {
+      "timestamp": "07:58",
+      "text": "Dan, I'm so sorry you're out of the game this morning."
+    },
+    {
+      "timestamp": "08:01",
+      "text": "Lovely being here."
+    },
+    {
+      "timestamp": "08:02",
+      "text": "Terry, you walk away with a bunch of serial killer perfume."
+    },
+    {
+      "timestamp": "08:08",
+      "text": "Let's say yoghurt."
+    },
+    {
+      "timestamp": "08:10",
+      "text": "No, I'm afraid not."
+    },
+    {
+      "timestamp": "08:12",
+      "text": "Milk."
+    },
+    {
+      "timestamp": "08:13",
+      "text": "I'm afraid you only get one guest one."
+    },
+    {
+      "timestamp": "08:14",
+      "text": "No, you're out as well."
+    },
+    {
+      "timestamp": "08:15",
+      "text": "Yeah, this is Enya's dream quiz show."
+    },
+    {
+      "timestamp": "08:18",
+      "text": "All contestants are gone right at the beginning,"
+    },
+    {
+      "timestamp": "08:20",
+      "text": "and it's just a monologue."
+    },
+    {
+      "timestamp": "08:22",
+      "text": "And I take over the grand prize every week."
+    },
+    {
+      "timestamp": "08:25",
+      "text": "This is about the great butter flood in Madison, Wisconsin in 1991."
+    },
+    {
+      "timestamp": "08:30",
+      "text": "We were all alive for this."
+    },
+    {
+      "timestamp": "08:31",
+      "text": "Wow."
+    },
+    {
+      "timestamp": "08:32",
+      "text": "There was a fire at a cold storage warehouse."
+    },
+    {
+      "timestamp": "08:34",
+      "text": "It caused 15 million pounds of butter to melt."
+    },
+    {
+      "timestamp": "08:39",
+      "text": "There was a river of flaming butter in Wisconsin."
+    },
+    {
+      "timestamp": "08:42",
+      "text": "It's just incredible."
+    },
+    {
+      "timestamp": "08:43",
+      "text": "And Tony sends a couple of other details."
+    },
+    {
+      "timestamp": "08:46",
+      "text": "It burned for eight days."
+    },
+    {
+      "timestamp": "08:47",
+      "text": "Wow."
+    },
+    {
+      "timestamp": "08:48",
+      "text": "So it's really hard to put out butter flame."
+    },
+    {
+      "timestamp": "08:51",
+      "text": "I think so."
+    },
+    {
+      "timestamp": "08:52",
+      "text": "Well, extinguish it that you use because we've just done fire training in the office."
+    },
+    {
+      "timestamp": "08:57",
+      "text": "It didn't come up."
+    },
+    {
+      "timestamp": "08:58",
+      "text": "I think you do use normal water, but it's hard because it's flowing around and getting"
+    },
+    {
+      "timestamp": "09:03",
+      "text": "into places and it can, you know, the fire can flow."
+    },
+    {
+      "timestamp": "09:06",
+      "text": "It's a nightmare."
+    },
+    {
+      "timestamp": "09:08",
+      "text": "No one was killed or seriously injured, thankfully."
+    },
+    {
+      "timestamp": "09:10",
+      "text": "But I look this up, it was basically after a forklift truck had a battery fire."
+    },
+    {
+      "timestamp": "09:15",
+      "text": "And Fire Chief Stephen Davis was in the middle of fighting the fire, stepped off a loading"
+    },
+    {
+      "timestamp": "09:21",
+      "text": "dock, you know, it's a couple of days into this operation, only to find it was actually"
+    },
+    {
+      "timestamp": "09:25",
+      "text": "chest-deep melted butter he'd stepped into. He said, I had butter in places a guy shouldn't"
+    },
+    {
+      "timestamp": "09:32",
+      "text": "have butter by the end of that night. Oh, that's almost all places."
+    },
+    {
+      "timestamp": "09:35",
+      "text": "That's literally everywhere except your mouth. A little bit on the end of the fingers for me,"
+    },
+    {
+      "timestamp": "09:39",
+      "text": "and then everywhere else is off limits. But he said, I find this incredible. Even 30 years later,"
+    },
+    {
+      "timestamp": "09:48",
+      "text": "if there's a hot summer's day, the local fire station which dealt with it still smells of"
+    },
+    {
+      "timestamp": "09:52",
+      "text": "of butter. It got so deep. That's good. That's amazing. It just sounds incredible. I do read"
+    },
+    {
+      "timestamp": "10:01",
+      "text": "about a whiskey flood in Dublin that happened probably a similar time to the molasses one."
+    },
+    {
+      "timestamp": "10:09",
+      "text": "I think it was like the start of the 20th century and the factoid that you always see and I've"
+    },
+    {
+      "timestamp": "10:15",
+      "text": "looked into it really deeply and it's really hard to find out whether it's true or not but"
+    },
+    {
+      "timestamp": "10:19",
+      "text": "the factoid is that more people died of alcohol poisoning by going out and sort of getting"
+    },
+    {
+      "timestamp": "10:25",
+      "text": "loads of whiskey and drinking it than actually died in the explosion and all that same thing"
+    },
+    {
+      "timestamp": "10:32",
+      "text": "happened in Wisconsin. A lot of people just died eventually of high cholesterol. I got"
+    },
+    {
+      "timestamp": "10:41",
+      "text": "another fact here. This has been sent in by Connor who says we play a bit of darts here."
+    },
+    {
+      "timestamp": "10:46",
+      "text": "love darts, James. I wonder if you know these, because he says, during a game we got talking"
+    },
+    {
+      "timestamp": "10:49",
+      "text": "to about its origins and history. Here's a couple of random facts we found out. The dartboard"
+    },
+    {
+      "timestamp": "10:54",
+      "text": "manufacturer, Nodor, they got its name from the phrase, no odor. So it's the opposite"
+    },
+    {
+      "timestamp": "11:02",
+      "text": "of what your fact was, James."
+    },
+    {
+      "timestamp": "11:03",
+      "text": "It's opposite of what this room is at the moment."
+    },
+    {
+      "timestamp": "11:06",
+      "text": "I'm really drowning in my serial killer perfume, by the way. So I looked into this company,"
+    },
+    {
+      "timestamp": "11:10",
+      "text": "Nodor, and they are one of the world's biggest dart equipment manufacturers. They've sold 40"
+    },
+    {
+      "timestamp": "11:15",
+      "text": "million dart boards, more than 60 countries worldwide, but here's the interesting thing."
+    },
+    {
+      "timestamp": "11:20",
+      "text": "Every single dart that they have is checked and weighed by hand."
+    },
+    {
+      "timestamp": "11:23",
+      "text": "They guarantee that the darts that you get in each set weigh the same within 0.01 grams"
+    },
+    {
+      "timestamp": "11:28",
+      "text": "of each other."
+    },
+    {
+      "timestamp": "11:29",
+      "text": "Now, some of the biggest players out there go directly to the dart factory, and they have"
+    },
+    {
+      "timestamp": "11:36",
+      "text": "their specific darts, twitched and moved around, and the grips change to within like"
+    },
+    {
+      "timestamp": "11:42",
+      "text": "millimeters so that they can get it perfect."
+    },
+    {
+      "timestamp": "11:44",
+      "text": "So Peter Wright and Gezi Price, are those names that make any sense to you?"
+    },
+    {
+      "timestamp": "11:47",
+      "text": "Oh yeah, they've both been world champion I think."
+    },
+    {
+      "timestamp": "11:49",
+      "text": "Mervyn King, they all go to the factory floor and they have the engineers come and they"
+    },
+    {
+      "timestamp": "11:54",
+      "text": "throw darts all day long."
+    },
+    {
+      "timestamp": "11:57",
+      "text": "One guy was there for 12 hours throwing his set of darts while they tweaked and tweaked"
+    },
+    {
+      "timestamp": "12:01",
+      "text": "and made it the perfect thing that you could have."
+    },
+    {
+      "timestamp": "12:03",
+      "text": "Yeah, it is really important, I think."
+    },
+    {
+      "timestamp": "12:05",
+      "text": "If you give a darts player a set of darts that they're not used to, they will struggle"
+    },
+    {
+      "timestamp": "12:10",
+      "text": "a little bit to start off with."
+    },
+    {
+      "timestamp": "12:12",
+      "text": "And also, when you watch darts, the players come on and they give you the statistics,"
+    },
+    {
+      "timestamp": "12:16",
+      "text": "they're like the age and the world ranking, and then they say how heavy their darts are."
+    },
+    {
+      "timestamp": "12:20",
+      "text": "Really?"
+    },
+    {
+      "timestamp": "12:21",
+      "text": "That's true."
+    },
+    {
+      "timestamp": "12:22",
+      "text": "They'd be like, gazzy price, 21 grams or something like that."
+    },
+    {
+      "timestamp": "12:26",
+      "text": "And is it very impressive if they came up with a really heavy dart, like, what can you"
+    },
+    {
+      "timestamp": "12:30",
+      "text": "bench dart-wise?"
+    },
+    {
+      "timestamp": "12:31",
+      "text": "And are they like different weight classes, like in boxing as a result?"
+    },
+    {
+      "timestamp": "12:34",
+      "text": "You know what?"
+    },
+    {
+      "timestamp": "12:35",
+      "text": "I don't know."
+    },
+    {
+      "timestamp": "12:36",
+      "text": "And I suppose it's for the purists."
+    },
+    {
+      "timestamp": "12:39",
+      "text": "Maybe you watch that and you think, oh my God, he's a 24 gram guide."
+    },
+    {
+      "timestamp": "12:42",
+      "text": "like to the normal person, even a quite an enthusiast like me, it doesn't really mean"
+    },
+    {
+      "timestamp": "12:46",
+      "text": "anything."
+    },
+    {
+      "timestamp": "12:47",
+      "text": "Just looks like you, this guy weighs 24 grams, no he doesn't, he's a big guy."
+    },
+    {
+      "timestamp": "12:51",
+      "text": "James, has anyone, I'm just spitballing here, has anyone ever tried to win at the darts by"
+    },
+    {
+      "timestamp": "12:57",
+      "text": "making a dart that was not heavier but so long that you're closer to the board?"
+    },
+    {
+      "timestamp": "13:02",
+      "text": "Good question."
+    },
+    {
+      "timestamp": "13:03",
+      "text": "Well, I think there are rules about how long your darts can be."
+    },
+    {
+      "timestamp": "13:07",
+      "text": "OK, so if I turn up with my javelin, which I've clumsily glued some feathers onto,"
+    },
+    {
+      "timestamp": "13:11",
+      "text": "but I just sort of poke it like a snooker rest."
+    },
+    {
+      "timestamp": "13:14",
+      "text": "I think you'd struggle, I'll be honest."
+    },
+    {
+      "timestamp": "13:16",
+      "text": "Because if it has to be thin enough to get into those little treble 20s,"
+    },
+    {
+      "timestamp": "13:20",
+      "text": "then I think there's going to be too much wobble on that."
+    },
+    {
+      "timestamp": "13:23",
+      "text": "Oh, no, sorry, I didn't explain."
+    },
+    {
+      "timestamp": "13:25",
+      "text": "My idea is for a javelin which obliterates the board."
+    },
+    {
+      "timestamp": "13:28",
+      "text": "So I get all the points."
+    },
+    {
+      "timestamp": "13:32",
+      "text": "Yeah, that's clever."
+    },
+    {
+      "timestamp": "13:33",
+      "text": "So the thing is, I mean, you need to get to 501. If you get all the points, you bust."
+    },
+    {
+      "timestamp": "13:40",
+      "text": "And so you don't get anything."
+    },
+    {
+      "timestamp": "13:41",
+      "text": "Well, everything on the board adds up to more than 501."
+    },
+    {
+      "timestamp": "13:43",
+      "text": "I reckon."
+    },
+    {
+      "timestamp": "13:44",
+      "text": "I'm starting to see the problem with my plan."
+    },
+    {
+      "timestamp": "13:47",
+      "text": "But there is a thing like, for instance, when Luke Littler came in, and I think Luke Humphries,"
+    },
+    {
+      "timestamp": "13:52",
+      "text": "maybe, they have slightly longer points on the darts. And what that meant is that there's"
+    },
+    {
+      "timestamp": "13:57",
+      "text": "more space in the small darts."
+    },
+    {
+      "timestamp": "13:59",
+      "text": "Because that distance is greater. Yeah, that's interesting."
+    },
+    {
+      "timestamp": "14:02",
+      "text": "out that's good and also a lot of people who watch like modern darts and then used to watch old darts"
+    },
+    {
+      "timestamp": "14:08",
+      "text": "they complained because on the old dart boards the wires used to be thicker so used to be more"
+    },
+    {
+      "timestamp": "14:13",
+      "text": "difficult together small segments yes gosh people have a lot of fun at the darts don't they"
+    },
+    {
+      "timestamp": "14:19",
+      "text": "it's weird because when you look at it it looks like they're all getting pissed and they're"
+    },
+    {
+      "timestamp": "14:22",
+      "text": "in fancy dress and stuff but actually this is what they're talking about"
+    },
+    {
+      "timestamp": "14:25",
+      "text": "Okay, here's one more from me. This is from Ethan Treks and this is basically Ethan collects"
+    },
+    {
+      "timestamp": "14:39",
+      "text": "recipes and he's got loads of them on a website called don'tcookthat.com and he's sent us"
+    },
+    {
+      "timestamp": "14:46",
+      "text": "some examples which I think are quite amusing. So I would like to read them to you from"
+    },
+    {
+      "timestamp": "14:51",
+      "text": "a book called Buckeye Cookery from 1880. It's a recipe entitled To Catch Wild Ducks or Geese"
+    },
+    {
+      "timestamp": "14:58",
+      "text": "alive and it reads in full, soak wheat in strong alcohol and scatter where they are in the habit"
+    },
+    {
+      "timestamp": "15:05",
+      "text": "of feeding and take them while they are drunk."
+    },
+    {
+      "timestamp": "15:07",
+      "text": "Oh wow."
+    },
+    {
+      "timestamp": "15:08",
+      "text": "That's the recipe."
+    },
+    {
+      "timestamp": "15:09",
+      "text": "Right."
+    },
+    {
+      "timestamp": "15:10",
+      "text": "And then it's kind of pre-marinated."
+    },
+    {
+      "timestamp": "15:13",
+      "text": "I guess."
+    },
+    {
+      "timestamp": "15:14",
+      "text": "Do you know what I mean?"
+    },
+    {
+      "timestamp": "15:15",
+      "text": "Like it's, that'll be, it'll be sous-sized with delicious whiskey."
+    },
+    {
+      "timestamp": "15:18",
+      "text": "I mean, I'm, I'm, we've just had stir up Sunday, haven't we, for the Christmas cake."
+    },
+    {
+      "timestamp": "15:21",
+      "text": "So."
+    },
+    {
+      "timestamp": "15:22",
+      "text": "Have we?"
+    },
+    {
+      "timestamp": "15:23",
+      "text": "Well, I have."
+    },
+    {
+      "timestamp": "15:24",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "15:25",
+      "text": "I don't know what that is actually."
+    },
+    {
+      "timestamp": "15:26",
+      "text": "Oh, it's the sort of traditional Sunday before Christmas where you make the Christmas"
+    },
+    {
+      "timestamp": "15:27",
+      "text": "And then for the period of the next seven or eight weeks, you feed it with more alcohol."
+    },
+    {
+      "timestamp": "15:30",
+      "text": "Oh, until by Christmas time, it's incredibly rich and boozy."
+    },
+    {
+      "timestamp": "15:34",
+      "text": "Right."
+    },
+    {
+      "timestamp": "15:34",
+      "text": "So that's what I've been doing and I'm now feeding my cake every week."
+    },
+    {
+      "timestamp": "15:37",
+      "text": "Are you?"
+    },
+    {
+      "timestamp": "15:38",
+      "text": "Sorry, I'll give it a bit of a personal anecdote."
+    },
+    {
+      "timestamp": "15:41",
+      "text": "Cut this out, cut this out."
+    },
+    {
+      "timestamp": "15:43",
+      "text": "All it reminds me of is that person who fed their toilet dog food during the winter."
+    },
+    {
+      "timestamp": "15:48",
+      "text": "Oh yeah, what?"
+    },
+    {
+      "timestamp": "15:49",
+      "text": "Do you remember?"
+    },
+    {
+      "timestamp": "15:50",
+      "text": "Okay James, I'm not the best cook in the world,"
+    },
+    {
+      "timestamp": "15:52",
+      "text": "but I think preparing my Christmas cake to dog food"
+    },
+    {
+      "timestamp": "15:55",
+      "text": "and my cooking to the toilet is bad. I haven't tasted it so what do I know?"
+    },
+    {
+      "timestamp": "16:00",
+      "text": "It's because I've never had Europe for Christmas."
+    },
+    {
+      "timestamp": "16:02",
+      "text": "Probably because of my abrupt rude things I say all the time."
+    },
+    {
+      "timestamp": "16:08",
+      "text": "James and his comparisons, they're just so weird."
+    },
+    {
+      "timestamp": "16:14",
+      "text": "Sitting down with my extended family,"
+    },
+    {
+      "timestamp": "16:16",
+      "text": "this reminds me of when I was throwing that dog food into that toilet."
+    },
+    {
+      "timestamp": "16:19",
+      "text": "Okay, here's another one from Castle's New Dixie of Cookery, 1912."
+    },
+    {
+      "timestamp": "16:29",
+      "text": "They make her syllabub by mixing sherry brandy and cream in a bowl."
+    },
+    {
+      "timestamp": "16:34",
+      "text": "So far, so normal."
+    },
+    {
+      "timestamp": "16:35",
+      "text": "And then it says, take it to the dairy maid and let her milk the cow into the bowl until"
+    },
+    {
+      "timestamp": "16:40",
+      "text": "this is quite full."
+    },
+    {
+      "timestamp": "16:42",
+      "text": "Okay."
+    },
+    {
+      "timestamp": "16:43",
+      "text": "RFK Junior."
+    },
+    {
+      "timestamp": "16:44",
+      "text": "That's a raw milk joke."
+    },
+    {
+      "timestamp": "16:45",
+      "text": "Oh, okay."
+    },
+    {
+      "timestamp": "16:46",
+      "text": "Okay."
+    },
+    {
+      "timestamp": "16:47",
+      "text": "I believe he likes that."
+    },
+    {
+      "timestamp": "16:48",
+      "text": "Does he?"
+    },
+    {
+      "timestamp": "16:49",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "16:50",
+      "text": "It's wonderful."
+    },
+    {
+      "timestamp": "16:51",
+      "text": "No."
+    },
+    {
+      "timestamp": "16:52",
+      "text": "It tastes different."
+    },
+    {
+      "timestamp": "16:53",
+      "text": "You get it at farms."
+    },
+    {
+      "timestamp": "16:54",
+      "text": "It tastes so different."
+    },
+    {
+      "timestamp": "16:55",
+      "text": "And is it sort of direct udder?"
+    },
+    {
+      "timestamp": "16:56",
+      "text": "No."
+    },
+    {
+      "timestamp": "16:57",
+      "text": "Not straight udder to mouth."
+    },
+    {
+      "timestamp": "16:58",
+      "text": "Okay."
+    },
+    {
+      "timestamp": "16:59",
+      "text": "No, no."
+    },
+    {
+      "timestamp": "17:00",
+      "text": "You had to pay extra for that."
+    },
+    {
+      "timestamp": "17:02",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "17:03",
+      "text": "They only have raw milk in Margate."
+    },
+    {
+      "timestamp": "17:09",
+      "text": "Here's one more from Ethan."
+    },
+    {
+      "timestamp": "17:11",
+      "text": "The American Soda Book of Receipts and Suggestions from 1905 says, several large dispensers through"
+    },
+    {
+      "timestamp": "17:17",
+      "text": "the west have introduced the novelty of boiling eggs at the soda fountain to order."
+    },
+    {
+      "timestamp": "17:24",
+      "text": "That sounds quite cool you go for your soda because it used to be they would have these"
+    },
+    {
+      "timestamp": "17:29",
+      "text": "soda joints where you would get like cocktails of soft drinks wouldn't you?"
+    },
+    {
+      "timestamp": "17:32",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "17:33",
+      "text": "But at the same time you get an egg on the side."
+    },
+    {
+      "timestamp": "17:35",
+      "text": "A little boiled egg, I'd rather like that."
+    },
+    {
+      "timestamp": "17:37",
+      "text": "It's quite fine."
+    },
+    {
+      "timestamp": "17:38",
+      "text": "Boiled in the Pepsi or the Seven Apple."
+    },
+    {
+      "timestamp": "17:40",
+      "text": "It seems that way, yeah."
+    },
+    {
+      "timestamp": "17:41",
+      "text": "I don't know."
+    },
+    {
+      "timestamp": "17:42",
+      "text": "Albert Einstein once said that his greatest ever discovery was when he boiled his eggs in his soup"
+    },
+    {
+      "timestamp": "17:48",
+      "text": "so he only had to use one pan. That is very clever. That is very clever. What soup is he"
+    },
+    {
+      "timestamp": "17:54",
+      "text": "eating a boiled egg with? Do you ever have a meal where you have a boiled egg with soup?"
+    },
+    {
+      "timestamp": "17:58",
+      "text": "Well you'd... It's possible. You might have egg and crust sandwiches on the side."
+    },
+    {
+      "timestamp": "18:02",
+      "text": "That's true. Or you might be making two meals. Someone's having soup, you have any eggs? Yeah,"
+    },
+    {
+      "timestamp": "18:06",
+      "text": "poach an egg into your soup at just the right moment and then serve it up with the eggs"
+    },
+    {
+      "timestamp": "18:10",
+      "text": "Bobbing around in it. That'd be quite nice. Cool. This is another reason why no one comes"
+    },
+    {
+      "timestamp": "18:15",
+      "text": "around for Christmas anymore. Okay, now it's time to dish out some of our headline facts"
+    },
+    {
+      "timestamp": "18:22",
+      "text": "from over the years to you, because if you join Club Fish, our exclusive private members club,"
+    },
+    {
+      "timestamp": "18:29",
+      "text": "which you can get to by going to patreon.com slash clubfish, if you join the friend of the podcast"
+    },
+    {
+      "timestamp": "18:35",
+      "text": "tier, you'll get one of our facts dedicated to you forever. You'll become a custodian."
+    },
+    {
+      "timestamp": "18:39",
+      "text": "And so let's dish out some of those now. Who's got one to start?"
+    },
+    {
+      "timestamp": "18:43",
+      "text": "I'll start. This one is now under the custodianship of Miss Grunge Love."
+    },
+    {
+      "timestamp": "18:49",
+      "text": "And Miss, your facts now is that 85 million years before butterflies existed,"
+    },
+    {
+      "timestamp": "18:55",
+      "text": "there was another animal that looked and acted exactly the same as butterflies."
+    },
+    {
+      "timestamp": "19:01",
+      "text": "That's wild. I remember that."
+    },
+    {
+      "timestamp": "19:03",
+      "text": "Yeah. And this is all about convergent evolution, I suppose."
+    },
+    {
+      "timestamp": "19:07",
+      "text": "There was a niche, something filled it, filled it in the same way that a butterfly does,"
+    },
+    {
+      "timestamp": "19:11",
+      "text": "and then that thing died out."
+    },
+    {
+      "timestamp": "19:13",
+      "text": "It floated like a butterfly, but did it sting like a bee?"
+    },
+    {
+      "timestamp": "19:16",
+      "text": "I believe not."
+    },
+    {
+      "timestamp": "19:17",
+      "text": "Right."
+    },
+    {
+      "timestamp": "19:18",
+      "text": "Because it acted the same as butterflies, but did not act like bees at all."
+    },
+    {
+      "timestamp": "19:24",
+      "text": "Yeah, that's amazing."
+    },
+    {
+      "timestamp": "19:25",
+      "text": "That is pretty good."
+    },
+    {
+      "timestamp": "19:26",
+      "text": "I love those facts so much."
+    },
+    {
+      "timestamp": "19:28",
+      "text": "Here's one for David De Yong."
+    },
+    {
+      "timestamp": "19:30",
+      "text": "Your fact is the Long Quan Buddhist temple in China has a monk called"
+    },
+    {
+      "timestamp": "19:34",
+      "text": "robot stupid worthy monk. I'd love to know if old robo-stubo-workie is still going, you know."
+    },
+    {
+      "timestamp": "19:42",
+      "text": "That was that period where they were sort of trying to use robots to answer FAQs for anyone"
+    },
+    {
+      "timestamp": "19:46",
+      "text": "that was coming into the temples, and they didn't have enough monks handy."
+    },
+    {
+      "timestamp": "19:50",
+      "text": "It's like an early chatbot, I suppose."
+    },
+    {
+      "timestamp": "19:52",
+      "text": "Yeah, exactly."
+    },
+    {
+      "timestamp": "19:52",
+      "text": "But it was a weird name, wasn't it? I think a weird translation."
+    },
+    {
+      "timestamp": "19:56",
+      "text": "It must have been, yeah."
+    },
+    {
+      "timestamp": "19:58",
+      "text": "And yeah, we talked about a lot of different monks and stuff. I read something recently"
+    },
+    {
+      "timestamp": "20:03",
+      "text": "about a convenience store in China, which is halfway up a cliff. So you have to climb"
+    },
+    {
+      "timestamp": "20:10",
+      "text": "up a vertical cliff for about an hour and a half to get to this convenience store."
+    },
+    {
+      "timestamp": "20:14",
+      "text": "No, that's not. Inconvenience store."
+    },
+    {
+      "timestamp": "20:18",
+      "text": "Well, quite. That's like it."
+    },
+    {
+      "timestamp": "20:20",
+      "text": "Ding, ding."
+    },
+    {
+      "timestamp": "20:21",
+      "text": "I think a lot of the articles that I read about it used that exact same."
+    },
+    {
+      "timestamp": "20:25",
+      "text": "Yeah. Well, there you go."
+    },
+    {
+      "timestamp": "20:26",
+      "text": "Oh, you'd feel silly, wouldn't you? When you got halfway down, you realized you'd"
+    },
+    {
+      "timestamp": "20:30",
+      "text": "You'd left the milk on your tail, on the tail shop."
+    },
+    {
+      "timestamp": "20:33",
+      "text": "You'd left something there."
+    },
+    {
+      "timestamp": "20:34",
+      "text": "That's amazing."
+    },
+    {
+      "timestamp": "20:35",
+      "text": "And just quick correction."
+    },
+    {
+      "timestamp": "20:36",
+      "text": "That one's a zing."
+    },
+    {
+      "timestamp": "20:37",
+      "text": "We've already established there's a ding separate to the zing."
+    },
+    {
+      "timestamp": "20:40",
+      "text": "Oh, I'm so sorry."
+    },
+    {
+      "timestamp": "20:41",
+      "text": "You're mixing your sounds up."
+    },
+    {
+      "timestamp": "20:42",
+      "text": "What's the ding for?"
+    },
+    {
+      "timestamp": "20:43",
+      "text": "You did a ding, ding, ding."
+    },
+    {
+      "timestamp": "20:44",
+      "text": "If you get something right in a quiz."
+    },
+    {
+      "timestamp": "20:47",
+      "text": "Yeah, sorry."
+    },
+    {
+      "timestamp": "20:48",
+      "text": "Apologies."
+    },
+    {
+      "timestamp": "20:49",
+      "text": "Cheerfully withdrawn."
+    },
+    {
+      "timestamp": "20:50",
+      "text": "And the reason I mention it is because I think it's on the way up to a temple."
+    },
+    {
+      "timestamp": "20:55",
+      "text": "So you go up this cliff to get to the temple and on the way you have to stop off"
+    },
+    {
+      "timestamp": "20:58",
+      "text": "at the shop."
+    },
+    {
+      "timestamp": "20:59",
+      "text": "Here's another one, this one goes out to Liz."
+    },
+    {
+      "timestamp": "21:03",
+      "text": "You know who you are, Liz."
+    },
+    {
+      "timestamp": "21:05",
+      "text": "The fact is that Bulgaria has an agency that shoots rockets to kill Hale."
+    },
+    {
+      "timestamp": "21:11",
+      "text": "This I think..."
+    },
+    {
+      "timestamp": "21:12",
+      "text": "Was Tim Minchin fact?"
+    },
+    {
+      "timestamp": "21:13",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "21:14",
+      "text": "Yeah, this was Minchin fact."
+    },
+    {
+      "timestamp": "21:15",
+      "text": "Yes."
+    },
+    {
+      "timestamp": "21:16",
+      "text": "And it's about cloud seeding."
+    },
+    {
+      "timestamp": "21:18",
+      "text": "Oh, yeah."
+    },
+    {
+      "timestamp": "21:19",
+      "text": "And I don't know if the Bulgarian Hale rocket shooting agency is still trading."
+    },
+    {
+      "timestamp": "21:24",
+      "text": "Probably."
+    },
+    {
+      "timestamp": "21:25",
+      "text": "Interesting."
+    },
+    {
+      "timestamp": "21:26",
+      "text": "time, we probably thought that cloud seeding was a little bit of a pseudoscience, but..."
+    },
+    {
+      "timestamp": "21:31",
+      "text": "Yeah, these things didn't work for sure."
+    },
+    {
+      "timestamp": "21:33",
+      "text": "But I feel like now, maybe it is a bit more scientific."
+    },
+    {
+      "timestamp": "21:36",
+      "text": "Really?"
+    },
+    {
+      "timestamp": "21:37",
+      "text": "I think the Chinese government does quite a lot of changing the weather around, doesn't it?"
+    },
+    {
+      "timestamp": "21:40",
+      "text": "Interesting. Yeah, well, yeah, you certainly read about it. I do remember reading, we did a fact"
+    },
+    {
+      "timestamp": "21:44",
+      "text": "about warfare, where the type of rockets that had been invented that were being used. And one of"
+    },
+    {
+      "timestamp": "21:50",
+      "text": "the guidelines for international war is you're not allowed to mess with the weather. Like,"
+    },
+    {
+      "timestamp": "21:54",
+      "text": "Like it's something that's part of a UN signed treaty."
+    },
+    {
+      "timestamp": "21:57",
+      "text": "It makes sense."
+    },
+    {
+      "timestamp": "21:58",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "21:59",
+      "text": "So maybe they can cede, you know, if they need it to be rainy in a country they're attacking"
+    },
+    {
+      "timestamp": "22:03",
+      "text": "because that gives them a competitive advantage."
+    },
+    {
+      "timestamp": "22:05",
+      "text": "They're not allowed to do that."
+    },
+    {
+      "timestamp": "22:06",
+      "text": "We need to melt all the butter in Madison, Wisconsin."
+    },
+    {
+      "timestamp": "22:11",
+      "text": "The space butter laser is of course, I've said too much, I probably shouldn't."
+    },
+    {
+      "timestamp": "22:16",
+      "text": "To be fair, butter does melt at quite a low temperature."
+    },
+    {
+      "timestamp": "22:19",
+      "text": "Like if you could make the temperature outside 39 degrees, say, that would do for all the"
+    },
+    {
+      "timestamp": "22:25",
+      "text": "butter that wasn't in the fridge."
+    },
+    {
+      "timestamp": "22:28",
+      "text": "Wasn't there a thing in the news alleging that Russian hackers had made all of the fridges"
+    },
+    {
+      "timestamp": "22:34",
+      "text": "in supermarkets go red-hot?"
+    },
+    {
+      "timestamp": "22:35",
+      "text": "Really?"
+    },
+    {
+      "timestamp": "22:36",
+      "text": "I mean, that has been happening all over Europe, I think."
+    },
+    {
+      "timestamp": "22:38",
+      "text": "Yeah, yeah."
+    },
+    {
+      "timestamp": "22:39",
+      "text": "I don't know."
+    },
+    {
+      "timestamp": "22:40",
+      "text": "We don't know exactly who did it, right?"
+    },
+    {
+      "timestamp": "22:41",
+      "text": "I don't know."
+    },
+    {
+      "timestamp": "22:42",
+      "text": "But let me assume that it was Russia."
+    },
+    {
+      "timestamp": "22:43",
+      "text": "Wow."
+    },
+    {
+      "timestamp": "22:44",
+      "text": "Russia was on a short list of countries who would have the interest, the means and the"
+    },
+    {
+      "timestamp": "22:45",
+      "text": "motivation to do so."
+    },
+    {
+      "timestamp": "22:46",
+      "text": "But there were a couple of us."
+    },
+    {
+      "timestamp": "22:47",
+      "text": "There were a few, yeah."
+    },
+    {
+      "timestamp": "22:48",
+      "text": "None of them, but it's not going to be the Swiss, is it?"
+    },
+    {
+      "timestamp": "22:52",
+      "text": "No, because they're going to be the first to struggle out."
+    },
+    {
+      "timestamp": "22:55",
+      "text": "They went, all that chocolate does melt."
+    },
+    {
+      "timestamp": "22:57",
+      "text": "Absolutely."
+    },
+    {
+      "timestamp": "22:58",
+      "text": "Well, they've been prepping their fondue brigade for decades, actually."
+    },
+    {
+      "timestamp": "23:03",
+      "text": "But no, that's the thing."
+    },
+    {
+      "timestamp": "23:05",
+      "text": "And fridges have been heating up to 55 degrees,"
+    },
+    {
+      "timestamp": "23:07",
+      "text": "and things like that are bursting into place."
+    },
+    {
+      "timestamp": "23:08",
+      "text": "Really?"
+    },
+    {
+      "timestamp": "23:09",
+      "text": "Yeah, if you're not serious, it works."
+    },
+    {
+      "timestamp": "23:10",
+      "text": "No, I've missed that."
+    },
+    {
+      "timestamp": "23:11",
+      "text": "It's been a huge hacking operation."
+    },
+    {
+      "timestamp": "23:12",
+      "text": "Wow."
+    },
+    {
+      "timestamp": "23:13",
+      "text": "And it's obviously an absolute nightmare."
+    },
+    {
+      "timestamp": "23:15",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "23:16",
+      "text": "Very cool."
+    },
+    {
+      "timestamp": "23:17",
+      "text": "Oh no, love is a problem, doesn't it?"
+    },
+    {
+      "timestamp": "23:19",
+      "text": "Yeah, but I'm now keeping all my butter in the oven, so I'm ready."
+    },
+    {
+      "timestamp": "23:23",
+      "text": "Yeah, because the Russians have hacked that to go down to three degrees."
+    },
+    {
+      "timestamp": "23:26",
+      "text": "That's it."
+    },
+    {
+      "timestamp": "23:28",
+      "text": "Oh, let's have another."
+    },
+    {
+      "timestamp": "23:29",
+      "text": "Okay, this one goes out to Ashley Collier."
+    },
+    {
+      "timestamp": "23:34",
+      "text": "And your fact is, we judge music more on how it looks than how it sounds."
+    },
+    {
+      "timestamp": "23:39",
+      "text": "I believe it's classical music competitions."
+    },
+    {
+      "timestamp": "23:43",
+      "text": "Well, that's what the fact was."
+    },
+    {
+      "timestamp": "23:44",
+      "text": "as we sort it out by looking at this."
+    },
+    {
+      "timestamp": "23:46",
+      "text": "People show videos instead of just audio."
+    },
+    {
+      "timestamp": "23:48",
+      "text": "Yeah, and if you like, for instance,"
+    },
+    {
+      "timestamp": "23:50",
+      "text": "there's a pianist who I really like called Maximo Vizzo,"
+    },
+    {
+      "timestamp": "23:53",
+      "text": "but he like is very rock and roll"
+    },
+    {
+      "timestamp": "23:55",
+      "text": "and he sort of slams his piano."
+    },
+    {
+      "timestamp": "23:57",
+      "text": "But like Liszt used to do, right?"
+    },
+    {
+      "timestamp": "23:59",
+      "text": "And so people think that that's an amazing piece"
+    },
+    {
+      "timestamp": "24:01",
+      "text": "because of the way that he looks."
+    },
+    {
+      "timestamp": "24:03",
+      "text": "Yeah, right."
+    },
+    {
+      "timestamp": "24:04",
+      "text": "Because of the way that they look."
+    },
+    {
+      "timestamp": "24:05",
+      "text": "When that's actually, you know, it just sounds horrible."
+    },
+    {
+      "timestamp": "24:09",
+      "text": "Just sounds like someone's slapping the keyboard."
+    },
+    {
+      "timestamp": "24:12",
+      "text": "But that's why for every episode,"
+    },
+    {
+      "timestamp": "24:13",
+      "text": "I mean, we're not filming this one, so you can't see,"
+    },
+    {
+      "timestamp": "24:15",
+      "text": "but for every episode, I wear a-"
+    },
+    {
+      "timestamp": "24:18",
+      "text": "Laid-a-hosen, weird."
+    },
+    {
+      "timestamp": "24:19",
+      "text": "Laid-a-hosen, that's right."
+    },
+    {
+      "timestamp": "24:21",
+      "text": "People think I've won."
+    },
+    {
+      "timestamp": "24:26",
+      "text": "Okay, here's another one from me."
+    },
+    {
+      "timestamp": "24:27",
+      "text": "This one is under the custodianship of Ethan Davis."
+    },
+    {
+      "timestamp": "24:30",
+      "text": "And Ethan, your fact is that the BFG's dream powder"
+    },
+    {
+      "timestamp": "24:34",
+      "text": "also helps against constipation."
+    },
+    {
+      "timestamp": "24:37",
+      "text": "Yes."
+    },
+    {
+      "timestamp": "24:38",
+      "text": "So the BFG, a book by Roald Dahl,"
+    },
+    {
+      "timestamp": "24:41",
+      "text": "tall aviator and children's book writer and massive racist he had a character"
+    },
+    {
+      "timestamp": "24:52",
+      "text": "called the BFG and the BFG would have a long trumpet and it would give them"
+    },
+    {
+      "timestamp": "24:56",
+      "text": "dreams just in the book he just plays in dreams themselves there was also a sort"
+    },
+    {
+      "timestamp": "25:00",
+      "text": "of separate bit of law about the powder I think he sort of he in his life said"
+    },
+    {
+      "timestamp": "25:05",
+      "text": "to his children oh I've got dream powder to help you oh I see yeah yeah just a"
+    },
+    {
+      "timestamp": "25:11",
+      "text": "forced all any emails from people."
+    },
+    {
+      "timestamp": "25:13",
+      "text": "No, you're absolutely right."
+    },
+    {
+      "timestamp": "25:14",
+      "text": "And so he told his children that he had dream powder to help him sleep."
+    },
+    {
+      "timestamp": "25:18",
+      "text": "Quite a good idea."
+    },
+    {
+      "timestamp": "25:19",
+      "text": "If you're trying to get children to go to sleep probably, might try that tonight."
+    },
+    {
+      "timestamp": "25:22",
+      "text": "Better than just two gallons of kalpao."
+    },
+    {
+      "timestamp": "25:25",
+      "text": "Shouting go to sleep every five seconds."
+    },
+    {
+      "timestamp": "25:28",
+      "text": "Shripped for the ibuprofen tree outside."
+    },
+    {
+      "timestamp": "25:35",
+      "text": "So I actually were reading Fantastic Mr. Fox to my daughter to get her to sleep at the"
+    },
+    {
+      "timestamp": "25:39",
+      "text": "of oven and it's a bit hardcore. A lot of gunplay, isn't there? There is. A lot of shooting. Yeah,"
+    },
+    {
+      "timestamp": "25:44",
+      "text": "yeah. So yeah, all this about rolled out. Here's another one. This goes out to Rosanna Saccardi."
+    },
+    {
+      "timestamp": "25:50",
+      "text": "Rosanna, your fact is that the fear of lifts can be cured by starving the subject and forcing them"
+    },
+    {
+      "timestamp": "25:56",
+      "text": "to eat all their meals in lifts. It's weird because Anna is scared of lifts and she never went for"
+    },
+    {
+      "timestamp": "26:02",
+      "text": "this when we suggested it for her. No, that's right. This was a paper from the 70s."
+    },
+    {
+      "timestamp": "26:07",
+      "text": "you'll be staggered. But basically it does work. If you're only allowed to eat in the"
+    },
+    {
+      "timestamp": "26:15",
+      "text": "thing that you fear, so it's a murderous clown. For example, if you only have all your meals"
+    },
+    {
+      "timestamp": "26:23",
+      "text": "with the murderous clown, it's going to cure it. It'll cure your fear because you're starving"
+    },
+    {
+      "timestamp": "26:28",
+      "text": "and you just think you're more like a better..."
+    },
+    {
+      "timestamp": "26:30",
+      "text": "I would say being scared of a murderous clown is probably reasonable."
+    },
+    {
+      "timestamp": "26:33",
+      "text": "Yeah, why do you want to get over that?"
+    },
+    {
+      "timestamp": "26:35",
+      "text": "Like, it's more that people are scared of clowns, that's, you know, a slight issue."
+    },
+    {
+      "timestamp": "26:40",
+      "text": "For the murderous clowns, I think you're absolutely 100% right to be scared of those."
+    },
+    {
+      "timestamp": "26:44",
+      "text": "It's probably better to be away from that and have that fear pushing you away."
+    },
+    {
+      "timestamp": "26:49",
+      "text": "Good news is, I go to have dinner with the clown, but I'm wearing my serial killer perfume,"
+    },
+    {
+      "timestamp": "26:52",
+      "text": "so actually the clown ends up scared of me."
+    },
+    {
+      "timestamp": "26:54",
+      "text": "That's great."
+    },
+    {
+      "timestamp": "26:55",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "26:56",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "26:57",
+      "text": "Okay, here's another one for Louise Allardyce, and your fact is that the Russian space agency"
+    },
+    {
+      "timestamp": "27:02",
+      "text": "light their rockets using giant wooden matchsticks. Fantastic."
+    },
+    {
+      "timestamp": "27:07",
+      "text": "Yeah, it's amazing this when you find it, because you think that's probably one of Andy's"
+    },
+    {
+      "timestamp": "27:13",
+      "text": "facts where, you know, he's slightly sexing it up just for the fun of it."
+    },
+    {
+      "timestamp": "27:18",
+      "text": "It's not what you guys think of me and my facts, is it?"
+    },
+    {
+      "timestamp": "27:21",
+      "text": "No."
+    },
+    {
+      "timestamp": "27:22",
+      "text": "I think they're sexy."
+    },
+    {
+      "timestamp": "27:23",
+      "text": "Definitely."
+    },
+    {
+      "timestamp": "27:24",
+      "text": "But in this case, they are literally, I mean, if you can imagine someone holding a giant"
+    },
+    {
+      "timestamp": "27:28",
+      "text": "matchstick, that's what you're looking at."
+    },
+    {
+      "timestamp": "27:29",
+      "text": "Yeah, I mean, I spent half the show imagining me holding a giant dart."
+    },
+    {
+      "timestamp": "27:32",
+      "text": "I wonder how many times the matchstick goes out if a bit of wind blows at us and the astronauts"
+    },
+    {
+      "timestamp": "27:40",
+      "text": "are sitting there going okay reset the countdown and you have to have a giant foam hand like"
+    },
+    {
+      "timestamp": "27:44",
+      "text": "one of those gladiators foam hands around the edge of the giant match holding it exactly"
+    },
+    {
+      "timestamp": "27:48",
+      "text": "yeah okay we have time for one more fact today and it is now under the custodianship of Philip"
+    },
+    {
+      "timestamp": "27:55",
+      "text": "Imhoff and Philip your fact is that the film who framed Roger Rabbit is based"
+    },
+    {
+      "timestamp": "28:02",
+      "text": "on a true story I can't remember what it's based on was it a novel to begin with oddly"
+    },
+    {
+      "timestamp": "28:09",
+      "text": "I got a lot of stick about this at the time I got a lot of stick about this from you three"
+    },
+    {
+      "timestamp": "28:13",
+      "text": "at the time but it is it's a true fact it was all about because it's quite sorry it's"
+    },
+    {
+      "timestamp": "28:19",
+      "text": "quite the history is quite dull you'll be second here but it's about municipal campaigning"
+    },
+    {
+      "timestamp": "28:24",
+      "text": "for trolleybuses and public transport as opposed to the private car and that what that's really"
+    },
+    {
+      "timestamp": "28:30",
+      "text": "what it's based on?"
+    },
+    {
+      "timestamp": "28:31",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "28:32",
+      "text": "In 20th century America?"
+    },
+    {
+      "timestamp": "28:33",
+      "text": "Basically, yeah, there was a car company group and they bought and dismantled lots of trolley"
+    },
+    {
+      "timestamp": "28:38",
+      "text": "buses and the streetcars and things, and ran buses, and they were trying to get a monopoly"
+    },
+    {
+      "timestamp": "28:43",
+      "text": "over transport in the city."
+    },
+    {
+      "timestamp": "28:44",
+      "text": "And they hired a giant cartoon rabbit?"
+    },
+    {
+      "timestamp": "28:47",
+      "text": "That's right."
+    },
+    {
+      "timestamp": "28:48",
+      "text": "And his sexy, sexy wife."
+    },
+    {
+      "timestamp": "28:49",
+      "text": "Imagine selling your story to a studio and going to the premiere and going, finally,"
+    },
+    {
+      "timestamp": "28:56",
+      "text": "my tail is being told."
+    },
+    {
+      "timestamp": "28:59",
+      "text": "on screen. What a good impression you've been keeping up your sleeve for 12 years. That's"
+    },
+    {
+      "timestamp": "29:09",
+      "text": "fascinating. I know, isn't it nuts? It's just, it's a wonderful story. And of course, an incredible"
+    },
+    {
+      "timestamp": "29:13",
+      "text": "film. And we knew James and I got to meet the man who created the character of Roger"
+    },
+    {
+      "timestamp": "29:19",
+      "text": "Rabbit on screen, Richard Williams. Yeah. One of the greatest animators of late Disney"
+    },
+    {
+      "timestamp": "29:23",
+      "text": "period and he won a special Oscar for having made a new technique of animation for the movie"
+    },
+    {
+      "timestamp": "29:30",
+      "text": "itself."
+    },
+    {
+      "timestamp": "29:31",
+      "text": "How does he meet him?"
+    },
+    {
+      "timestamp": "29:32",
+      "text": "For Roger Rabbit."
+    },
+    {
+      "timestamp": "29:33",
+      "text": "He was on the Museum of Curiosity."
+    },
+    {
+      "timestamp": "29:34",
+      "text": "Of course."
+    },
+    {
+      "timestamp": "29:35",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "29:36",
+      "text": "I only watched that for the first time in the last four years."
+    },
+    {
+      "timestamp": "29:37",
+      "text": "What'd you think?"
+    },
+    {
+      "timestamp": "29:38",
+      "text": "I thought it was unbelievably good."
+    },
+    {
+      "timestamp": "29:39",
+      "text": "Good."
+    },
+    {
+      "timestamp": "29:40",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "29:41",
+      "text": "Absolutely."
+    },
+    {
+      "timestamp": "29:42",
+      "text": "Nice."
+    },
+    {
+      "timestamp": "29:43",
+      "text": "It's a crack."
+    },
+    {
+      "timestamp": "29:44",
+      "text": "It's awesome."
+    },
+    {
+      "timestamp": "29:45",
+      "text": "All right."
+    },
+    {
+      "timestamp": "29:46",
+      "text": "Well look, that is all of your facts, or rather it's all of our headline facts being"
+    },
+    {
+      "timestamp": "29:47",
+      "text": "awarded to you, the new friend of the podcast Fact Custodians."
+    },
+    {
+      "timestamp": "29:51",
+      "text": "If you'd like to join this exalted and happy gang of fact owners, all you need to do is"
+    },
+    {
+      "timestamp": "29:55",
+      "text": "go to patreon.com slash clubfish and go there anyway, because there's all sorts of extra"
+    },
+    {
+      "timestamp": "30:00",
+      "text": "stuff on clubfish."
+    },
+    {
+      "timestamp": "30:02",
+      "text": "James does an extended edit of every week's show, which you can get."
+    },
+    {
+      "timestamp": "30:05",
+      "text": "There are bonus drop us a line episodes of all our audience feedback and so many more"
+    },
+    {
+      "timestamp": "30:09",
+      "text": "perks besides."
+    },
+    {
+      "timestamp": "30:11",
+      "text": "So once again, it's thanks to our new fact custodians this week."
+    },
+    {
+      "timestamp": "30:14",
+      "text": "That is Philip, Louise, Rosanna, Ethan, Ashley, Liz, David, and Miss Grunge Love."
+    },
+    {
+      "timestamp": "30:21",
+      "text": "And that's all from us on this week's episode of Little Fish, we'll be back in a few days"
+    },
+    {
+      "timestamp": "30:25",
+      "text": "with another Big Fish."
+    },
+    {
+      "timestamp": "30:26",
+      "text": "We'll see you then."
+    },
+    {
+      "timestamp": "30:27",
+      "text": "Goodbye."
+    }
+  ],
+  "transcript_text": "[00:00] Hello, and welcome to another episode of Little Fish. My name is Andrew Hunter Murray, and\n\n[00:18] I'm here with Dan Schreiber and James Harkin.\n\n[00:21] Andy.\n\n[00:22] Hello. And we're here to discuss your fantastic facts. They've been flooding into the inbox\n\n[00:25] at podcastatkyoi.com. The inbox has been bulging. And now we're going to share with you some\n\n[00:34] of those good emails.\n\n[00:36] We're going to devulge it.\n\n[00:37] We're going to devulge it. We're going to drain it. Drain the swamp.\n\n[00:40] We're going to lance it.\n\n[00:42] That's the boil.\n\n[00:44] Who's got a fax to stop this introduction?\n\n[00:47] I'll go first.\n\n[00:48] I've got one from Aisha Hargi, who says,\n\n[00:51] I recently found out that along with great apes,\n\n[00:53] elephants have been shown to medicate themselves.\n\n[00:56] And I looked into this. It's amazing.\n\n[00:59] So one of the things they've been observed doing is\n\n[01:01] whenever it looks like one of their young are sick,\n\n[01:04] they'll go to very specific plants,\n\n[01:06] and they'll pick the plants, and then they will almost\n\n[01:09] most become a pharmacist, they'll mix it up.\n\n[01:11] What plants do they go to?\n\n[01:13] Do they go to the Calpol plant?\n\n[01:15] Yes, ibuprofen flower.\n\n[01:18] Well, that's a very good joke, of course, Dan.\n\n[01:20] But of course, aspirin is derived from plant tree bark, isn't it?\n\n[01:24] But is ibuprofen?\n\n[01:25] No, so that's what made it a good joke, I suppose.\n\n[01:28] Dan was taking the amusing idea that you get ibuprofen\n\n[01:32] from a plant, which is very closely related to one\n\n[01:35] of the main, you know.\n\n[01:36] But listen, this is amazing.\n\n[01:38] Let's stop with the hilarity, Andy. It's up to 35 different plants that they've been witnessed\n\n[01:43] by locals of having used for various different things. And when I say they mix it up, what\n\n[01:47] they'll do sometimes is they'll take a plant and they'll chew it up and then they'll get\n\n[01:51] rid of like the planty bits and spit it out and then the babies will eat it. Or they'll\n\n[01:56] even mix it in with their own milk and then they'll give it to you.\n\n[01:59] Oh, that's clever. Like when you're trying to get a dog medicine or something.\n\n[02:02] Yeah, exactly. Or a kid medicine. Yeah, yeah, yeah, yeah, yeah, yeah. Because normally\n\n[02:07] when you say self-medicating, it's often that you're, you know, you're sort of self-medicating\n\n[02:11] with booze or something. You're trying to forget. As we know, elephants can't do that.\n\n[02:15] So another zinger. And no, this is what's amazing is that we don't know for sure, you\n\n[02:22] know, obviously it's early days that this has been observed. So people are saying it\n\n[02:26] clearly looks like they're doing it, but we need to study it more. But certain doctors\n\n[02:29] are thinking, are we going to discover new medicines, new ways of applicating diseases?\n\n[02:34] that's, this is in the article, BBC article, but then it'll have been tested on animals\n\n[02:40] and that will make it unethical all over again.\n\n[02:43] Are you saying that we're going to have elephants as surgeons and doctors?\n\n[02:47] Yeah.\n\n[02:48] Oh my God.\n\n[02:49] A Baba surgeon.\n\n[02:50] Exactly.\n\n[02:51] The NHS is under huge strain.\n\n[02:52] We need more.\n\n[02:53] Baba is an elephant.\n\n[02:54] Yes.\n\n[02:55] And you'd be having maybe Baba bariatric surgery.\n\n[02:57] No, like a Baba surgeon was used to those.\n\n[03:01] That's another zinger.\n\n[03:02] It's very good.\n\n[03:03] It feels like we're in Zing City, guys.\n\n[03:06] This is sort of the stars of a line.\n\n[03:08] I feel like we need a sound effect for these Zingas, because at the moment, the sound effect\n\n[03:13] seems to be a little bit of silence.\n\n[03:16] That's us respecting the space for where the sound effect is going to go.\n\n[03:19] Absolutely.\n\n[03:20] Let's have another fact.\n\n[03:21] Okay, so I have a fact here from Rebecca Strap, and it comes with a prop, which I have bought.\n\n[03:28] So Rebecca says there is a perfume called Somba by the Parfumery Strangers who sent notes\n\n[03:34] are vomit, mould, nocturnal animals are called, pus, mud, sweat, champagne, or is butter,\n\n[03:42] don't know what that is, jasmine, tuberose, don't know what that is, and rose.\n\n[03:47] And it's to evoke horror films.\n\n[03:52] And then Rebecca gives us some more of these experimental perfumes in her email, and I've\n\n[03:59] managed to get hold of a couple of them.\n\n[04:01] So I wondered if you might like to smell them.\n\n[04:04] I mean, this is not great audio I have to say.\n\n[04:06] No, this is the next step for podcasting.\n\n[04:08] Oh, the smell realm.\n\n[04:11] Because people are videoing podcasts quite a lot, aren't they?\n\n[04:13] But no one's really doing smell-o-vision yet.\n\n[04:15] No.\n\n[04:16] A lot of people write in saying this podcast stinks.\n\n[04:18] So...\n\n[04:19] Of what?\n\n[04:20] let's find out animal what was it animal excrement i didn't say that i said nocturnal animals\n\n[04:27] accord yes i think we could read between those lines um so i got two here they the label says\n\n[04:33] what they are so don't read the label okay whoa but what does it smells like absolute horror well\n\n[04:38] it is it's commercially available this is something i bought um from a company called spiritica\n\n[04:44] Oh, mine actually smells quite nice. It's quite linksy, quite fruity, but there's a chemical\n\n[04:52] tang in there.\n\n[04:53] Okay, Andy, so why don't you read what the name of yours is?\n\n[04:57] Spyritica jeffrey.\n\n[04:58] Okay.\n\n[04:59] It's not that jeffrey, is it? Only a couple of jeffrey's have sprung to mind, but neither\n\n[05:04] of them I want to smell like.\n\n[05:05] Okay, Dan, any ideas which jeffrey it might be?\n\n[05:08] Archer?\n\n[05:09] It's amazing when jeffrey archer is the less bad jeffrey that you're thinking of.\n\n[05:13] My first thought was Jeffrey from Rainbow.\n\n[05:16] That's much nicer.\n\n[05:17] The giraffe from Toys R Us.\n\n[05:19] Oh, yeah, it's neither of those. Go for the bad ones, Andy.\n\n[05:22] I can't think of any other Jeffrey from Epstein. I'm really sorry.\n\n[05:25] It's not Epstein. It's Jeffrey Dahmer, the serial killer.\n\n[05:30] Oh, God.\n\n[05:31] This is...\n\n[05:33] Why have you made me smell that? That's pretty personal. He's in my nose.\n\n[05:36] Why? What is it?\n\n[05:37] It doesn't smell of him. It's supposed to... It's a horror sense,\n\n[05:40] So it's supposed to evoke the kind of horrible things that Jeffrey Dana did.\n\n[05:45] Dan, do you want to smell yours?\n\n[05:46] I sprayed this down my pants.\n\n[05:49] Okay, my one smells a bit more toilet-y,\n\n[05:51] like something that you would have as an air freshener on the inside of your toilet.\n\n[05:56] I'm going to say that.\n\n[05:57] Toilet duck.\n\n[05:57] Toilet duck, yeah.\n\n[05:59] It's not that.\n\n[06:00] Can you read the label?\n\n[06:02] Spiritica Leonardo DiCaprio.\n\n[06:08] Is Leonardo DiCaprio?\n\n[06:09] Yeah, it's Leonardo DiCaprio.\n\n[06:10] No, you're not going to get this. It's Leonardo Cianciulli, who was the first Italian serial\n\n[06:16] killer, also known as the soap maker of Correggio. It's just, you know, so we're not being sexist\n\n[06:23] on this podcast. We've got lady serial killers and male serial killers.\n\n[06:27] Well, I guess the fact that Rebecca is saying in her email is that there is this new trend\n\n[06:32] of sort of perfumes that are supposed to evoke sort of horror and terrible things.\n\n[06:38] So do you spray it on yourself as you're about to watch a movie about Leonardo,\n\n[06:42] the soap manufacturing serial killer, or?\n\n[06:44] It's hard to say what market they're aiming for, I must say, Dan.\n\n[06:48] I'm going to say possibly weirdos, but maybe not.\n\n[06:51] Yeah.\n\n[06:52] I don't know.\n\n[06:53] I mean, I will say it's a nice smell.\n\n[06:54] They're not bad smells.\n\n[06:55] No, yeah, they're nice smells.\n\n[06:56] Yeah.\n\n[06:57] You know, I'd wear that if I didn't know that I was associating myself with a serial killer.\n\n[07:01] Yeah.\n\n[07:01] I'll wear it anyway.\n\n[07:03] Yeah, you don't need to tell everyone.\n\n[07:05] No, that could be your little secret.\n\n[07:06] What if someone just comes up to you on the tube and says, wow, it's not nice.\n\n[07:13] What's that?\n\n[07:13] What are you wearing?\n\n[07:14] And you got to get a quiz.\n\n[07:15] It's a Jeffery.\n\n[07:19] All right.\n\n[07:19] Can I give you guys a fact?\n\n[07:20] Yes, please.\n\n[07:21] This is from Tony Gordon.\n\n[07:23] Tony writes, I was listening to a past episode where you talked\n\n[07:25] about Boston's syrup flood.\n\n[07:28] Oh, they usually call that the molasses flood.\n\n[07:30] Exactly.\n\n[07:31] And that was ages ago.\n\n[07:32] It wasn't a hundred years ago or so.\n\n[07:33] Oh yeah.\n\n[07:34] Well, Tony writes, well, did you know hearing\n\n[07:36] In Wisconsin, we had a strange flood as well, in 1991.\n\n[07:41] Oh, can I guess, Wisconsin, Derry State?\n\n[07:44] Ding, ding, ding.\n\n[07:46] We're going to need to differentiate between the zinger buzzer and the dinger buzzer, because\n\n[07:51] you've got it.\n\n[07:52] Some kind of dairy, though.\n\n[07:53] I don't know which one.\n\n[07:54] Ooh, and let's play round two.\n\n[07:56] So James, you've proceeded to round two.\n\n[07:58] Dan, I'm so sorry you're out of the game this morning.\n\n[08:01] Lovely being here.\n\n[08:02] Terry, you walk away with a bunch of serial killer perfume.\n\n[08:08] Let's say yoghurt.\n\n[08:10] No, I'm afraid not.\n\n[08:12] Milk.\n\n[08:13] I'm afraid you only get one guest one.\n\n[08:14] No, you're out as well.\n\n[08:15] Yeah, this is Enya's dream quiz show.\n\n[08:18] All contestants are gone right at the beginning,\n\n[08:20] and it's just a monologue.\n\n[08:22] And I take over the grand prize every week.\n\n[08:25] This is about the great butter flood in Madison, Wisconsin in 1991.\n\n[08:30] We were all alive for this.\n\n[08:31] Wow.\n\n[08:32] There was a fire at a cold storage warehouse.\n\n[08:34] It caused 15 million pounds of butter to melt.\n\n[08:39] There was a river of flaming butter in Wisconsin.\n\n[08:42] It's just incredible.\n\n[08:43] And Tony sends a couple of other details.\n\n[08:46] It burned for eight days.\n\n[08:47] Wow.\n\n[08:48] So it's really hard to put out butter flame.\n\n[08:51] I think so.\n\n[08:52] Well, extinguish it that you use because we've just done fire training in the office.\n\n[08:57] It didn't come up.\n\n[08:58] I think you do use normal water, but it's hard because it's flowing around and getting\n\n[09:03] into places and it can, you know, the fire can flow.\n\n[09:06] It's a nightmare.\n\n[09:08] No one was killed or seriously injured, thankfully.\n\n[09:10] But I look this up, it was basically after a forklift truck had a battery fire.\n\n[09:15] And Fire Chief Stephen Davis was in the middle of fighting the fire, stepped off a loading\n\n[09:21] dock, you know, it's a couple of days into this operation, only to find it was actually\n\n[09:25] chest-deep melted butter he'd stepped into. He said, I had butter in places a guy shouldn't\n\n[09:32] have butter by the end of that night. Oh, that's almost all places.\n\n[09:35] That's literally everywhere except your mouth. A little bit on the end of the fingers for me,\n\n[09:39] and then everywhere else is off limits. But he said, I find this incredible. Even 30 years later,\n\n[09:48] if there's a hot summer's day, the local fire station which dealt with it still smells of\n\n[09:52] of butter. It got so deep. That's good. That's amazing. It just sounds incredible. I do read\n\n[10:01] about a whiskey flood in Dublin that happened probably a similar time to the molasses one.\n\n[10:09] I think it was like the start of the 20th century and the factoid that you always see and I've\n\n[10:15] looked into it really deeply and it's really hard to find out whether it's true or not but\n\n[10:19] the factoid is that more people died of alcohol poisoning by going out and sort of getting\n\n[10:25] loads of whiskey and drinking it than actually died in the explosion and all that same thing\n\n[10:32] happened in Wisconsin. A lot of people just died eventually of high cholesterol. I got\n\n[10:41] another fact here. This has been sent in by Connor who says we play a bit of darts here.\n\n[10:46] love darts, James. I wonder if you know these, because he says, during a game we got talking\n\n[10:49] to about its origins and history. Here's a couple of random facts we found out. The dartboard\n\n[10:54] manufacturer, Nodor, they got its name from the phrase, no odor. So it's the opposite\n\n[11:02] of what your fact was, James.\n\n[11:03] It's opposite of what this room is at the moment.\n\n[11:06] I'm really drowning in my serial killer perfume, by the way. So I looked into this company,\n\n[11:10] Nodor, and they are one of the world's biggest dart equipment manufacturers. They've sold 40\n\n[11:15] million dart boards, more than 60 countries worldwide, but here's the interesting thing.\n\n[11:20] Every single dart that they have is checked and weighed by hand.\n\n[11:23] They guarantee that the darts that you get in each set weigh the same within 0.01 grams\n\n[11:28] of each other.\n\n[11:29] Now, some of the biggest players out there go directly to the dart factory, and they have\n\n[11:36] their specific darts, twitched and moved around, and the grips change to within like\n\n[11:42] millimeters so that they can get it perfect.\n\n[11:44] So Peter Wright and Gezi Price, are those names that make any sense to you?\n\n[11:47] Oh yeah, they've both been world champion I think.\n\n[11:49] Mervyn King, they all go to the factory floor and they have the engineers come and they\n\n[11:54] throw darts all day long.\n\n[11:57] One guy was there for 12 hours throwing his set of darts while they tweaked and tweaked\n\n[12:01] and made it the perfect thing that you could have.\n\n[12:03] Yeah, it is really important, I think.\n\n[12:05] If you give a darts player a set of darts that they're not used to, they will struggle\n\n[12:10] a little bit to start off with.\n\n[12:12] And also, when you watch darts, the players come on and they give you the statistics,\n\n[12:16] they're like the age and the world ranking, and then they say how heavy their darts are.\n\n[12:20] Really?\n\n[12:21] That's true.\n\n[12:22] They'd be like, gazzy price, 21 grams or something like that.\n\n[12:26] And is it very impressive if they came up with a really heavy dart, like, what can you\n\n[12:30] bench dart-wise?\n\n[12:31] And are they like different weight classes, like in boxing as a result?\n\n[12:34] You know what?\n\n[12:35] I don't know.\n\n[12:36] And I suppose it's for the purists.\n\n[12:39] Maybe you watch that and you think, oh my God, he's a 24 gram guide.\n\n[12:42] like to the normal person, even a quite an enthusiast like me, it doesn't really mean\n\n[12:46] anything.\n\n[12:47] Just looks like you, this guy weighs 24 grams, no he doesn't, he's a big guy.\n\n[12:51] James, has anyone, I'm just spitballing here, has anyone ever tried to win at the darts by\n\n[12:57] making a dart that was not heavier but so long that you're closer to the board?\n\n[13:02] Good question.\n\n[13:03] Well, I think there are rules about how long your darts can be.\n\n[13:07] OK, so if I turn up with my javelin, which I've clumsily glued some feathers onto,\n\n[13:11] but I just sort of poke it like a snooker rest.\n\n[13:14] I think you'd struggle, I'll be honest.\n\n[13:16] Because if it has to be thin enough to get into those little treble 20s,\n\n[13:20] then I think there's going to be too much wobble on that.\n\n[13:23] Oh, no, sorry, I didn't explain.\n\n[13:25] My idea is for a javelin which obliterates the board.\n\n[13:28] So I get all the points.\n\n[13:32] Yeah, that's clever.\n\n[13:33] So the thing is, I mean, you need to get to 501. If you get all the points, you bust.\n\n[13:40] And so you don't get anything.\n\n[13:41] Well, everything on the board adds up to more than 501.\n\n[13:43] I reckon.\n\n[13:44] I'm starting to see the problem with my plan.\n\n[13:47] But there is a thing like, for instance, when Luke Littler came in, and I think Luke Humphries,\n\n[13:52] maybe, they have slightly longer points on the darts. And what that meant is that there's\n\n[13:57] more space in the small darts.\n\n[13:59] Because that distance is greater. Yeah, that's interesting.\n\n[14:02] out that's good and also a lot of people who watch like modern darts and then used to watch old darts\n\n[14:08] they complained because on the old dart boards the wires used to be thicker so used to be more\n\n[14:13] difficult together small segments yes gosh people have a lot of fun at the darts don't they\n\n[14:19] it's weird because when you look at it it looks like they're all getting pissed and they're\n\n[14:22] in fancy dress and stuff but actually this is what they're talking about\n\n[14:25] Okay, here's one more from me. This is from Ethan Treks and this is basically Ethan collects\n\n[14:39] recipes and he's got loads of them on a website called don'tcookthat.com and he's sent us\n\n[14:46] some examples which I think are quite amusing. So I would like to read them to you from\n\n[14:51] a book called Buckeye Cookery from 1880. It's a recipe entitled To Catch Wild Ducks or Geese\n\n[14:58] alive and it reads in full, soak wheat in strong alcohol and scatter where they are in the habit\n\n[15:05] of feeding and take them while they are drunk.\n\n[15:07] Oh wow.\n\n[15:08] That's the recipe.\n\n[15:09] Right.\n\n[15:10] And then it's kind of pre-marinated.\n\n[15:13] I guess.\n\n[15:14] Do you know what I mean?\n\n[15:15] Like it's, that'll be, it'll be sous-sized with delicious whiskey.\n\n[15:18] I mean, I'm, I'm, we've just had stir up Sunday, haven't we, for the Christmas cake.\n\n[15:21] So.\n\n[15:22] Have we?\n\n[15:23] Well, I have.\n\n[15:24] Yeah.\n\n[15:25] I don't know what that is actually.\n\n[15:26] Oh, it's the sort of traditional Sunday before Christmas where you make the Christmas\n\n[15:27] And then for the period of the next seven or eight weeks, you feed it with more alcohol.\n\n[15:30] Oh, until by Christmas time, it's incredibly rich and boozy.\n\n[15:34] Right.\n\n[15:34] So that's what I've been doing and I'm now feeding my cake every week.\n\n[15:37] Are you?\n\n[15:38] Sorry, I'll give it a bit of a personal anecdote.\n\n[15:41] Cut this out, cut this out.\n\n[15:43] All it reminds me of is that person who fed their toilet dog food during the winter.\n\n[15:48] Oh yeah, what?\n\n[15:49] Do you remember?\n\n[15:50] Okay James, I'm not the best cook in the world,\n\n[15:52] but I think preparing my Christmas cake to dog food\n\n[15:55] and my cooking to the toilet is bad. I haven't tasted it so what do I know?\n\n[16:00] It's because I've never had Europe for Christmas.\n\n[16:02] Probably because of my abrupt rude things I say all the time.\n\n[16:08] James and his comparisons, they're just so weird.\n\n[16:14] Sitting down with my extended family,\n\n[16:16] this reminds me of when I was throwing that dog food into that toilet.\n\n[16:19] Okay, here's another one from Castle's New Dixie of Cookery, 1912.\n\n[16:29] They make her syllabub by mixing sherry brandy and cream in a bowl.\n\n[16:34] So far, so normal.\n\n[16:35] And then it says, take it to the dairy maid and let her milk the cow into the bowl until\n\n[16:40] this is quite full.\n\n[16:42] Okay.\n\n[16:43] RFK Junior.\n\n[16:44] That's a raw milk joke.\n\n[16:45] Oh, okay.\n\n[16:46] Okay.\n\n[16:47] I believe he likes that.\n\n[16:48] Does he?\n\n[16:49] Yeah.\n\n[16:50] It's wonderful.\n\n[16:51] No.\n\n[16:52] It tastes different.\n\n[16:53] You get it at farms.\n\n[16:54] It tastes so different.\n\n[16:55] And is it sort of direct udder?\n\n[16:56] No.\n\n[16:57] Not straight udder to mouth.\n\n[16:58] Okay.\n\n[16:59] No, no.\n\n[17:00] You had to pay extra for that.\n\n[17:02] Yeah.\n\n[17:03] They only have raw milk in Margate.\n\n[17:09] Here's one more from Ethan.\n\n[17:11] The American Soda Book of Receipts and Suggestions from 1905 says, several large dispensers through\n\n[17:17] the west have introduced the novelty of boiling eggs at the soda fountain to order.\n\n[17:24] That sounds quite cool you go for your soda because it used to be they would have these\n\n[17:29] soda joints where you would get like cocktails of soft drinks wouldn't you?\n\n[17:32] Yeah.\n\n[17:33] But at the same time you get an egg on the side.\n\n[17:35] A little boiled egg, I'd rather like that.\n\n[17:37] It's quite fine.\n\n[17:38] Boiled in the Pepsi or the Seven Apple.\n\n[17:40] It seems that way, yeah.\n\n[17:41] I don't know.\n\n[17:42] Albert Einstein once said that his greatest ever discovery was when he boiled his eggs in his soup\n\n[17:48] so he only had to use one pan. That is very clever. That is very clever. What soup is he\n\n[17:54] eating a boiled egg with? Do you ever have a meal where you have a boiled egg with soup?\n\n[17:58] Well you'd... It's possible. You might have egg and crust sandwiches on the side.\n\n[18:02] That's true. Or you might be making two meals. Someone's having soup, you have any eggs? Yeah,\n\n[18:06] poach an egg into your soup at just the right moment and then serve it up with the eggs\n\n[18:10] Bobbing around in it. That'd be quite nice. Cool. This is another reason why no one comes\n\n[18:15] around for Christmas anymore. Okay, now it's time to dish out some of our headline facts\n\n[18:22] from over the years to you, because if you join Club Fish, our exclusive private members club,\n\n[18:29] which you can get to by going to patreon.com slash clubfish, if you join the friend of the podcast\n\n[18:35] tier, you'll get one of our facts dedicated to you forever. You'll become a custodian.\n\n[18:39] And so let's dish out some of those now. Who's got one to start?\n\n[18:43] I'll start. This one is now under the custodianship of Miss Grunge Love.\n\n[18:49] And Miss, your facts now is that 85 million years before butterflies existed,\n\n[18:55] there was another animal that looked and acted exactly the same as butterflies.\n\n[19:01] That's wild. I remember that.\n\n[19:03] Yeah. And this is all about convergent evolution, I suppose.\n\n[19:07] There was a niche, something filled it, filled it in the same way that a butterfly does,\n\n[19:11] and then that thing died out.\n\n[19:13] It floated like a butterfly, but did it sting like a bee?\n\n[19:16] I believe not.\n\n[19:17] Right.\n\n[19:18] Because it acted the same as butterflies, but did not act like bees at all.\n\n[19:24] Yeah, that's amazing.\n\n[19:25] That is pretty good.\n\n[19:26] I love those facts so much.\n\n[19:28] Here's one for David De Yong.\n\n[19:30] Your fact is the Long Quan Buddhist temple in China has a monk called\n\n[19:34] robot stupid worthy monk. I'd love to know if old robo-stubo-workie is still going, you know.\n\n[19:42] That was that period where they were sort of trying to use robots to answer FAQs for anyone\n\n[19:46] that was coming into the temples, and they didn't have enough monks handy.\n\n[19:50] It's like an early chatbot, I suppose.\n\n[19:52] Yeah, exactly.\n\n[19:52] But it was a weird name, wasn't it? I think a weird translation.\n\n[19:56] It must have been, yeah.\n\n[19:58] And yeah, we talked about a lot of different monks and stuff. I read something recently\n\n[20:03] about a convenience store in China, which is halfway up a cliff. So you have to climb\n\n[20:10] up a vertical cliff for about an hour and a half to get to this convenience store.\n\n[20:14] No, that's not. Inconvenience store.\n\n[20:18] Well, quite. That's like it.\n\n[20:20] Ding, ding.\n\n[20:21] I think a lot of the articles that I read about it used that exact same.\n\n[20:25] Yeah. Well, there you go.\n\n[20:26] Oh, you'd feel silly, wouldn't you? When you got halfway down, you realized you'd\n\n[20:30] You'd left the milk on your tail, on the tail shop.\n\n[20:33] You'd left something there.\n\n[20:34] That's amazing.\n\n[20:35] And just quick correction.\n\n[20:36] That one's a zing.\n\n[20:37] We've already established there's a ding separate to the zing.\n\n[20:40] Oh, I'm so sorry.\n\n[20:41] You're mixing your sounds up.\n\n[20:42] What's the ding for?\n\n[20:43] You did a ding, ding, ding.\n\n[20:44] If you get something right in a quiz.\n\n[20:47] Yeah, sorry.\n\n[20:48] Apologies.\n\n[20:49] Cheerfully withdrawn.\n\n[20:50] And the reason I mention it is because I think it's on the way up to a temple.\n\n[20:55] So you go up this cliff to get to the temple and on the way you have to stop off\n\n[20:58] at the shop.\n\n[20:59] Here's another one, this one goes out to Liz.\n\n[21:03] You know who you are, Liz.\n\n[21:05] The fact is that Bulgaria has an agency that shoots rockets to kill Hale.\n\n[21:11] This I think...\n\n[21:12] Was Tim Minchin fact?\n\n[21:13] Yeah.\n\n[21:14] Yeah, this was Minchin fact.\n\n[21:15] Yes.\n\n[21:16] And it's about cloud seeding.\n\n[21:18] Oh, yeah.\n\n[21:19] And I don't know if the Bulgarian Hale rocket shooting agency is still trading.\n\n[21:24] Probably.\n\n[21:25] Interesting.\n\n[21:26] time, we probably thought that cloud seeding was a little bit of a pseudoscience, but...\n\n[21:31] Yeah, these things didn't work for sure.\n\n[21:33] But I feel like now, maybe it is a bit more scientific.\n\n[21:36] Really?\n\n[21:37] I think the Chinese government does quite a lot of changing the weather around, doesn't it?\n\n[21:40] Interesting. Yeah, well, yeah, you certainly read about it. I do remember reading, we did a fact\n\n[21:44] about warfare, where the type of rockets that had been invented that were being used. And one of\n\n[21:50] the guidelines for international war is you're not allowed to mess with the weather. Like,\n\n[21:54] Like it's something that's part of a UN signed treaty.\n\n[21:57] It makes sense.\n\n[21:58] Yeah.\n\n[21:59] So maybe they can cede, you know, if they need it to be rainy in a country they're attacking\n\n[22:03] because that gives them a competitive advantage.\n\n[22:05] They're not allowed to do that.\n\n[22:06] We need to melt all the butter in Madison, Wisconsin.\n\n[22:11] The space butter laser is of course, I've said too much, I probably shouldn't.\n\n[22:16] To be fair, butter does melt at quite a low temperature.\n\n[22:19] Like if you could make the temperature outside 39 degrees, say, that would do for all the\n\n[22:25] butter that wasn't in the fridge.\n\n[22:28] Wasn't there a thing in the news alleging that Russian hackers had made all of the fridges\n\n[22:34] in supermarkets go red-hot?\n\n[22:35] Really?\n\n[22:36] I mean, that has been happening all over Europe, I think.\n\n[22:38] Yeah, yeah.\n\n[22:39] I don't know.\n\n[22:40] We don't know exactly who did it, right?\n\n[22:41] I don't know.\n\n[22:42] But let me assume that it was Russia.\n\n[22:43] Wow.\n\n[22:44] Russia was on a short list of countries who would have the interest, the means and the\n\n[22:45] motivation to do so.\n\n[22:46] But there were a couple of us.\n\n[22:47] There were a few, yeah.\n\n[22:48] None of them, but it's not going to be the Swiss, is it?\n\n[22:52] No, because they're going to be the first to struggle out.\n\n[22:55] They went, all that chocolate does melt.\n\n[22:57] Absolutely.\n\n[22:58] Well, they've been prepping their fondue brigade for decades, actually.\n\n[23:03] But no, that's the thing.\n\n[23:05] And fridges have been heating up to 55 degrees,\n\n[23:07] and things like that are bursting into place.\n\n[23:08] Really?\n\n[23:09] Yeah, if you're not serious, it works.\n\n[23:10] No, I've missed that.\n\n[23:11] It's been a huge hacking operation.\n\n[23:12] Wow.\n\n[23:13] And it's obviously an absolute nightmare.\n\n[23:15] Yeah.\n\n[23:16] Very cool.\n\n[23:17] Oh no, love is a problem, doesn't it?\n\n[23:19] Yeah, but I'm now keeping all my butter in the oven, so I'm ready.\n\n[23:23] Yeah, because the Russians have hacked that to go down to three degrees.\n\n[23:26] That's it.\n\n[23:28] Oh, let's have another.\n\n[23:29] Okay, this one goes out to Ashley Collier.\n\n[23:34] And your fact is, we judge music more on how it looks than how it sounds.\n\n[23:39] I believe it's classical music competitions.\n\n[23:43] Well, that's what the fact was.\n\n[23:44] as we sort it out by looking at this.\n\n[23:46] People show videos instead of just audio.\n\n[23:48] Yeah, and if you like, for instance,\n\n[23:50] there's a pianist who I really like called Maximo Vizzo,\n\n[23:53] but he like is very rock and roll\n\n[23:55] and he sort of slams his piano.\n\n[23:57] But like Liszt used to do, right?\n\n[23:59] And so people think that that's an amazing piece\n\n[24:01] because of the way that he looks.\n\n[24:03] Yeah, right.\n\n[24:04] Because of the way that they look.\n\n[24:05] When that's actually, you know, it just sounds horrible.\n\n[24:09] Just sounds like someone's slapping the keyboard.\n\n[24:12] But that's why for every episode,\n\n[24:13] I mean, we're not filming this one, so you can't see,\n\n[24:15] but for every episode, I wear a-\n\n[24:18] Laid-a-hosen, weird.\n\n[24:19] Laid-a-hosen, that's right.\n\n[24:21] People think I've won.\n\n[24:26] Okay, here's another one from me.\n\n[24:27] This one is under the custodianship of Ethan Davis.\n\n[24:30] And Ethan, your fact is that the BFG's dream powder\n\n[24:34] also helps against constipation.\n\n[24:37] Yes.\n\n[24:38] So the BFG, a book by Roald Dahl,\n\n[24:41] tall aviator and children's book writer and massive racist he had a character\n\n[24:52] called the BFG and the BFG would have a long trumpet and it would give them\n\n[24:56] dreams just in the book he just plays in dreams themselves there was also a sort\n\n[25:00] of separate bit of law about the powder I think he sort of he in his life said\n\n[25:05] to his children oh I've got dream powder to help you oh I see yeah yeah just a\n\n[25:11] forced all any emails from people.\n\n[25:13] No, you're absolutely right.\n\n[25:14] And so he told his children that he had dream powder to help him sleep.\n\n[25:18] Quite a good idea.\n\n[25:19] If you're trying to get children to go to sleep probably, might try that tonight.\n\n[25:22] Better than just two gallons of kalpao.\n\n[25:25] Shouting go to sleep every five seconds.\n\n[25:28] Shripped for the ibuprofen tree outside.\n\n[25:35] So I actually were reading Fantastic Mr. Fox to my daughter to get her to sleep at the\n\n[25:39] of oven and it's a bit hardcore. A lot of gunplay, isn't there? There is. A lot of shooting. Yeah,\n\n[25:44] yeah. So yeah, all this about rolled out. Here's another one. This goes out to Rosanna Saccardi.\n\n[25:50] Rosanna, your fact is that the fear of lifts can be cured by starving the subject and forcing them\n\n[25:56] to eat all their meals in lifts. It's weird because Anna is scared of lifts and she never went for\n\n[26:02] this when we suggested it for her. No, that's right. This was a paper from the 70s.\n\n[26:07] you'll be staggered. But basically it does work. If you're only allowed to eat in the\n\n[26:15] thing that you fear, so it's a murderous clown. For example, if you only have all your meals\n\n[26:23] with the murderous clown, it's going to cure it. It'll cure your fear because you're starving\n\n[26:28] and you just think you're more like a better...\n\n[26:30] I would say being scared of a murderous clown is probably reasonable.\n\n[26:33] Yeah, why do you want to get over that?\n\n[26:35] Like, it's more that people are scared of clowns, that's, you know, a slight issue.\n\n[26:40] For the murderous clowns, I think you're absolutely 100% right to be scared of those.\n\n[26:44] It's probably better to be away from that and have that fear pushing you away.\n\n[26:49] Good news is, I go to have dinner with the clown, but I'm wearing my serial killer perfume,\n\n[26:52] so actually the clown ends up scared of me.\n\n[26:54] That's great.\n\n[26:55] Yeah.\n\n[26:56] Yeah.\n\n[26:57] Okay, here's another one for Louise Allardyce, and your fact is that the Russian space agency\n\n[27:02] light their rockets using giant wooden matchsticks. Fantastic.\n\n[27:07] Yeah, it's amazing this when you find it, because you think that's probably one of Andy's\n\n[27:13] facts where, you know, he's slightly sexing it up just for the fun of it.\n\n[27:18] It's not what you guys think of me and my facts, is it?\n\n[27:21] No.\n\n[27:22] I think they're sexy.\n\n[27:23] Definitely.\n\n[27:24] But in this case, they are literally, I mean, if you can imagine someone holding a giant\n\n[27:28] matchstick, that's what you're looking at.\n\n[27:29] Yeah, I mean, I spent half the show imagining me holding a giant dart.\n\n[27:32] I wonder how many times the matchstick goes out if a bit of wind blows at us and the astronauts\n\n[27:40] are sitting there going okay reset the countdown and you have to have a giant foam hand like\n\n[27:44] one of those gladiators foam hands around the edge of the giant match holding it exactly\n\n[27:48] yeah okay we have time for one more fact today and it is now under the custodianship of Philip\n\n[27:55] Imhoff and Philip your fact is that the film who framed Roger Rabbit is based\n\n[28:02] on a true story I can't remember what it's based on was it a novel to begin with oddly\n\n[28:09] I got a lot of stick about this at the time I got a lot of stick about this from you three\n\n[28:13] at the time but it is it's a true fact it was all about because it's quite sorry it's\n\n[28:19] quite the history is quite dull you'll be second here but it's about municipal campaigning\n\n[28:24] for trolleybuses and public transport as opposed to the private car and that what that's really\n\n[28:30] what it's based on?\n\n[28:31] Yeah.\n\n[28:32] In 20th century America?\n\n[28:33] Basically, yeah, there was a car company group and they bought and dismantled lots of trolley\n\n[28:38] buses and the streetcars and things, and ran buses, and they were trying to get a monopoly\n\n[28:43] over transport in the city.\n\n[28:44] And they hired a giant cartoon rabbit?\n\n[28:47] That's right.\n\n[28:48] And his sexy, sexy wife.\n\n[28:49] Imagine selling your story to a studio and going to the premiere and going, finally,\n\n[28:56] my tail is being told.\n\n[28:59] on screen. What a good impression you've been keeping up your sleeve for 12 years. That's\n\n[29:09] fascinating. I know, isn't it nuts? It's just, it's a wonderful story. And of course, an incredible\n\n[29:13] film. And we knew James and I got to meet the man who created the character of Roger\n\n[29:19] Rabbit on screen, Richard Williams. Yeah. One of the greatest animators of late Disney\n\n[29:23] period and he won a special Oscar for having made a new technique of animation for the movie\n\n[29:30] itself.\n\n[29:31] How does he meet him?\n\n[29:32] For Roger Rabbit.\n\n[29:33] He was on the Museum of Curiosity.\n\n[29:34] Of course.\n\n[29:35] Yeah.\n\n[29:36] I only watched that for the first time in the last four years.\n\n[29:37] What'd you think?\n\n[29:38] I thought it was unbelievably good.\n\n[29:39] Good.\n\n[29:40] Yeah.\n\n[29:41] Absolutely.\n\n[29:42] Nice.\n\n[29:43] It's a crack.\n\n[29:44] It's awesome.\n\n[29:45] All right.\n\n[29:46] Well look, that is all of your facts, or rather it's all of our headline facts being\n\n[29:47] awarded to you, the new friend of the podcast Fact Custodians.\n\n[29:51] If you'd like to join this exalted and happy gang of fact owners, all you need to do is\n\n[29:55] go to patreon.com slash clubfish and go there anyway, because there's all sorts of extra\n\n[30:00] stuff on clubfish.\n\n[30:02] James does an extended edit of every week's show, which you can get.\n\n[30:05] There are bonus drop us a line episodes of all our audience feedback and so many more\n\n[30:09] perks besides.\n\n[30:11] So once again, it's thanks to our new fact custodians this week.\n\n[30:14] That is Philip, Louise, Rosanna, Ethan, Ashley, Liz, David, and Miss Grunge Love.\n\n[30:21] And that's all from us on this week's episode of Little Fish, we'll be back in a few days\n\n[30:25] with another Big Fish.\n\n[30:26] We'll see you then.\n\n[30:27] Goodbye."
+}
