@@ -1,0 +1,2448 @@
+{
+  "slug": "little-fish-naughty-jimmy",
+  "title": "No Such Thing As A Fish - Little Fish: Naughty Jimmy",
+  "url": "https://audioboom.com/posts/8992309",
+  "audio_url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8992309.mp3?modified=1797204680&sid=2399216&source=rss",
+  "source_type": "machine_generated_asr",
+  "transcript_source": "Faster Whisper small.en transcription from official RSS audio",
+  "quality_note": "Machine-generated transcript; may contain transcription errors.",
+  "generated_at": "2026-12-15T12:34:41.307848+00:00",
+  "episode_date": "December 13, 2026",
+  "episode_date_iso": "2026-12-13",
+  "published_at": "2026-12-13T23:59:00+00:00",
+  "asr_model": "small.en",
+  "asr_backend": "faster-whisper",
+  "segment_count": 607,
+  "word_count": 7042,
+  "segments": [
+    {
+      "timestamp": "00:02",
+      "text": "Stop the podcast! Stop the podcast! Hi everyone, we'd like to let you know that this week we are sponsored by..."
+    },
+    {
+      "timestamp": "00:08",
+      "text": "Us! Our jolly old selves. Yes, we sold out and we decided to advertise Club Fish. Absolutely. This year we are doing our first ever Club Fish sale."
+    },
+    {
+      "timestamp": "00:21",
+      "text": "You get 20% off and that doesn't mean that you can just get rid of Andy because that would be 25% off the podcast."
+    },
+    {
+      "timestamp": "00:29",
+      "text": "podcast. We have to keep a foot. What it means is that any of the tears you want to join"
+    },
+    {
+      "timestamp": "00:35",
+      "text": "in Club Fish, whether it's dual citizenship, where you get our amazing Drop as a Line show,"
+    },
+    {
+      "timestamp": "00:40",
+      "text": "whether it is Plenty More Fish, where you get longer episodes of Fish, or whether it is Friends"
+    },
+    {
+      "timestamp": "00:45",
+      "text": "of the Podcast, where you get your own fact to be your very own forever. And there's lots of other"
+    },
+    {
+      "timestamp": "00:50",
+      "text": "merch and other things as well. But whatever you go for, you can get one fifth off. That is right."
+    },
+    {
+      "timestamp": "00:55",
+      "text": "All you have to do to get that is go to patreon.com"
+    },
+    {
+      "timestamp": "00:59",
+      "text": "Club fish and use the code fish miss at check out. Do you get it? I get it"
+    },
+    {
+      "timestamp": "01:05",
+      "text": "I'm a yeah, I get it"
+    },
+    {
+      "timestamp": "01:07",
+      "text": "One thing that we really want to say is that if you are giving this gift to someone else"
+    },
+    {
+      "timestamp": "01:11",
+      "text": "Then there are weird sort of T's and C's that exist in patreon that we can't get around which means that the best way"
+    },
+    {
+      "timestamp": "01:17",
+      "text": "Kind of to do it is to give your friend the money and then get them to pay for it themselves"
+    },
+    {
+      "timestamp": "01:22",
+      "text": "ourselves, because otherwise there's a little thing where you might not get the merchandise."
+    },
+    {
+      "timestamp": "01:26",
+      "text": "All the teas and sees are there, we've been as explicit as possible to explain to everyone"
+    },
+    {
+      "timestamp": "01:30",
+      "text": "exactly what happens, because we're not exactly massively thrilled about it ourselves."
+    },
+    {
+      "timestamp": "01:34",
+      "text": "But yeah, go to patreon.com slash clubfish for more details on our sale and Merry Christmas"
+    },
+    {
+      "timestamp": "01:42",
+      "text": "and Happy New Year apart from the sale only goes to the 21st of December."
+    },
+    {
+      "timestamp": "01:46",
+      "text": "Get in before then."
+    },
+    {
+      "timestamp": "01:47",
+      "text": "On with the show."
+    },
+    {
+      "timestamp": "01:48",
+      "text": "On with the podcast."
+    },
+    {
+      "timestamp": "01:49",
+      "text": "Hello, and welcome to another episode of Little Fish."
+    },
+    {
+      "timestamp": "02:07",
+      "text": "This is the bonus Monday show where we put down our favorite facts from the last seven"
+    },
+    {
+      "timestamp": "02:11",
+      "text": "days and we go through all the facts that you, the listener, have sent in to us."
+    },
+    {
+      "timestamp": "02:16",
+      "text": "We love getting them."
+    },
+    {
+      "timestamp": "02:17",
+      "text": "Podcast at qi.com if you want to have your fact read out on this show."
+    },
+    {
+      "timestamp": "02:21",
+      "text": "I'm sitting here today with Andrew Hunter Murray, James Harkin."
+    },
+    {
+      "timestamp": "02:24",
+      "text": "My name's Dan Schreiber."
+    },
+    {
+      "timestamp": "02:26",
+      "text": "Let's get into it."
+    },
+    {
+      "timestamp": "02:27",
+      "text": "Who's got a fact?"
+    },
+    {
+      "timestamp": "02:28",
+      "text": "I got a nice brisk one."
+    },
+    {
+      "timestamp": "02:29",
+      "text": "I start off."
+    },
+    {
+      "timestamp": "02:30",
+      "text": "This is from John T. Fuller."
+    },
+    {
+      "timestamp": "02:31",
+      "text": "Such a good name."
+    },
+    {
+      "timestamp": "02:33",
+      "text": "Dean. Oh, yeah. Actor. Well, funny, funny thing, Dan, that's what my facts about. I died very"
+    },
+    {
+      "timestamp": "02:41",
+      "text": "young. Okay, we can't. We yes. Car crash. It's okay. And now I'm really gonna cut you"
+    },
+    {
+      "timestamp": "02:48",
+      "text": "off because I actually don't want to give you anything else. Right. John D. Rice, James"
+    },
+    {
+      "timestamp": "02:52",
+      "text": "Dean died at the age of 24. So young in 1955, when he crashed his Porsche 550 Spyder, which"
+    },
+    {
+      "timestamp": "03:01",
+      "text": "Which is a kind of car."
+    },
+    {
+      "timestamp": "03:02",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "03:03",
+      "text": "Stop."
+    },
+    {
+      "timestamp": "03:04",
+      "text": "Stop."
+    },
+    {
+      "timestamp": "03:05",
+      "text": "Good clarification."
+    },
+    {
+      "timestamp": "03:06",
+      "text": "And a whole different image of my head there."
+    },
+    {
+      "timestamp": "03:10",
+      "text": "I thought he was literally on the back of 550 spiders."
+    },
+    {
+      "timestamp": "03:13",
+      "text": "Well Porsche, Porsche did release that as an early version of that make, didn't they?"
+    },
+    {
+      "timestamp": "03:17",
+      "text": "They did, yeah."
+    },
+    {
+      "timestamp": "03:18",
+      "text": "Yeah, but the spider is spelled slightly differently, it's spelled with a Y."
+    },
+    {
+      "timestamp": "03:21",
+      "text": "That's how you can tell."
+    },
+    {
+      "timestamp": "03:23",
+      "text": "No one's buying our spider, well how have you spelled it?"
+    },
+    {
+      "timestamp": "03:28",
+      "text": "An I, you idiot."
+    },
+    {
+      "timestamp": "03:30",
+      "text": "Right, it's a sad story. So I don't know why everyone's funny. It's so funny. Um, James"
+    },
+    {
+      "timestamp": "03:37",
+      "text": "When he crashed his port 550 spider"
+    },
+    {
+      "timestamp": "03:41",
+      "text": "Nicknamed little bastard apparently. Uh-huh. Okay. I didn't know that was that's what I call spiders when I see them in the house as well"
+    },
+    {
+      "timestamp": "03:48",
+      "text": "Well, you can see how the confusion arose"
+    },
+    {
+      "timestamp": "03:51",
+      "text": "but the the interesting thing and I saw I knew that about the"
+    },
+    {
+      "timestamp": "03:54",
+      "text": "James Dean dying in a car accident and I knew about I sort of vaguely knew that there was he was in a sort of"
+    },
+    {
+      "timestamp": "04:00",
+      "text": "cool fast car, of course, but this is the weird thing, he crashed into a Ford Tudor sedan driven"
+    },
+    {
+      "timestamp": "04:07",
+      "text": "by a man named Donald Turnip Speed. Isn't that extraordinary? That is something. It is something"
+    },
+    {
+      "timestamp": "04:14",
+      "text": "also a Ford Tudor sedan. I don't think he was driving an actual member of the 16th century British"
+    },
+    {
+      "timestamp": "04:21",
+      "text": "Royal family. He was, and that was the car that was sold with a big rough, you know, around the"
+    },
+    {
+      "timestamp": "04:25",
+      "text": "edge. I think he never ever talked about it. He did one interview with the police or something"
+    },
+    {
+      "timestamp": "04:36",
+      "text": "in the immediate aftermath saying I just didn't see him. He came out of nowhere and he never"
+    },
+    {
+      "timestamp": "04:40",
+      "text": "spoke about it for the rest of his life. He was very private. Clearly obviously had a big"
+    },
+    {
+      "timestamp": "04:44",
+      "text": "effect on him. Anyway, there you go. That's a sad story with a few amusing parts to it."
+    },
+    {
+      "timestamp": "04:49",
+      "text": "here's another one this is from Richard Gipps and Richard says I can find no"
+    },
+    {
+      "timestamp": "04:58",
+      "text": "record of your yet having discussed the case of the rector of stiff key being"
+    },
+    {
+      "timestamp": "05:03",
+      "text": "eaten by Freddy the lion in skegness and IMO it would be a good topic for the"
+    },
+    {
+      "timestamp": "05:09",
+      "text": "show okay and we haven't mentioned it that's not ringing any bells at all for"
+    },
+    {
+      "timestamp": "05:13",
+      "text": "me I think it might be stupid I think you're wrong really yeah because I've"
+    },
+    {
+      "timestamp": "05:17",
+      "text": "looked it up because I thought it was Stukey as well. But the truth is that Stukey is the"
+    },
+    {
+      "timestamp": "05:23",
+      "text": "way that it was pronounced 100 years ago. But actually, if you go there now, everyone"
+    },
+    {
+      "timestamp": "05:28",
+      "text": "calls it Stukey. And you might get one or two sort of older residents or more pedantic"
+    },
+    {
+      "timestamp": "05:33",
+      "text": "residents who might still call it Stukey, but really, genuinely, if you go there, everyone"
+    },
+    {
+      "timestamp": "05:37",
+      "text": "calls it Stukey now."
+    },
+    {
+      "timestamp": "05:38",
+      "text": "Well, I was thinking of what it would have been called in the time of the rector of"
+    },
+    {
+      "timestamp": "05:42",
+      "text": "Stukey, Stukey."
+    },
+    {
+      "timestamp": "05:43",
+      "text": "Stiffke. For sure at the time that the Reverend Harold Davidson was defrocked in 1932, it would"
+    },
+    {
+      "timestamp": "05:50",
+      "text": "have been known as Stukey. He was known as the prostitute's padre because he would go"
+    },
+    {
+      "timestamp": "05:55",
+      "text": "around Soho at night looking for vulnerable girls who he would try to save from a life"
+    },
+    {
+      "timestamp": "06:01",
+      "text": "on the streets. And it turned out that the church were a bit worried about his activities."
+    },
+    {
+      "timestamp": "06:09",
+      "text": "And so the Bishop of Norwich hired a private detective to follow him around London to see"
+    },
+    {
+      "timestamp": "06:14",
+      "text": "what he was getting up to."
+    },
+    {
+      "timestamp": "06:16",
+      "text": "They didn't find any evidence against him, but they decided to find him guilty of immoral"
+    },
+    {
+      "timestamp": "06:22",
+      "text": "conduct anyway."
+    },
+    {
+      "timestamp": "06:23",
+      "text": "Okay."
+    },
+    {
+      "timestamp": "06:24",
+      "text": "So there wasn't any evidence that he was carrying on or anything like that?"
+    },
+    {
+      "timestamp": "06:26",
+      "text": "No, there wasn't."
+    },
+    {
+      "timestamp": "06:27",
+      "text": "How interesting."
+    },
+    {
+      "timestamp": "06:28",
+      "text": "But they were like, well, this really isn't very becoming activity of a rector."
+    },
+    {
+      "timestamp": "06:33",
+      "text": "So we're going to do you anyway."
+    },
+    {
+      "timestamp": "06:35",
+      "text": "So then he goes around and he's like, well, I'm innocent and I've been fired."
+    },
+    {
+      "timestamp": "06:39",
+      "text": "So this isn't very good. I'm going to try and get my point across. He's quite an eccentric"
+    },
+    {
+      "timestamp": "06:43",
+      "text": "guy, this this rector. And so as part of his attempts to clear his name, he became a seaside"
+    },
+    {
+      "timestamp": "06:49",
+      "text": "performer and it's a it's a classic move. It's a move as old as time."
+    },
+    {
+      "timestamp": "06:57",
+      "text": "The interesting thing is normally these days you get performers who are doing terrible things"
+    },
+    {
+      "timestamp": "07:01",
+      "text": "And then they decide to become religious."
+    },
+    {
+      "timestamp": "07:03",
+      "text": "Yes."
+    },
+    {
+      "timestamp": "07:04",
+      "text": "Oh, yes."
+    },
+    {
+      "timestamp": "07:05",
+      "text": "It's the exact opposite."
+    },
+    {
+      "timestamp": "07:12",
+      "text": "Wow."
+    },
+    {
+      "timestamp": "07:13",
+      "text": "We'll gloss over that."
+    },
+    {
+      "timestamp": "07:14",
+      "text": "But the yeah, basically he went to Blackpool and Skegness and"
+    },
+    {
+      "timestamp": "07:19",
+      "text": "started doing tricks and things like he pretended to be roasted"
+    },
+    {
+      "timestamp": "07:22",
+      "text": "on the spit by the devil."
+    },
+    {
+      "timestamp": "07:25",
+      "text": "That is a cool act."
+    },
+    {
+      "timestamp": "07:26",
+      "text": "That's a cool end of the pier show."
+    },
+    {
+      "timestamp": "07:28",
+      "text": "Yeah, I can't see that."
+    },
+    {
+      "timestamp": "07:29",
+      "text": "And then one thing he did was he pretended to be Daniel from the Bible, who I don't know"
+    },
+    {
+      "timestamp": "07:33",
+      "text": "if you remember, he went into a lion's den and managed to talk the lion around."
+    },
+    {
+      "timestamp": "07:38",
+      "text": "But unfortunately, Reverend Harold was unable to talk the lion around, especially after he"
+    },
+    {
+      "timestamp": "07:44",
+      "text": "accidentally stood on the tail of one of them and was badly mauled."
+    },
+    {
+      "timestamp": "07:48",
+      "text": "Oh no."
+    },
+    {
+      "timestamp": "07:49",
+      "text": "And he sadly died two days later."
+    },
+    {
+      "timestamp": "07:51",
+      "text": "Oh dear."
+    },
+    {
+      "timestamp": "07:52",
+      "text": "So again, this is a bit of a sad story, but there are amusing parts to it."
+    },
+    {
+      "timestamp": "07:56",
+      "text": "Absolutely."
+    },
+    {
+      "timestamp": "07:57",
+      "text": "So many amusing moments."
+    },
+    {
+      "timestamp": "07:58",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "07:59",
+      "text": "So he was trying to clear his name while he was doing his act."
+    },
+    {
+      "timestamp": "08:02",
+      "text": "You say it was like when he was on the spit, any time he was back around facing the audience,"
+    },
+    {
+      "timestamp": "08:06",
+      "text": "would he quickly say,"
+    },
+    {
+      "timestamp": "08:07",
+      "text": "I'm totally innocent, nothing going on."
+    },
+    {
+      "timestamp": "08:09",
+      "text": "Oh yeah, then why are you being roasted by the devil on a spit?"
+    },
+    {
+      "timestamp": "08:14",
+      "text": "I think it was just any publicity is good publicity for his point."
+    },
+    {
+      "timestamp": "08:18",
+      "text": "Yes."
+    },
+    {
+      "timestamp": "08:19",
+      "text": "Yes."
+    },
+    {
+      "timestamp": "08:20",
+      "text": "Yes."
+    },
+    {
+      "timestamp": "08:21",
+      "text": "Right."
+    },
+    {
+      "timestamp": "08:22",
+      "text": "Goodness me."
+    },
+    {
+      "timestamp": "08:23",
+      "text": "Dan, you better have a story which is fundamentally sad, but which we can try and make amusing"
+    },
+    {
+      "timestamp": "08:28",
+      "text": "along the way."
+    },
+    {
+      "timestamp": "08:29",
+      "text": "try and find. While we're talking about someone being mauled and eaten by an animal, I'm going"
+    },
+    {
+      "timestamp": "08:34",
+      "text": "to bring it to someone being mauled and eaten by a plant."
+    },
+    {
+      "timestamp": "08:38",
+      "text": "Oh!"
+    },
+    {
+      "timestamp": "08:39",
+      "text": "Yeah, this is from Henry Biggs. And this is just a great bit of trivia about a very much"
+    },
+    {
+      "timestamp": "08:43",
+      "text": "loved film. It's the 1986 film Little Shop of Horrors. Which I've never seen, but it's"
+    },
+    {
+      "timestamp": "08:48",
+      "text": "meant to be amazing."
+    },
+    {
+      "timestamp": "08:49",
+      "text": "It's really great. I saw it a long, long time ago, so I've got vague memories of it."
+    },
+    {
+      "timestamp": "08:53",
+      "text": "But it's a giant sort of Venus flytrap-like plant that keeps growing and it has influence"
+    },
+    {
+      "timestamp": "08:59",
+      "text": "and it's it's a sentient plant basically. This is why I gave down this fact. And it sings songs."
+    },
+    {
+      "timestamp": "09:08",
+      "text": "Steve Martin was in it, Rick Moranis was in it, Miriam Margulies, a lot of big big names are in it."
+    },
+    {
+      "timestamp": "09:15",
+      "text": "And yeah, apparently by the time, because there's many stages of this man eating plant"
+    },
+    {
+      "timestamp": "09:19",
+      "text": "throughout the movie, but when it gets to its largest puppet stage, the puppeteers couldn't move"
+    },
+    {
+      "timestamp": "09:24",
+      "text": "it quick enough to go with the song it was meant to be singing. So when you see the film of that,"
+    },
+    {
+      "timestamp": "09:29",
+      "text": "they had to shoot it at half speed, which meant all the actors in it had to slow down"
+    },
+    {
+      "timestamp": "09:34",
+      "text": "at lip sync. So they had to act at half speed in order for it to work. And then it was made"
+    },
+    {
+      "timestamp": "09:40",
+      "text": "speedy up again. Which is very interesting because that this is a bit of behind the scenes."
+    },
+    {
+      "timestamp": "09:46",
+      "text": "Can I say this? Can I give this away? That's how it depends what it is. Well,"
+    },
+    {
+      "timestamp": "09:49",
+      "text": "that's how we record this podcast. Oh, yeah."
+    },
+    {
+      "timestamp": "09:52",
+      "text": "And it's to give ourselves time to think of jokes."
+    },
+    {
+      "timestamp": "09:58",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "09:59",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "10:00",
+      "text": "But now that you know that, imagine how long the gaps are after Andy tells us a joke."
+    },
+    {
+      "timestamp": "10:03",
+      "text": "They sound short."
+    },
+    {
+      "timestamp": "10:05",
+      "text": "Yeah, some great, some great extra facts about this thing, which is they, they needed a lot"
+    },
+    {
+      "timestamp": "10:12",
+      "text": "of old looking trash cans."
+    },
+    {
+      "timestamp": "10:13",
+      "text": "So the prop designer bought a bunch of new ones and went around the streets of the city"
+    },
+    {
+      "timestamp": "10:17",
+      "text": "that they were filming in."
+    },
+    {
+      "timestamp": "10:19",
+      "text": "And if she saw that someone had left an old, dirty trash can outside, she would barter"
+    },
+    {
+      "timestamp": "10:23",
+      "text": "with them to trade a new trash can to steal theirs."
+    },
+    {
+      "timestamp": "10:25",
+      "text": "So it's all genuine old trash cans that were collected."
+    },
+    {
+      "timestamp": "10:28",
+      "text": "That's a really good idea."
+    },
+    {
+      "timestamp": "10:29",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "10:30",
+      "text": "And it's the first movie that ever got nominated for an original song that had profanity in"
+    },
+    {
+      "timestamp": "10:34",
+      "text": "it."
+    },
+    {
+      "timestamp": "10:35",
+      "text": "So it was called Mean Green Mother from Out of Space was the song, and it was performed"
+    },
+    {
+      "timestamp": "10:38",
+      "text": "by Levi Stubbs from Friend of the Podcast, The Four Tops, who we spoke about not too"
+    },
+    {
+      "timestamp": "10:43",
+      "text": "long ago."
+    },
+    {
+      "timestamp": "10:44",
+      "text": "Yes."
+    },
+    {
+      "timestamp": "10:45",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "10:46",
+      "text": "And then there's an actor in it called Vincent Gardenia, who believes he was only picked"
+    },
+    {
+      "timestamp": "10:48",
+      "text": "because his name sounded planty."
+    },
+    {
+      "timestamp": "10:50",
+      "text": "Very good."
+    },
+    {
+      "timestamp": "10:51",
+      "text": "Here's one."
+    },
+    {
+      "timestamp": "10:52",
+      "text": "This comes in from Tim Ryan of Windsor, Ontario."
+    },
+    {
+      "timestamp": "10:56",
+      "text": "There's a neighborhood in Windsor, Ontario, which is called Old Sandwich Town."
+    },
+    {
+      "timestamp": "11:01",
+      "text": "Okay."
+    },
+    {
+      "timestamp": "11:01",
+      "text": "Named for the Earl of Sandwich."
+    },
+    {
+      "timestamp": "11:03",
+      "text": "And the area used to include Sandwich East, Sandwich South, and Sandwich West."
+    },
+    {
+      "timestamp": "11:08",
+      "text": "I am a graduate of Sandwich Secondary School, and my dad was one of the"
+    },
+    {
+      "timestamp": "11:12",
+      "text": "last Sandwich West police officers."
+    },
+    {
+      "timestamp": "11:16",
+      "text": "The town was renamed."
+    },
+    {
+      "timestamp": "11:17",
+      "text": "It's good, isn't it?"
+    },
+    {
+      "timestamp": "11:18",
+      "text": "That's really good."
+    },
+    {
+      "timestamp": "11:19",
+      "text": "There's a place called Sandwich in England in Kent, right?"
+    },
+    {
+      "timestamp": "11:21",
+      "text": "Yeah, there is."
+    },
+    {
+      "timestamp": "11:22",
+      "text": "Yes, I think it's-"
+    },
+    {
+      "timestamp": "11:23",
+      "text": "There's a famous golf course."
+    },
+    {
+      "timestamp": "11:25",
+      "text": "It's one of the, I think it might be one of the sink ports."
+    },
+    {
+      "timestamp": "11:27",
+      "text": "I think you might be right."
+    },
+    {
+      "timestamp": "11:28",
+      "text": "Well, and there's a famous sign which I have passed from time to time because I live in"
+    },
+    {
+      "timestamp": "11:31",
+      "text": "Kent, which is you have a town that's called Ham, and then you have a town that's called"
+    },
+    {
+      "timestamp": "11:35",
+      "text": "Sandwich, and it's on one sign, Ham that way, Sandwich, that sort of thing."
+    },
+    {
+      "timestamp": "11:38",
+      "text": "Anyway, so I just think this is a cool idea."
+    },
+    {
+      "timestamp": "11:41",
+      "text": "And I had a bit of a look at Old Sandwich Town, and it's home to something called the"
+    },
+    {
+      "timestamp": "11:45",
+      "text": "Duff Baby House."
+    },
+    {
+      "timestamp": "11:46",
+      "text": "As in Up the Duff."
+    },
+    {
+      "timestamp": "11:47",
+      "text": "I've seen Duff thea."
+    },
+    {
+      "timestamp": "11:49",
+      "text": "Well, it's named it's built by Alexander Duff and it was owned by James Baby."
+    },
+    {
+      "timestamp": "11:53",
+      "text": "So it's called the Duff."
+    },
+    {
+      "timestamp": "11:54",
+      "text": "But it's just an old house that they have."
+    },
+    {
+      "timestamp": "11:56",
+      "text": "And there's a museum there, I think."
+    },
+    {
+      "timestamp": "11:58",
+      "text": "But what a name, James Baby."
+    },
+    {
+      "timestamp": "12:00",
+      "text": "Yes, good."
+    },
+    {
+      "timestamp": "12:03",
+      "text": "I got on a rabbit hole."
+    },
+    {
+      "timestamp": "12:05",
+      "text": "Mr. Baby never sounds serious in any such."
+    },
+    {
+      "timestamp": "12:08",
+      "text": "Mr. Baby."
+    },
+    {
+      "timestamp": "12:10",
+      "text": "Please."
+    },
+    {
+      "timestamp": "12:12",
+      "text": "He was a very senior and eminent judge."
+    },
+    {
+      "timestamp": "12:14",
+      "text": "It's Judge Baby."
+    },
+    {
+      "timestamp": "12:18",
+      "text": "I think now we've said about different movies before, I think, because you have, what do"
+    },
+    {
+      "timestamp": "12:23",
+      "text": "you have?"
+    },
+    {
+      "timestamp": "12:24",
+      "text": "Boss Baby."
+    },
+    {
+      "timestamp": "12:25",
+      "text": "Boss Baby."
+    },
+    {
+      "timestamp": "12:26",
+      "text": "I think Judge Baby."
+    },
+    {
+      "timestamp": "12:27",
+      "text": "Alec Baldwin would be a shoo-in for Judge Baby as well."
+    },
+    {
+      "timestamp": "12:30",
+      "text": "Oh my goodness, that's a cute premise."
+    },
+    {
+      "timestamp": "12:34",
+      "text": "And I got so fascinated, like, how on earth can you end up being called James Baby?"
+    },
+    {
+      "timestamp": "12:38",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "12:39",
+      "text": "And it turns out this guy was cool."
+    },
+    {
+      "timestamp": "12:41",
+      "text": "He was born because Canada, obviously lots of French influence."
+    },
+    {
+      "timestamp": "12:45",
+      "text": "He was born Jacques Borbe, it's spelt baby but with an accent over the A, Jacques Borbe."
+    },
+    {
+      "timestamp": "12:54",
+      "text": "And then I think his family anglicized and so he became James Baby."
+    },
+    {
+      "timestamp": "13:00",
+      "text": "Imagine if all the songs with the word baby and we're all actually about him."
+    },
+    {
+      "timestamp": "13:06",
+      "text": "Oh baby, oh bobby, bobby, yeah, hit me bobby one more time, Santa bobby, yeah it's a great"
+    },
+    {
+      "timestamp": "13:17",
+      "text": "name, it's a great name baby, so thank you Tim for the fact, I love you bobby, okay here"
+    },
+    {
+      "timestamp": "13:25",
+      "text": "is one from Fraser Baverstock and Fraser says my fact brackets courtesy of my good friend"
+    },
+    {
+      "timestamp": "13:33",
+      "text": "Seiko, or Seiko, S-E-K-O, don't know who that is because there's no other context about Seiko."
+    },
+    {
+      "timestamp": "13:41",
+      "text": "But Fraser says, the sand tiger shark is notable for being neither a sand shark nor a tiger"
+    },
+    {
+      "timestamp": "13:47",
+      "text": "shark."
+    },
+    {
+      "timestamp": "13:50",
+      "text": "Fraser says it's probably one of the worst named creatures on the planet."
+    },
+    {
+      "timestamp": "13:54",
+      "text": "And it gets-"
+    },
+    {
+      "timestamp": "13:55",
+      "text": "Is it a shark?"
+    },
+    {
+      "timestamp": "13:56",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "13:57",
+      "text": "Well, it is."
+    },
+    {
+      "timestamp": "13:58",
+      "text": "Okay."
+    },
+    {
+      "timestamp": "13:59",
+      "text": "But it gets worse."
+    },
+    {
+      "timestamp": "14:00",
+      "text": "common names are the grey nurse shark, but it's actually yellowish-beige in colour, and"
+    },
+    {
+      "timestamp": "14:05",
+      "text": "it's also not a nurse shark. It's sometimes called a blue nurse sand tiger, but it's not"
+    },
+    {
+      "timestamp": "14:12",
+      "text": "a sand shark or a tiger shark or a nurse shark or is blue, and sometimes it's called a spotted"
+    },
+    {
+      "timestamp": "14:19",
+      "text": "ragged tooth shark. That one's actually quite true, but not very nice. The shark says Fraser."
+    },
+    {
+      "timestamp": "14:26",
+      "text": "And even the Latin name is Carcharius torus, and torus means bull, but it isn't closely"
+    },
+    {
+      "timestamp": "14:34",
+      "text": "related to bull sharks either."
+    },
+    {
+      "timestamp": "14:38",
+      "text": "And Fraser said the confusingly named wonder is critically endangered and there's a real"
+    },
+    {
+      "timestamp": "14:42",
+      "text": "risk it could go extinct before we settle on an unambiguous name for it."
+    },
+    {
+      "timestamp": "14:47",
+      "text": "Oh my god."
+    },
+    {
+      "timestamp": "14:48",
+      "text": "So there you go."
+    },
+    {
+      "timestamp": "14:49",
+      "text": "I wonder if it's going extinct because every time they go to look for it, they go, what"
+    },
+    {
+      "timestamp": "14:52",
+      "text": "are we looking for?"
+    },
+    {
+      "timestamp": "14:53",
+      "text": "It's the tiger bull shark."
+    },
+    {
+      "timestamp": "14:55",
+      "text": "Yeah, yeah. Look for a blue tiger shark. Well, that's not it."
+    },
+    {
+      "timestamp": "15:02",
+      "text": "Wonderful."
+    },
+    {
+      "timestamp": "15:03",
+      "text": "I've got one here from Woody, and I'm going to pivot into the one that comes after. So just"
+    },
+    {
+      "timestamp": "15:07",
+      "text": "very quickly, Woody has said that the Attenborough Nature Reserve in Nottinghamshire"
+    },
+    {
+      "timestamp": "15:12",
+      "text": "was opened by David Attenborough, and it is named after the village of Attenborough,"
+    },
+    {
+      "timestamp": "15:17",
+      "text": "which is right next to it. Nothing to do with David Attenborough."
+    },
+    {
+      "timestamp": "15:20",
+      "text": "That's one for the second book."
+    },
+    {
+      "timestamp": "15:21",
+      "text": "Yeah, he does say dubious follow-up, David's family is from Nottinghamshire, so it's only fair to assume he was named after the area."
+    },
+    {
+      "timestamp": "15:28",
+      "text": "OK."
+    },
+    {
+      "timestamp": "15:29",
+      "text": "But this is from Nils Lindhult, who says, this is fascinating, a scientist called Brent Seals is reading burnt scrolls that are more than 2000 years old without opening them."
+    },
+    {
+      "timestamp": "15:40",
+      "text": "And these were in the news, they're carbonized when Mount Vesuvius erupted in 79 AD, and they are so fragile that to physically open them would destroy them."
+    },
+    {
+      "timestamp": "15:48",
+      "text": "So instead, Seals and his team are using x-ray CT scans and AI to virtually unwrap the scroll so they can detect the ink inside."
+    },
+    {
+      "timestamp": "15:56",
+      "text": "Now, our friend here Nils is Swedish Norwegian."
+    },
+    {
+      "timestamp": "15:59",
+      "text": "He said I found his name somewhat amusing because Brent means burned in Norwegian, while Seals sounds like Seals."
+    },
+    {
+      "timestamp": "16:07",
+      "text": "It sounds the most exactly the same."
+    },
+    {
+      "timestamp": "16:09",
+      "text": "Oh my god, but now you say it."
+    },
+    {
+      "timestamp": "16:12",
+      "text": "Seals, Seals, do sound the same."
+    },
+    {
+      "timestamp": "16:14",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "16:15",
+      "text": "good we agree okay so he is in a way burnt seals reading burnt seals love it"
+    },
+    {
+      "timestamp": "16:27",
+      "text": "yeah absolutely love it you're talking about seals as in seals that hold"
+    },
+    {
+      "timestamp": "16:30",
+      "text": "scrolls together no he's talking about the marine mammals and they were"
+    },
+    {
+      "timestamp": "16:34",
+      "text": "actually the load of those in Vesuvius the circus was in town oh my god what"
+    },
+    {
+      "timestamp": "16:37",
+      "text": "Seals."
+    },
+    {
+      "timestamp": "16:38",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "16:39",
+      "text": "Sounds like Seals."
+    },
+    {
+      "timestamp": "16:40",
+      "text": "It does actually."
+    },
+    {
+      "timestamp": "16:41",
+      "text": "It doesn't pay."
+    },
+    {
+      "timestamp": "16:42",
+      "text": "And Seals."
+    },
+    {
+      "timestamp": "16:43",
+      "text": "And Seals."
+    },
+    {
+      "timestamp": "16:44",
+      "text": "Stop the podcast."
+    },
+    {
+      "timestamp": "16:51",
+      "text": "Stop the podcast."
+    },
+    {
+      "timestamp": "16:52",
+      "text": "Hi everyone."
+    },
+    {
+      "timestamp": "16:53",
+      "text": "We'd like to let you know that this week we are sponsored by us."
+    },
+    {
+      "timestamp": "16:58",
+      "text": "Our jolly old selves."
+    },
+    {
+      "timestamp": "17:00",
+      "text": "Yes."
+    },
+    {
+      "timestamp": "17:01",
+      "text": "We sold out and we decided to advertise Club Fish."
+    },
+    {
+      "timestamp": "17:05",
+      "text": "Absolutely."
+    },
+    {
+      "timestamp": "17:06",
+      "text": "This year we are doing our first ever Club Fish sale."
+    },
+    {
+      "timestamp": "17:10",
+      "text": "get 20% off and that doesn't mean that you can just get rid of Andy because that would be 25%"
+    },
+    {
+      "timestamp": "17:16",
+      "text": "off the podcast. We have to keep a foot. What it means is that any of the tiers you want to join"
+    },
+    {
+      "timestamp": "17:24",
+      "text": "in club fish whether it's dual citizenship where you get our amazing droppers align show whether"
+    },
+    {
+      "timestamp": "17:28",
+      "text": "it is plenty more fish where you get longer episodes of fish or whether it is friends of"
+    },
+    {
+      "timestamp": "17:33",
+      "text": "the podcast where you get your own fact to be your very own forever and there's lots of other"
+    },
+    {
+      "timestamp": "17:38",
+      "text": "of the merch and other things as well,"
+    },
+    {
+      "timestamp": "17:40",
+      "text": "but whatever you go for, you can get one fifth off."
+    },
+    {
+      "timestamp": "17:43",
+      "text": "That is right."
+    },
+    {
+      "timestamp": "17:43",
+      "text": "All you have to do to get that is go to patreon.com"
+    },
+    {
+      "timestamp": "17:47",
+      "text": "slash clubfish and use the code fishmus at checkout."
+    },
+    {
+      "timestamp": "17:52",
+      "text": "Do you get it?"
+    },
+    {
+      "timestamp": "17:53",
+      "text": "I get it."
+    },
+    {
+      "timestamp": "17:54",
+      "text": "I get it."
+    },
+    {
+      "timestamp": "17:55",
+      "text": "One thing that we really want to say is that"
+    },
+    {
+      "timestamp": "17:57",
+      "text": "if you are giving this gift to someone else,"
+    },
+    {
+      "timestamp": "17:59",
+      "text": "then there are weird sort of T's and C's"
+    },
+    {
+      "timestamp": "18:02",
+      "text": "that exist in Patreon that we can't get around,"
+    },
+    {
+      "timestamp": "18:04",
+      "text": "which means that the best way kind of to do it"
+    },
+    {
+      "timestamp": "18:06",
+      "text": "is to give your friend the money"
+    },
+    {
+      "timestamp": "18:09",
+      "text": "and then get them to pay for it themselves"
+    },
+    {
+      "timestamp": "18:11",
+      "text": "because otherwise there's a little thing"
+    },
+    {
+      "timestamp": "18:12",
+      "text": "where you might not get the merchandise."
+    },
+    {
+      "timestamp": "18:14",
+      "text": "All the T's and C's are there."
+    },
+    {
+      "timestamp": "18:15",
+      "text": "We've been explicit as possible"
+    },
+    {
+      "timestamp": "18:17",
+      "text": "to explain to everyone exactly what happens"
+    },
+    {
+      "timestamp": "18:19",
+      "text": "because we're not exactly massively thrilled"
+    },
+    {
+      "timestamp": "18:21",
+      "text": "about it ourselves."
+    },
+    {
+      "timestamp": "18:22",
+      "text": "But yeah, go to patreon.com slash clubfish"
+    },
+    {
+      "timestamp": "18:25",
+      "text": "for more details on our sale."
+    },
+    {
+      "timestamp": "18:28",
+      "text": "And Merry Christmas."
+    },
+    {
+      "timestamp": "18:30",
+      "text": "And Happy New Year."
+    },
+    {
+      "timestamp": "18:31",
+      "text": "Apart from the sale only goes to the 21st of December."
+    },
+    {
+      "timestamp": "18:34",
+      "text": "Get in before then."
+    },
+    {
+      "timestamp": "18:35",
+      "text": "On with the show."
+    },
+    {
+      "timestamp": "18:36",
+      "text": "the podcast. I've got one more. This is from Erin from Essex. Oh yeah. And Erin's fact is just,"
+    },
+    {
+      "timestamp": "18:48",
+      "text": "it's a bit of nominative determinism but she phrases it so nicely that I thought I'd share it."
+    },
+    {
+      "timestamp": "18:53",
+      "text": "One of the best inventors in the world at the moment, and we're in horse world. Equestrianism."
+    },
+    {
+      "timestamp": "18:59",
+      "text": "Equestrianism is a woman named Roz Cantor. Oh yeah. And her horse is called Lordships Gruffalo"
+    },
+    {
+      "timestamp": "19:06",
+      "text": "and she's won the badminton horse trials confusingly named again I would say"
+    },
+    {
+      "timestamp": "19:10",
+      "text": "because none of the horses play although if we do horse polo horse badminton"
+    },
+    {
+      "timestamp": "19:17",
+      "text": "doesn't feel far off a sport giant net multiple horses on either side hind legs"
+    },
+    {
+      "timestamp": "19:22",
+      "text": "no you've got a human on the horse oh sorry sorry yeah yeah I thought we was"
+    },
+    {
+      "timestamp": "19:27",
+      "text": "trapping badminton brackets to the horses forelegs because I thought you"
+    },
+    {
+      "timestamp": "19:32",
+      "text": "hitting the horse over instead of the shuttlecock. So we all had different ways of imagining this."
+    },
+    {
+      "timestamp": "19:37",
+      "text": "This is confusing, you're right. Anyway, she's won the badminton horse trials three times"
+    },
+    {
+      "timestamp": "19:43",
+      "text": "in the last four years, and it's apparently an enormous achievement to make it round the"
+    },
+    {
+      "timestamp": "19:48",
+      "text": "course at all. Oh yeah, it is. I didn't know that. In 2026, her wind set a course record,"
+    },
+    {
+      "timestamp": "19:53",
+      "text": "and Roscanta did so only 16 weeks after giving birth. Wow. And Erin finishes by saying,"
+    },
+    {
+      "timestamp": "20:00",
+      "text": "still, I'd rather ride a massive horse at a flat-out gallop towards a solid five-foot fence than have"
+    },
+    {
+      "timestamp": "20:05",
+      "text": "to present with Dan, Andy and James 16 weeks after having a baby. Oh, so who was this by?"
+    },
+    {
+      "timestamp": "20:12",
+      "text": "They're in from Essex. Oh, okay. Hope Hannah is holding up okay. Anna had a bit longer off."
+    },
+    {
+      "timestamp": "20:17",
+      "text": "Yeah. Not off, not off, not off. Anna's maternity leave was a bit longer than 16 weeks"
+    },
+    {
+      "timestamp": "20:24",
+      "text": "of her holidays."
+    },
+    {
+      "timestamp": "20:27",
+      "text": "No, no, no, no."
+    },
+    {
+      "timestamp": "20:30",
+      "text": "Well let's get Andy out of this quickly by heading to the greatest moment of this show"
+    },
+    {
+      "timestamp": "20:36",
+      "text": "where we get to go through our 12-year archive of headlines and pick out a bunch for custodianship"
+    },
+    {
+      "timestamp": "20:42",
+      "text": "for people who belong to our secret club Clubfish, which is on Patreon."
+    },
+    {
+      "timestamp": "20:46",
+      "text": "If you want to join that, patreon.com slash clubfish."
+    },
+    {
+      "timestamp": "20:49",
+      "text": "And so we've got eight new custodians to give facts out to who would like to go first."
+    },
+    {
+      "timestamp": "20:53",
+      "text": "I will go first, if I may, this fact is now under the custodianship of Kenny Gabriel's."
+    },
+    {
+      "timestamp": "21:01",
+      "text": "And Kenny, your fact is that the first ever wristwatch doubled up as a thermometer."
+    },
+    {
+      "timestamp": "21:06",
+      "text": "But you did have to stick it up your bum, unfortunately it was a ritual thermometer."
+    },
+    {
+      "timestamp": "21:12",
+      "text": "That is the old joke about the doctor who's lost his wristwatch."
+    },
+    {
+      "timestamp": "21:17",
+      "text": "I think back in the day they tried to make wristwatches, even like we're talking like"
+    },
+    {
+      "timestamp": "21:21",
+      "text": "1940s here, in the 50s, do things like tell you if it looked like you were going to have a heart"
+    },
+    {
+      "timestamp": "21:27",
+      "text": "attack. Like there was always these little methods whereby they were trying to..."
+    },
+    {
+      "timestamp": "21:31",
+      "text": "Zeppo Marx of the Marx Brothers invented a wristwatch that supposedly was designed for that."
+    },
+    {
+      "timestamp": "21:37",
+      "text": "Really? And so temperature feels like quite an easy one to do."
+    },
+    {
+      "timestamp": "21:41",
+      "text": "It's on your wrist and it's so close to your pulse."
+    },
+    {
+      "timestamp": "21:43",
+      "text": "Your pulse is close there, isn't it?"
+    },
+    {
+      "timestamp": "21:45",
+      "text": "Yeah, exactly."
+    },
+    {
+      "timestamp": "21:46",
+      "text": "Your pulse is all the way through you, but you can feel it in your wrist."
+    },
+    {
+      "timestamp": "21:48",
+      "text": "Here's another one that goes out to Jesper Halmerchute, and I apologize Jesper for pronouncing"
+    },
+    {
+      "timestamp": "21:56",
+      "text": "your name slightly wrong, as I'm sure I've done, if not very wrong, but your fact nonetheless"
+    },
+    {
+      "timestamp": "22:01",
+      "text": "is that heart surgeons now perform surgery while wearing 3D glasses."
+    },
+    {
+      "timestamp": "22:07",
+      "text": "Really?"
+    },
+    {
+      "timestamp": "22:08",
+      "text": "Pretty cool, because they're watching Avatar 3 at the same time, because they can't concentrate"
+    },
+    {
+      "timestamp": "22:14",
+      "text": "and they've done surgery before."
+    },
+    {
+      "timestamp": "22:15",
+      "text": "It's all robots now doing it."
+    },
+    {
+      "timestamp": "22:17",
+      "text": "Interesting."
+    },
+    {
+      "timestamp": "22:18",
+      "text": "probably a fight that was done in the era of 3D movies and avatars and all that kind"
+    },
+    {
+      "timestamp": "22:24",
+      "text": "of stuff, which has kind of gone by the by a little bit now."
+    },
+    {
+      "timestamp": "22:28",
+      "text": "Every time 3D movies come up, almost everyone forms a wordless compact to kill this technology"
+    },
+    {
+      "timestamp": "22:33",
+      "text": "again."
+    },
+    {
+      "timestamp": "22:34",
+      "text": "Every time it comes back, we will kill it again."
+    },
+    {
+      "timestamp": "22:36",
+      "text": "It does keep coming back, but it comes back in moments of stagnant technology with films."
+    },
+    {
+      "timestamp": "22:40",
+      "text": "That's apparently what it does."
+    },
+    {
+      "timestamp": "22:41",
+      "text": "It has its moment, disappears and comes back."
+    },
+    {
+      "timestamp": "22:44",
+      "text": "I remember talking to my friend who is a surgeon, brain surgeon, but he said, yeah, we use 3D"
+    },
+    {
+      "timestamp": "22:49",
+      "text": "glasses as well."
+    },
+    {
+      "timestamp": "22:50",
+      "text": "Interesting."
+    },
+    {
+      "timestamp": "22:51",
+      "text": "Brain surgery."
+    },
+    {
+      "timestamp": "22:52",
+      "text": "So yeah, it is."
+    },
+    {
+      "timestamp": "22:53",
+      "text": "Oh, this was your fake down."
+    },
+    {
+      "timestamp": "22:54",
+      "text": "Apparently the idea is that lots of heart surgery, you have a camera anyway, or you're"
+    },
+    {
+      "timestamp": "22:56",
+      "text": "inside with a camera and you need to wear 3D glasses just to get better perception"
+    },
+    {
+      "timestamp": "22:59",
+      "text": "of what..."
+    },
+    {
+      "timestamp": "23:00",
+      "text": "I see."
+    },
+    {
+      "timestamp": "23:01",
+      "text": "Your depth perception of how close..."
+    },
+    {
+      "timestamp": "23:02",
+      "text": "So it's like, it is a camera that's doing and you're looking at a screen because otherwise"
+    },
+    {
+      "timestamp": "23:07",
+      "text": "the person you're doing surgery on is 3D anyway, so you wouldn't necessarily need"
+    },
+    {
+      "timestamp": "23:10",
+      "text": "the glasses."
+    },
+    {
+      "timestamp": "23:11",
+      "text": "No, that's..."
+    },
+    {
+      "timestamp": "23:12",
+      "text": "So it chops someone's leg off."
+    },
+    {
+      "timestamp": "23:13",
+      "text": "Exactly."
+    },
+    {
+      "timestamp": "23:14",
+      "text": "Yeah, exactly."
+    },
+    {
+      "timestamp": "23:15",
+      "text": "Oddly, they've gone into two dimensions and then they have to go back into three."
+    },
+    {
+      "timestamp": "23:19",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "23:20",
+      "text": "That's mad."
+    },
+    {
+      "timestamp": "23:21",
+      "text": "Isn't that nuts?"
+    },
+    {
+      "timestamp": "23:22",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "23:23",
+      "text": "It is wild."
+    },
+    {
+      "timestamp": "23:24",
+      "text": "Clever sausages."
+    },
+    {
+      "timestamp": "23:25",
+      "text": "And I think they use just the standard 3D glasses that you would get at the cinema."
+    },
+    {
+      "timestamp": "23:29",
+      "text": "They're not like specially made."
+    },
+    {
+      "timestamp": "23:30",
+      "text": "They're like Jurassic Park themed little cardboard jobbies."
+    },
+    {
+      "timestamp": "23:32",
+      "text": "Yes, exactly."
+    },
+    {
+      "timestamp": "23:33",
+      "text": "Minions."
+    },
+    {
+      "timestamp": "23:34",
+      "text": "That's incredible."
+    },
+    {
+      "timestamp": "23:35",
+      "text": "Your doctor comes in wearing minion glasses."
+    },
+    {
+      "timestamp": "23:37",
+      "text": "Hello!"
+    },
+    {
+      "timestamp": "23:38",
+      "text": "They pull out of your spleen and put it in a popcorn bucket."
+    },
+    {
+      "timestamp": "23:43",
+      "text": "Okay, here is one more. This one is under the custodianship now of Karen Venkabach. And"
+    },
+    {
+      "timestamp": "23:51",
+      "text": "Karen, your fact is that one day we may all be drinking pigeon milk."
+    },
+    {
+      "timestamp": "23:57",
+      "text": "Mmm, roll up that day. It's been years. I've been waiting, eagerly."
+    },
+    {
+      "timestamp": "24:01",
+      "text": "SC, it says in our thing. It says Steve Colgan."
+    },
+    {
+      "timestamp": "24:04",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "24:05",
+      "text": "Steve Colgan, who has a new book out, by the way."
+    },
+    {
+      "timestamp": "24:07",
+      "text": "He does."
+    },
+    {
+      "timestamp": "24:08",
+      "text": "He does."
+    },
+    {
+      "timestamp": "24:09",
+      "text": "About British folklore."
+    },
+    {
+      "timestamp": "24:10",
+      "text": "Yeah, it looks really good."
+    },
+    {
+      "timestamp": "24:12",
+      "text": "So, if you don't know who Steve is, then definitely Google his name."
+    },
+    {
+      "timestamp": "24:15",
+      "text": "He worked for QI for many years, and yet he thought that we would all be drinking pigeon"
+    },
+    {
+      "timestamp": "24:21",
+      "text": "milk in the future."
+    },
+    {
+      "timestamp": "24:22",
+      "text": "So he's bullshit, forget the milk."
+    },
+    {
+      "timestamp": "24:25",
+      "text": "The fact remains true that one day we may all be drinking pigeon milk."
+    },
+    {
+      "timestamp": "24:29",
+      "text": "He doesn't specify what year, it could be the year 5000."
+    },
+    {
+      "timestamp": "24:31",
+      "text": "There might be more pigeons than cows out there, I wouldn't like to call it, and now"
+    },
+    {
+      "timestamp": "24:35",
+      "text": "you'll get less milk per pigeon."
+    },
+    {
+      "timestamp": "24:37",
+      "text": "But if you strap enough pigeons together, much like the Porsche 550 Spiders, imagine pulling"
+    },
+    {
+      "timestamp": "24:46",
+      "text": "up in your Spidermobile to the pigeon milk parlor, a better future than we could have"
+    },
+    {
+      "timestamp": "24:50",
+      "text": "had."
+    },
+    {
+      "timestamp": "24:51",
+      "text": "I think that pigeon milk contains more of certain nutrients, doesn't it?"
+    },
+    {
+      "timestamp": "24:55",
+      "text": "I bet it does."
+    },
+    {
+      "timestamp": "24:56",
+      "text": "But also, I don't think it's milk per se."
+    },
+    {
+      "timestamp": "24:59",
+      "text": "I think it's very milky, but they're not mammals."
+    },
+    {
+      "timestamp": "25:03",
+      "text": "So I think it's a different thing to mammalian milk."
+    },
+    {
+      "timestamp": "25:08",
+      "text": "Yes, in fact it's regurgitated from their crop, which is a little pouch."
+    },
+    {
+      "timestamp": "25:17",
+      "text": "In fairness, is that any more weird than pulling on the teat of a cow?"
+    },
+    {
+      "timestamp": "25:21",
+      "text": "Do you know what yes it is?"
+    },
+    {
+      "timestamp": "25:27",
+      "text": "But is it just culture that's making you think that way?"
+    },
+    {
+      "timestamp": "25:29",
+      "text": "Yes, I think it is culture."
+    },
+    {
+      "timestamp": "25:31",
+      "text": "B vomit, we eat B vomit on our toast without a second thought."
+    },
+    {
+      "timestamp": "25:34",
+      "text": "Yeah, okay."
+    },
+    {
+      "timestamp": "25:36",
+      "text": "So what's wrong with pigeon vomit?"
+    },
+    {
+      "timestamp": "25:37",
+      "text": "What's wrong with pigeon vomit?"
+    },
+    {
+      "timestamp": "25:38",
+      "text": "Maybe we can accelerate it one day being available."
+    },
+    {
+      "timestamp": "25:41",
+      "text": "If everyone listening to this right now, next time you go into Starbucks and they say,"
+    },
+    {
+      "timestamp": "25:44",
+      "text": "what kind of milk?"
+    },
+    {
+      "timestamp": "25:45",
+      "text": "Oak."
+    },
+    {
+      "timestamp": "25:45",
+      "text": "Oak?"
+    },
+    {
+      "timestamp": "25:46",
+      "text": "Oak."
+    },
+    {
+      "timestamp": "25:47",
+      "text": "Sorry."
+    },
+    {
+      "timestamp": "25:49",
+      "text": "You don't drink oak?"
+    },
+    {
+      "timestamp": "25:51",
+      "text": "Do you know what?"
+    },
+    {
+      "timestamp": "25:52",
+      "text": "Margate has changed you."
+    },
+    {
+      "timestamp": "25:56",
+      "text": "Just ask for pigeon next time you're in Starbucks,"
+    },
+    {
+      "timestamp": "25:58",
+      "text": "and let's see if they suddenly bring it in."
+    },
+    {
+      "timestamp": "26:00",
+      "text": "I think that's a really good idea. All right, let me read one here. This is for Lucy Moore."
+    },
+    {
+      "timestamp": "26:05",
+      "text": "Your fact is now books used to be stacked with their spines facing inwards. Yes, that's good."
+    },
+    {
+      "timestamp": "26:12",
+      "text": "Oh, it's terrible. Oh, I mean, it's a good fact. Great fact. Stupid idea. Horrible situation."
+    },
+    {
+      "timestamp": "26:17",
+      "text": "Oh, but is it just culture change that's made you think that that's a bad idea?"
+    },
+    {
+      "timestamp": "26:21",
+      "text": "No, I think practically it's a terrible idea, because how would you know what was in the"
+    },
+    {
+      "timestamp": "26:25",
+      "text": "books? You don't. And also, this is a thing that I don't know if I said it at the time"
+    },
+    {
+      "timestamp": "26:29",
+      "text": "when we recorded this, I feel like it was a few years later, this became a trend. A lot of people,"
+    },
+    {
+      "timestamp": "26:33",
+      "text": "when they were posting what their houses and rooms looked like on Instagram, there's a whole"
+    },
+    {
+      "timestamp": "26:37",
+      "text": "thing of just having your books facing inward. There's a whole thing of colour coding your"
+    },
+    {
+      "timestamp": "26:41",
+      "text": "bookshelves now, so that they all sit with the same oranges and blues and so on."
+    },
+    {
+      "timestamp": "26:45",
+      "text": "I don't mind that."
+    },
+    {
+      "timestamp": "26:46",
+      "text": "No, that's fair enough. I do."
+    },
+    {
+      "timestamp": "26:47",
+      "text": "But as long as you, I think as long as you don't, as long as you know where your books are,"
+    },
+    {
+      "timestamp": "26:52",
+      "text": "I think you should do what you like with them."
+    },
+    {
+      "timestamp": "26:53",
+      "text": "You do whatever you want, absolutely."
+    },
+    {
+      "timestamp": "26:55",
+      "text": "But don't expect that to come round and compliment them."
+    },
+    {
+      "timestamp": "26:58",
+      "text": "And just walk around clapping your brilliant colour codes."
+    },
+    {
+      "timestamp": "27:02",
+      "text": "Oh, very nice."
+    },
+    {
+      "timestamp": "27:03",
+      "text": "Oh, spine inwards."
+    },
+    {
+      "timestamp": "27:04",
+      "text": "Oh, it's bullshit."
+    },
+    {
+      "timestamp": "27:07",
+      "text": "Come on."
+    },
+    {
+      "timestamp": "27:08",
+      "text": "I saw a picture of someone who had colour-coded bucks,"
+    },
+    {
+      "timestamp": "27:13",
+      "text": "and for Christmas, they had shaped the colour coding,"
+    },
+    {
+      "timestamp": "27:16",
+      "text": "so all the green ones were in the shape of a Christmas tree."
+    },
+    {
+      "timestamp": "27:20",
+      "text": "Dan, we'll see a few of you on that."
+    },
+    {
+      "timestamp": "27:22",
+      "text": "Three years in jail."
+    },
+    {
+      "timestamp": "27:23",
+      "text": "Wow!"
+    },
+    {
+      "timestamp": "27:24",
+      "text": "You're such a relaxed guy, you're a bit of an old book fascist, eh?"
+    },
+    {
+      "timestamp": "27:29",
+      "text": "Book fascist?"
+    },
+    {
+      "timestamp": "27:30",
+      "text": "Or just someone with taste?"
+    },
+    {
+      "timestamp": "27:32",
+      "text": "No, I have seen that, that looks cool."
+    },
+    {
+      "timestamp": "27:34",
+      "text": "I can imagine in Dan's fascist world where Dan is the fascist leader of Britain, instead"
+    },
+    {
+      "timestamp": "27:40",
+      "text": "of having book burnings, they would just have book turnings."
+    },
+    {
+      "timestamp": "27:46",
+      "text": "I think I would really stick out as the fascist get-together, as someone who shouldn't really"
+    },
+    {
+      "timestamp": "27:50",
+      "text": "be there."
+    },
+    {
+      "timestamp": "27:51",
+      "text": "Kim Jong Un, Putin, the Ayatollah, yeah, yeah."
+    },
+    {
+      "timestamp": "27:56",
+      "text": "What have you got going on, Dan?"
+    },
+    {
+      "timestamp": "27:57",
+      "text": "Oh man, this guy did a tree shape with his bookshelf."
+    },
+    {
+      "timestamp": "28:01",
+      "text": "Anyway, we're going to have like some oak milk."
+    },
+    {
+      "timestamp": "28:07",
+      "text": "This one goes out to Alex Smick, a great name."
+    },
+    {
+      "timestamp": "28:12",
+      "text": "The fact is, in 2015, the Egyptian government"
+    },
+    {
+      "timestamp": "28:15",
+      "text": "accidentally sent an internal memo"
+    },
+    {
+      "timestamp": "28:17",
+      "text": "on how to crush the press to the press."
+    },
+    {
+      "timestamp": "28:21",
+      "text": "Brilliant."
+    },
+    {
+      "timestamp": "28:22",
+      "text": "Probably it's that thing where you accidentally send the text to the person the text is about,"
+    },
+    {
+      "timestamp": "28:27",
+      "text": "which we've all done."
+    },
+    {
+      "timestamp": "28:28",
+      "text": "Oh yeah."
+    },
+    {
+      "timestamp": "28:29",
+      "text": "It's so embarrassing when it happens."
+    },
+    {
+      "timestamp": "28:30",
+      "text": "I think the trick is not to say anything bad in the texts or emails."
+    },
+    {
+      "timestamp": "28:34",
+      "text": "Just be nice to everyone all the time and it doesn't matter who you send them to."
+    },
+    {
+      "timestamp": "28:38",
+      "text": "I know, but that would be me cutting off one of my main gifts, which is thinking and saying"
+    },
+    {
+      "timestamp": "28:42",
+      "text": "cruel and hurtful things."
+    },
+    {
+      "timestamp": "28:44",
+      "text": "It is a gift."
+    },
+    {
+      "timestamp": "28:50",
+      "text": "What would you say are your main attributes you can bring to this job?"
+    },
+    {
+      "timestamp": "28:54",
+      "text": "Oh well, you won't know about them, but I'm going to be immensely hurtful about you and"
+    },
+    {
+      "timestamp": "28:59",
+      "text": "the company once."
+    },
+    {
+      "timestamp": "29:01",
+      "text": "You might accidentally read one of them, or you'll read them at the tribunal, no doubt."
+    },
+    {
+      "timestamp": "29:06",
+      "text": "Okay, here is one more."
+    },
+    {
+      "timestamp": "29:07",
+      "text": "This one is now under the custodianship of Donna Bruma."
+    },
+    {
+      "timestamp": "29:11",
+      "text": "And Donna, your fact is that the way to defeat the British Royal Navy's most advanced"
+    },
+    {
+      "timestamp": "29:16",
+      "text": "destroyer is to put it in warm water it's made out of bath bombs oh my god i had my first bath bomb"
+    },
+    {
+      "timestamp": "29:26",
+      "text": "the other day your first bath bomb yeah really uh it was a pretty cool one it was called james bomb"
+    },
+    {
+      "timestamp": "29:32",
+      "text": "and it was black and white and i had a little tie on the front really looked like a kind of super"
+    },
+    {
+      "timestamp": "29:37",
+      "text": "cool like underlying misogynist yeah that's what they told the does yeah yeah i thought they were"
+    },
+    {
+      "timestamp": "29:46",
+      "text": "I've only seen them for kids, but are they for adults as well?"
+    },
+    {
+      "timestamp": "29:48",
+      "text": "I guess I are."
+    },
+    {
+      "timestamp": "29:49",
+      "text": "Those are for rabbits as well?"
+    },
+    {
+      "timestamp": "29:50",
+      "text": "For sure."
+    },
+    {
+      "timestamp": "29:50",
+      "text": "Yeah, right, cool."
+    },
+    {
+      "timestamp": "29:51",
+      "text": "Now I've only used them for the kids, so I didn't..."
+    },
+    {
+      "timestamp": "29:53",
+      "text": "I can see what all the fuss was about."
+    },
+    {
+      "timestamp": "29:54",
+      "text": "I'm sorry if that makes me sound old-fashioned."
+    },
+    {
+      "timestamp": "29:56",
+      "text": "It feels grotty to me when I see it going all through."
+    },
+    {
+      "timestamp": "29:59",
+      "text": "It feels like chemicals when I see a bath bomb go off in the..."
+    },
+    {
+      "timestamp": "30:01",
+      "text": "Here we are."
+    },
+    {
+      "timestamp": "30:03",
+      "text": "But I didn't..."
+    },
+    {
+      "timestamp": "30:03",
+      "text": "It was a bit like, you know, when you get a fruity tea or a herbal tea,"
+    },
+    {
+      "timestamp": "30:07",
+      "text": "and it smells incredible, but it tastes a bit more muted."
+    },
+    {
+      "timestamp": "30:10",
+      "text": "You shouldn't have been tasting your bath water."
+    },
+    {
+      "timestamp": "30:12",
+      "text": "That's a bit weird."
+    },
+    {
+      "timestamp": "30:13",
+      "text": "Well, I had to sample it before I bottle it for the cameo fans."
+    },
+    {
+      "timestamp": "30:20",
+      "text": "I'm a bit extreme for cameo, but I'm not extreme enough for any fans, so I found a happy medium."
+    },
+    {
+      "timestamp": "30:25",
+      "text": "Amazing."
+    },
+    {
+      "timestamp": "30:26",
+      "text": "Let's do another one."
+    },
+    {
+      "timestamp": "30:27",
+      "text": "This is for Karen Wong."
+    },
+    {
+      "timestamp": "30:28",
+      "text": "Karen, your fact is, in 1998, Singapore held a beauty contest where 60% of the judging"
+    },
+    {
+      "timestamp": "30:34",
+      "text": "marks were for how good the contestants' website was."
+    },
+    {
+      "timestamp": "30:38",
+      "text": "Brilliant."
+    },
+    {
+      "timestamp": "30:39",
+      "text": "I mean, this is 1998, but we still have beauty contests, don't we?"
+    },
+    {
+      "timestamp": "30:43",
+      "text": "I never looked into well, we we know that there's ones for animals like camels and stuff like that"
+    },
+    {
+      "timestamp": "30:50",
+      "text": "I think I think this world and stuff is still going on those haven't been cancelled yet for"
+    },
+    {
+      "timestamp": "30:54",
+      "text": "Sexism think the camel ones. No, no, but I think a miss world is still going. I think it is"
+    },
+    {
+      "timestamp": "30:58",
+      "text": "Yeah, I think there was a bit of controversy in the news a while back because one of the the guy running it was"
+    },
+    {
+      "timestamp": "31:05",
+      "text": "Was was calling them all stupid and like really hounding them and they all walked out"
+    },
+    {
+      "timestamp": "31:08",
+      "text": "Right. Was it Donald Trump? It would very well have been, but it wasn't in this case."
+    },
+    {
+      "timestamp": "31:13",
+      "text": "I think he said this year, like they said, how are you doing in Venezuela? Because they ousted"
+    },
+    {
+      "timestamp": "31:18",
+      "text": "Maduro or whatever it was. And he said, oh, well, I'm really, I know a lot about Venezuela,"
+    },
+    {
+      "timestamp": "31:24",
+      "text": "because I used to run the beauty contest and a lot of Venezuelans used to win them."
+    },
+    {
+      "timestamp": "31:31",
+      "text": "Okay."
+    },
+    {
+      "timestamp": "31:32",
+      "text": "Steady hand at the tiller of world events, isn't it?"
+    },
+    {
+      "timestamp": "31:34",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "31:34",
+      "text": "Oh my God. Well, I think this is nice, an idea for judging how good your website is."
+    },
+    {
+      "timestamp": "31:38",
+      "text": "I think that's clever. 60% of the points is quite a lot."
+    },
+    {
+      "timestamp": "31:42",
+      "text": "It is. It does suggest that someone who's very low on all of the other metrics could"
+    },
+    {
+      "timestamp": "31:47",
+      "text": "just come through in the final minute. Because they've got an amazing banner advert."
+    },
+    {
+      "timestamp": "31:54",
+      "text": "Well, you don't believe in world peace. You're not going to do anything with the"
+    },
+    {
+      "timestamp": "31:57",
+      "text": "winnings, but your shop facility is so good. That's really funny."
+    },
+    {
+      "timestamp": "32:04",
+      "text": "let's get one more one more okay this one goes out to ben wadsley ben congratulations because"
+    },
+    {
+      "timestamp": "32:12",
+      "text": "your fact is that there is a network of fully furnished fake apartments in the uk whose sole"
+    },
+    {
+      "timestamp": "32:18",
+      "text": "purpose is to get burgled wow trap houses the police have trap houses yes of course you never"
+    },
+    {
+      "timestamp": "32:25",
+      "text": "know when you're breaking into a place and other traps in there like home yeah there is a"
+    },
+    {
+      "timestamp": "32:31",
+      "text": "resourceful eight-year-old who's been left in charge of every single one. He's been given"
+    },
+    {
+      "timestamp": "32:35",
+      "text": "a tarantula and a heavy iron. He will mess you up."
+    },
+    {
+      "timestamp": "32:40",
+      "text": "Interestingly, Donald Trump is very good on crime because he was in Home Alone 2."
+    },
+    {
+      "timestamp": "32:47",
+      "text": "Is the thing that if you go to sort of like just an area of any town in England, which"
+    },
+    {
+      "timestamp": "32:53",
+      "text": "has a load of houses, one of them might be a trap?"
+    },
+    {
+      "timestamp": "32:55",
+      "text": "Yeah."
+    },
+    {
+      "timestamp": "32:56",
+      "text": "Is it?"
+    },
+    {
+      "timestamp": "32:57",
+      "text": "I think that's the idea, and I don't know how many there are. And I don't even know"
+    },
+    {
+      "timestamp": "33:00",
+      "text": "if they're still running it, this was 10 years ago, but I think the idea is that you, you"
+    },
+    {
+      "timestamp": "33:03",
+      "text": "have this network and then you might make it as a leering as possible to a burglar."
+    },
+    {
+      "timestamp": "33:07",
+      "text": "And again, I don't know how you do that, like hang up a picture of a Rolex in the window"
+    },
+    {
+      "timestamp": "33:11",
+      "text": "and say, no neighborhood watch in this area. Don't be aware of the dog. We don't have"
+    },
+    {
+      "timestamp": "33:16",
+      "text": "one. All of that. And then he should leave the door slightly on the latch, the key in"
+    },
+    {
+      "timestamp": "33:25",
+      "text": "the door. Leave the key in the door. At a certain point, this is a honey trap for burglars, isn't it?"
+    },
+    {
+      "timestamp": "33:33",
+      "text": "Yeah. Would it be that they would then have cameras and sort of bust them, or is it more"
+    },
+    {
+      "timestamp": "33:39",
+      "text": "interesting to them to watch how they burgle and then just review the tapes afterwards?"
+    },
+    {
+      "timestamp": "33:44",
+      "text": "That's it. It's mostly for feedback purposes. I don't. I think they're trying to catch the"
+    },
+    {
+      "timestamp": "33:47",
+      "text": "back. And I said in the show, the police will often set up a capture house to try and"
+    },
+    {
+      "timestamp": "33:50",
+      "text": "catch one particular burglar which is incredibly funny because you do get like one or two or"
+    },
+    {
+      "timestamp": "33:58",
+      "text": "small groups of people who are causing lots of burglaries in areas don't you yeah so it"
+    },
+    {
+      "timestamp": "34:02",
+      "text": "would make sense to do that yeah if you're looking for naughty Jimmy and you know that"
+    },
+    {
+      "timestamp": "34:05",
+      "text": "he likes fridges that's the least burglable item a man called naughty Jimmy has been"
+    },
+    {
+      "timestamp": "34:12",
+      "text": "seen leaving a premises with another fridge police said they're looking for someone with"
+    },
+    {
+      "timestamp": "34:18",
+      "text": "very bad back. A trail of peace led towards the offender. Oh, God."
+    },
+    {
+      "timestamp": "34:34",
+      "text": "All right, well, listen, we need to wrap up. Thank you to all our new custodians. That is Ben,"
+    },
+    {
+      "timestamp": "34:40",
+      "text": "Karen, Donna, Alex, Lucy, Karen, Jasper, and Kenny. Congratulations. You're also going to"
+    },
+    {
+      "timestamp": "34:46",
+      "text": "to be getting a digital certificate of all of these facts, so please print it out, frame it,"
+    },
+    {
+      "timestamp": "34:51",
+      "text": "put it on your wall, put it in your trap house, put it wherever you like, and if you want to"
+    },
+    {
+      "timestamp": "34:56",
+      "text": "join and get your own fact, as I said before, head to patreon.com slash clubfish. It's the highest"
+    },
+    {
+      "timestamp": "35:02",
+      "text": "tier of our clubfish membership. It's called Friend of the Podcast, and there are lots of"
+    },
+    {
+      "timestamp": "35:07",
+      "text": "other great perks that you can get when you're up that high. Everyone else, if you're not a"
+    },
+    {
+      "timestamp": "35:10",
+      "text": "member of that yet, why not give it a go? You get Excel episodes that James puts together, so"
+    },
+    {
+      "timestamp": "35:16",
+      "text": "whatever the main episode of Phish is, you get a lot more from the recording that the others"
+    },
+    {
+      "timestamp": "35:20",
+      "text": "weren't here on the free version. You get online quizzes that we do every quarter of the year."
+    },
+    {
+      "timestamp": "35:25",
+      "text": "It's so much fun. Do check it out. Otherwise, come back on Friday for a main Phish episode"
+    },
+    {
+      "timestamp": "35:30",
+      "text": "or come back again next Monday and send us your facts. Podcasts at qi.com will read out another"
+    },
+    {
+      "timestamp": "35:35",
+      "text": "bunch. But thanks for now. That's all from me, James, and Andy. We'll see you again. Goodbye."
+    }
+  ],
+  "transcript_text": "[00:02] Stop the podcast! Stop the podcast! Hi everyone, we'd like to let you know that this week we are sponsored by...\n\n[00:08] Us! Our jolly old selves. Yes, we sold out and we decided to advertise Club Fish. Absolutely. This year we are doing our first ever Club Fish sale.\n\n[00:21] You get 20% off and that doesn't mean that you can just get rid of Andy because that would be 25% off the podcast.\n\n[00:29] podcast. We have to keep a foot. What it means is that any of the tears you want to join\n\n[00:35] in Club Fish, whether it's dual citizenship, where you get our amazing Drop as a Line show,\n\n[00:40] whether it is Plenty More Fish, where you get longer episodes of Fish, or whether it is Friends\n\n[00:45] of the Podcast, where you get your own fact to be your very own forever. And there's lots of other\n\n[00:50] merch and other things as well. But whatever you go for, you can get one fifth off. That is right.\n\n[00:55] All you have to do to get that is go to patreon.com\n\n[00:59] Club fish and use the code fish miss at check out. Do you get it? I get it\n\n[01:05] I'm a yeah, I get it\n\n[01:07] One thing that we really want to say is that if you are giving this gift to someone else\n\n[01:11] Then there are weird sort of T's and C's that exist in patreon that we can't get around which means that the best way\n\n[01:17] Kind of to do it is to give your friend the money and then get them to pay for it themselves\n\n[01:22] ourselves, because otherwise there's a little thing where you might not get the merchandise.\n\n[01:26] All the teas and sees are there, we've been as explicit as possible to explain to everyone\n\n[01:30] exactly what happens, because we're not exactly massively thrilled about it ourselves.\n\n[01:34] But yeah, go to patreon.com slash clubfish for more details on our sale and Merry Christmas\n\n[01:42] and Happy New Year apart from the sale only goes to the 21st of December.\n\n[01:46] Get in before then.\n\n[01:47] On with the show.\n\n[01:48] On with the podcast.\n\n[01:49] Hello, and welcome to another episode of Little Fish.\n\n[02:07] This is the bonus Monday show where we put down our favorite facts from the last seven\n\n[02:11] days and we go through all the facts that you, the listener, have sent in to us.\n\n[02:16] We love getting them.\n\n[02:17] Podcast at qi.com if you want to have your fact read out on this show.\n\n[02:21] I'm sitting here today with Andrew Hunter Murray, James Harkin.\n\n[02:24] My name's Dan Schreiber.\n\n[02:26] Let's get into it.\n\n[02:27] Who's got a fact?\n\n[02:28] I got a nice brisk one.\n\n[02:29] I start off.\n\n[02:30] This is from John T. Fuller.\n\n[02:31] Such a good name.\n\n[02:33] Dean. Oh, yeah. Actor. Well, funny, funny thing, Dan, that's what my facts about. I died very\n\n[02:41] young. Okay, we can't. We yes. Car crash. It's okay. And now I'm really gonna cut you\n\n[02:48] off because I actually don't want to give you anything else. Right. John D. Rice, James\n\n[02:52] Dean died at the age of 24. So young in 1955, when he crashed his Porsche 550 Spyder, which\n\n[03:01] Which is a kind of car.\n\n[03:02] Yeah.\n\n[03:03] Stop.\n\n[03:04] Stop.\n\n[03:05] Good clarification.\n\n[03:06] And a whole different image of my head there.\n\n[03:10] I thought he was literally on the back of 550 spiders.\n\n[03:13] Well Porsche, Porsche did release that as an early version of that make, didn't they?\n\n[03:17] They did, yeah.\n\n[03:18] Yeah, but the spider is spelled slightly differently, it's spelled with a Y.\n\n[03:21] That's how you can tell.\n\n[03:23] No one's buying our spider, well how have you spelled it?\n\n[03:28] An I, you idiot.\n\n[03:30] Right, it's a sad story. So I don't know why everyone's funny. It's so funny. Um, James\n\n[03:37] When he crashed his port 550 spider\n\n[03:41] Nicknamed little bastard apparently. Uh-huh. Okay. I didn't know that was that's what I call spiders when I see them in the house as well\n\n[03:48] Well, you can see how the confusion arose\n\n[03:51] but the the interesting thing and I saw I knew that about the\n\n[03:54] James Dean dying in a car accident and I knew about I sort of vaguely knew that there was he was in a sort of\n\n[04:00] cool fast car, of course, but this is the weird thing, he crashed into a Ford Tudor sedan driven\n\n[04:07] by a man named Donald Turnip Speed. Isn't that extraordinary? That is something. It is something\n\n[04:14] also a Ford Tudor sedan. I don't think he was driving an actual member of the 16th century British\n\n[04:21] Royal family. He was, and that was the car that was sold with a big rough, you know, around the\n\n[04:25] edge. I think he never ever talked about it. He did one interview with the police or something\n\n[04:36] in the immediate aftermath saying I just didn't see him. He came out of nowhere and he never\n\n[04:40] spoke about it for the rest of his life. He was very private. Clearly obviously had a big\n\n[04:44] effect on him. Anyway, there you go. That's a sad story with a few amusing parts to it.\n\n[04:49] here's another one this is from Richard Gipps and Richard says I can find no\n\n[04:58] record of your yet having discussed the case of the rector of stiff key being\n\n[05:03] eaten by Freddy the lion in skegness and IMO it would be a good topic for the\n\n[05:09] show okay and we haven't mentioned it that's not ringing any bells at all for\n\n[05:13] me I think it might be stupid I think you're wrong really yeah because I've\n\n[05:17] looked it up because I thought it was Stukey as well. But the truth is that Stukey is the\n\n[05:23] way that it was pronounced 100 years ago. But actually, if you go there now, everyone\n\n[05:28] calls it Stukey. And you might get one or two sort of older residents or more pedantic\n\n[05:33] residents who might still call it Stukey, but really, genuinely, if you go there, everyone\n\n[05:37] calls it Stukey now.\n\n[05:38] Well, I was thinking of what it would have been called in the time of the rector of\n\n[05:42] Stukey, Stukey.\n\n[05:43] Stiffke. For sure at the time that the Reverend Harold Davidson was defrocked in 1932, it would\n\n[05:50] have been known as Stukey. He was known as the prostitute's padre because he would go\n\n[05:55] around Soho at night looking for vulnerable girls who he would try to save from a life\n\n[06:01] on the streets. And it turned out that the church were a bit worried about his activities.\n\n[06:09] And so the Bishop of Norwich hired a private detective to follow him around London to see\n\n[06:14] what he was getting up to.\n\n[06:16] They didn't find any evidence against him, but they decided to find him guilty of immoral\n\n[06:22] conduct anyway.\n\n[06:23] Okay.\n\n[06:24] So there wasn't any evidence that he was carrying on or anything like that?\n\n[06:26] No, there wasn't.\n\n[06:27] How interesting.\n\n[06:28] But they were like, well, this really isn't very becoming activity of a rector.\n\n[06:33] So we're going to do you anyway.\n\n[06:35] So then he goes around and he's like, well, I'm innocent and I've been fired.\n\n[06:39] So this isn't very good. I'm going to try and get my point across. He's quite an eccentric\n\n[06:43] guy, this this rector. And so as part of his attempts to clear his name, he became a seaside\n\n[06:49] performer and it's a it's a classic move. It's a move as old as time.\n\n[06:57] The interesting thing is normally these days you get performers who are doing terrible things\n\n[07:01] And then they decide to become religious.\n\n[07:03] Yes.\n\n[07:04] Oh, yes.\n\n[07:05] It's the exact opposite.\n\n[07:12] Wow.\n\n[07:13] We'll gloss over that.\n\n[07:14] But the yeah, basically he went to Blackpool and Skegness and\n\n[07:19] started doing tricks and things like he pretended to be roasted\n\n[07:22] on the spit by the devil.\n\n[07:25] That is a cool act.\n\n[07:26] That's a cool end of the pier show.\n\n[07:28] Yeah, I can't see that.\n\n[07:29] And then one thing he did was he pretended to be Daniel from the Bible, who I don't know\n\n[07:33] if you remember, he went into a lion's den and managed to talk the lion around.\n\n[07:38] But unfortunately, Reverend Harold was unable to talk the lion around, especially after he\n\n[07:44] accidentally stood on the tail of one of them and was badly mauled.\n\n[07:48] Oh no.\n\n[07:49] And he sadly died two days later.\n\n[07:51] Oh dear.\n\n[07:52] So again, this is a bit of a sad story, but there are amusing parts to it.\n\n[07:56] Absolutely.\n\n[07:57] So many amusing moments.\n\n[07:58] Yeah.\n\n[07:59] So he was trying to clear his name while he was doing his act.\n\n[08:02] You say it was like when he was on the spit, any time he was back around facing the audience,\n\n[08:06] would he quickly say,\n\n[08:07] I'm totally innocent, nothing going on.\n\n[08:09] Oh yeah, then why are you being roasted by the devil on a spit?\n\n[08:14] I think it was just any publicity is good publicity for his point.\n\n[08:18] Yes.\n\n[08:19] Yes.\n\n[08:20] Yes.\n\n[08:21] Right.\n\n[08:22] Goodness me.\n\n[08:23] Dan, you better have a story which is fundamentally sad, but which we can try and make amusing\n\n[08:28] along the way.\n\n[08:29] try and find. While we're talking about someone being mauled and eaten by an animal, I'm going\n\n[08:34] to bring it to someone being mauled and eaten by a plant.\n\n[08:38] Oh!\n\n[08:39] Yeah, this is from Henry Biggs. And this is just a great bit of trivia about a very much\n\n[08:43] loved film. It's the 1986 film Little Shop of Horrors. Which I've never seen, but it's\n\n[08:48] meant to be amazing.\n\n[08:49] It's really great. I saw it a long, long time ago, so I've got vague memories of it.\n\n[08:53] But it's a giant sort of Venus flytrap-like plant that keeps growing and it has influence\n\n[08:59] and it's it's a sentient plant basically. This is why I gave down this fact. And it sings songs.\n\n[09:08] Steve Martin was in it, Rick Moranis was in it, Miriam Margulies, a lot of big big names are in it.\n\n[09:15] And yeah, apparently by the time, because there's many stages of this man eating plant\n\n[09:19] throughout the movie, but when it gets to its largest puppet stage, the puppeteers couldn't move\n\n[09:24] it quick enough to go with the song it was meant to be singing. So when you see the film of that,\n\n[09:29] they had to shoot it at half speed, which meant all the actors in it had to slow down\n\n[09:34] at lip sync. So they had to act at half speed in order for it to work. And then it was made\n\n[09:40] speedy up again. Which is very interesting because that this is a bit of behind the scenes.\n\n[09:46] Can I say this? Can I give this away? That's how it depends what it is. Well,\n\n[09:49] that's how we record this podcast. Oh, yeah.\n\n[09:52] And it's to give ourselves time to think of jokes.\n\n[09:58] Yeah.\n\n[09:59] Yeah.\n\n[10:00] But now that you know that, imagine how long the gaps are after Andy tells us a joke.\n\n[10:03] They sound short.\n\n[10:05] Yeah, some great, some great extra facts about this thing, which is they, they needed a lot\n\n[10:12] of old looking trash cans.\n\n[10:13] So the prop designer bought a bunch of new ones and went around the streets of the city\n\n[10:17] that they were filming in.\n\n[10:19] And if she saw that someone had left an old, dirty trash can outside, she would barter\n\n[10:23] with them to trade a new trash can to steal theirs.\n\n[10:25] So it's all genuine old trash cans that were collected.\n\n[10:28] That's a really good idea.\n\n[10:29] Yeah.\n\n[10:30] And it's the first movie that ever got nominated for an original song that had profanity in\n\n[10:34] it.\n\n[10:35] So it was called Mean Green Mother from Out of Space was the song, and it was performed\n\n[10:38] by Levi Stubbs from Friend of the Podcast, The Four Tops, who we spoke about not too\n\n[10:43] long ago.\n\n[10:44] Yes.\n\n[10:45] Yeah.\n\n[10:46] And then there's an actor in it called Vincent Gardenia, who believes he was only picked\n\n[10:48] because his name sounded planty.\n\n[10:50] Very good.\n\n[10:51] Here's one.\n\n[10:52] This comes in from Tim Ryan of Windsor, Ontario.\n\n[10:56] There's a neighborhood in Windsor, Ontario, which is called Old Sandwich Town.\n\n[11:01] Okay.\n\n[11:01] Named for the Earl of Sandwich.\n\n[11:03] And the area used to include Sandwich East, Sandwich South, and Sandwich West.\n\n[11:08] I am a graduate of Sandwich Secondary School, and my dad was one of the\n\n[11:12] last Sandwich West police officers.\n\n[11:16] The town was renamed.\n\n[11:17] It's good, isn't it?\n\n[11:18] That's really good.\n\n[11:19] There's a place called Sandwich in England in Kent, right?\n\n[11:21] Yeah, there is.\n\n[11:22] Yes, I think it's-\n\n[11:23] There's a famous golf course.\n\n[11:25] It's one of the, I think it might be one of the sink ports.\n\n[11:27] I think you might be right.\n\n[11:28] Well, and there's a famous sign which I have passed from time to time because I live in\n\n[11:31] Kent, which is you have a town that's called Ham, and then you have a town that's called\n\n[11:35] Sandwich, and it's on one sign, Ham that way, Sandwich, that sort of thing.\n\n[11:38] Anyway, so I just think this is a cool idea.\n\n[11:41] And I had a bit of a look at Old Sandwich Town, and it's home to something called the\n\n[11:45] Duff Baby House.\n\n[11:46] As in Up the Duff.\n\n[11:47] I've seen Duff thea.\n\n[11:49] Well, it's named it's built by Alexander Duff and it was owned by James Baby.\n\n[11:53] So it's called the Duff.\n\n[11:54] But it's just an old house that they have.\n\n[11:56] And there's a museum there, I think.\n\n[11:58] But what a name, James Baby.\n\n[12:00] Yes, good.\n\n[12:03] I got on a rabbit hole.\n\n[12:05] Mr. Baby never sounds serious in any such.\n\n[12:08] Mr. Baby.\n\n[12:10] Please.\n\n[12:12] He was a very senior and eminent judge.\n\n[12:14] It's Judge Baby.\n\n[12:18] I think now we've said about different movies before, I think, because you have, what do\n\n[12:23] you have?\n\n[12:24] Boss Baby.\n\n[12:25] Boss Baby.\n\n[12:26] I think Judge Baby.\n\n[12:27] Alec Baldwin would be a shoo-in for Judge Baby as well.\n\n[12:30] Oh my goodness, that's a cute premise.\n\n[12:34] And I got so fascinated, like, how on earth can you end up being called James Baby?\n\n[12:38] Yeah.\n\n[12:39] And it turns out this guy was cool.\n\n[12:41] He was born because Canada, obviously lots of French influence.\n\n[12:45] He was born Jacques Borbe, it's spelt baby but with an accent over the A, Jacques Borbe.\n\n[12:54] And then I think his family anglicized and so he became James Baby.\n\n[13:00] Imagine if all the songs with the word baby and we're all actually about him.\n\n[13:06] Oh baby, oh bobby, bobby, yeah, hit me bobby one more time, Santa bobby, yeah it's a great\n\n[13:17] name, it's a great name baby, so thank you Tim for the fact, I love you bobby, okay here\n\n[13:25] is one from Fraser Baverstock and Fraser says my fact brackets courtesy of my good friend\n\n[13:33] Seiko, or Seiko, S-E-K-O, don't know who that is because there's no other context about Seiko.\n\n[13:41] But Fraser says, the sand tiger shark is notable for being neither a sand shark nor a tiger\n\n[13:47] shark.\n\n[13:50] Fraser says it's probably one of the worst named creatures on the planet.\n\n[13:54] And it gets-\n\n[13:55] Is it a shark?\n\n[13:56] Yeah.\n\n[13:57] Well, it is.\n\n[13:58] Okay.\n\n[13:59] But it gets worse.\n\n[14:00] common names are the grey nurse shark, but it's actually yellowish-beige in colour, and\n\n[14:05] it's also not a nurse shark. It's sometimes called a blue nurse sand tiger, but it's not\n\n[14:12] a sand shark or a tiger shark or a nurse shark or is blue, and sometimes it's called a spotted\n\n[14:19] ragged tooth shark. That one's actually quite true, but not very nice. The shark says Fraser.\n\n[14:26] And even the Latin name is Carcharius torus, and torus means bull, but it isn't closely\n\n[14:34] related to bull sharks either.\n\n[14:38] And Fraser said the confusingly named wonder is critically endangered and there's a real\n\n[14:42] risk it could go extinct before we settle on an unambiguous name for it.\n\n[14:47] Oh my god.\n\n[14:48] So there you go.\n\n[14:49] I wonder if it's going extinct because every time they go to look for it, they go, what\n\n[14:52] are we looking for?\n\n[14:53] It's the tiger bull shark.\n\n[14:55] Yeah, yeah. Look for a blue tiger shark. Well, that's not it.\n\n[15:02] Wonderful.\n\n[15:03] I've got one here from Woody, and I'm going to pivot into the one that comes after. So just\n\n[15:07] very quickly, Woody has said that the Attenborough Nature Reserve in Nottinghamshire\n\n[15:12] was opened by David Attenborough, and it is named after the village of Attenborough,\n\n[15:17] which is right next to it. Nothing to do with David Attenborough.\n\n[15:20] That's one for the second book.\n\n[15:21] Yeah, he does say dubious follow-up, David's family is from Nottinghamshire, so it's only fair to assume he was named after the area.\n\n[15:28] OK.\n\n[15:29] But this is from Nils Lindhult, who says, this is fascinating, a scientist called Brent Seals is reading burnt scrolls that are more than 2000 years old without opening them.\n\n[15:40] And these were in the news, they're carbonized when Mount Vesuvius erupted in 79 AD, and they are so fragile that to physically open them would destroy them.\n\n[15:48] So instead, Seals and his team are using x-ray CT scans and AI to virtually unwrap the scroll so they can detect the ink inside.\n\n[15:56] Now, our friend here Nils is Swedish Norwegian.\n\n[15:59] He said I found his name somewhat amusing because Brent means burned in Norwegian, while Seals sounds like Seals.\n\n[16:07] It sounds the most exactly the same.\n\n[16:09] Oh my god, but now you say it.\n\n[16:12] Seals, Seals, do sound the same.\n\n[16:14] Yeah.\n\n[16:15] good we agree okay so he is in a way burnt seals reading burnt seals love it\n\n[16:27] yeah absolutely love it you're talking about seals as in seals that hold\n\n[16:30] scrolls together no he's talking about the marine mammals and they were\n\n[16:34] actually the load of those in Vesuvius the circus was in town oh my god what\n\n[16:37] Seals.\n\n[16:38] Yeah.\n\n[16:39] Sounds like Seals.\n\n[16:40] It does actually.\n\n[16:41] It doesn't pay.\n\n[16:42] And Seals.\n\n[16:43] And Seals.\n\n[16:44] Stop the podcast.\n\n[16:51] Stop the podcast.\n\n[16:52] Hi everyone.\n\n[16:53] We'd like to let you know that this week we are sponsored by us.\n\n[16:58] Our jolly old selves.\n\n[17:00] Yes.\n\n[17:01] We sold out and we decided to advertise Club Fish.\n\n[17:05] Absolutely.\n\n[17:06] This year we are doing our first ever Club Fish sale.\n\n[17:10] get 20% off and that doesn't mean that you can just get rid of Andy because that would be 25%\n\n[17:16] off the podcast. We have to keep a foot. What it means is that any of the tiers you want to join\n\n[17:24] in club fish whether it's dual citizenship where you get our amazing droppers align show whether\n\n[17:28] it is plenty more fish where you get longer episodes of fish or whether it is friends of\n\n[17:33] the podcast where you get your own fact to be your very own forever and there's lots of other\n\n[17:38] of the merch and other things as well,\n\n[17:40] but whatever you go for, you can get one fifth off.\n\n[17:43] That is right.\n\n[17:43] All you have to do to get that is go to patreon.com\n\n[17:47] slash clubfish and use the code fishmus at checkout.\n\n[17:52] Do you get it?\n\n[17:53] I get it.\n\n[17:54] I get it.\n\n[17:55] One thing that we really want to say is that\n\n[17:57] if you are giving this gift to someone else,\n\n[17:59] then there are weird sort of T's and C's\n\n[18:02] that exist in Patreon that we can't get around,\n\n[18:04] which means that the best way kind of to do it\n\n[18:06] is to give your friend the money\n\n[18:09] and then get them to pay for it themselves\n\n[18:11] because otherwise there's a little thing\n\n[18:12] where you might not get the merchandise.\n\n[18:14] All the T's and C's are there.\n\n[18:15] We've been explicit as possible\n\n[18:17] to explain to everyone exactly what happens\n\n[18:19] because we're not exactly massively thrilled\n\n[18:21] about it ourselves.\n\n[18:22] But yeah, go to patreon.com slash clubfish\n\n[18:25] for more details on our sale.\n\n[18:28] And Merry Christmas.\n\n[18:30] And Happy New Year.\n\n[18:31] Apart from the sale only goes to the 21st of December.\n\n[18:34] Get in before then.\n\n[18:35] On with the show.\n\n[18:36] the podcast. I've got one more. This is from Erin from Essex. Oh yeah. And Erin's fact is just,\n\n[18:48] it's a bit of nominative determinism but she phrases it so nicely that I thought I'd share it.\n\n[18:53] One of the best inventors in the world at the moment, and we're in horse world. Equestrianism.\n\n[18:59] Equestrianism is a woman named Roz Cantor. Oh yeah. And her horse is called Lordships Gruffalo\n\n[19:06] and she's won the badminton horse trials confusingly named again I would say\n\n[19:10] because none of the horses play although if we do horse polo horse badminton\n\n[19:17] doesn't feel far off a sport giant net multiple horses on either side hind legs\n\n[19:22] no you've got a human on the horse oh sorry sorry yeah yeah I thought we was\n\n[19:27] trapping badminton brackets to the horses forelegs because I thought you\n\n[19:32] hitting the horse over instead of the shuttlecock. So we all had different ways of imagining this.\n\n[19:37] This is confusing, you're right. Anyway, she's won the badminton horse trials three times\n\n[19:43] in the last four years, and it's apparently an enormous achievement to make it round the\n\n[19:48] course at all. Oh yeah, it is. I didn't know that. In 2026, her wind set a course record,\n\n[19:53] and Roscanta did so only 16 weeks after giving birth. Wow. And Erin finishes by saying,\n\n[20:00] still, I'd rather ride a massive horse at a flat-out gallop towards a solid five-foot fence than have\n\n[20:05] to present with Dan, Andy and James 16 weeks after having a baby. Oh, so who was this by?\n\n[20:12] They're in from Essex. Oh, okay. Hope Hannah is holding up okay. Anna had a bit longer off.\n\n[20:17] Yeah. Not off, not off, not off. Anna's maternity leave was a bit longer than 16 weeks\n\n[20:24] of her holidays.\n\n[20:27] No, no, no, no.\n\n[20:30] Well let's get Andy out of this quickly by heading to the greatest moment of this show\n\n[20:36] where we get to go through our 12-year archive of headlines and pick out a bunch for custodianship\n\n[20:42] for people who belong to our secret club Clubfish, which is on Patreon.\n\n[20:46] If you want to join that, patreon.com slash clubfish.\n\n[20:49] And so we've got eight new custodians to give facts out to who would like to go first.\n\n[20:53] I will go first, if I may, this fact is now under the custodianship of Kenny Gabriel's.\n\n[21:01] And Kenny, your fact is that the first ever wristwatch doubled up as a thermometer.\n\n[21:06] But you did have to stick it up your bum, unfortunately it was a ritual thermometer.\n\n[21:12] That is the old joke about the doctor who's lost his wristwatch.\n\n[21:17] I think back in the day they tried to make wristwatches, even like we're talking like\n\n[21:21] 1940s here, in the 50s, do things like tell you if it looked like you were going to have a heart\n\n[21:27] attack. Like there was always these little methods whereby they were trying to...\n\n[21:31] Zeppo Marx of the Marx Brothers invented a wristwatch that supposedly was designed for that.\n\n[21:37] Really? And so temperature feels like quite an easy one to do.\n\n[21:41] It's on your wrist and it's so close to your pulse.\n\n[21:43] Your pulse is close there, isn't it?\n\n[21:45] Yeah, exactly.\n\n[21:46] Your pulse is all the way through you, but you can feel it in your wrist.\n\n[21:48] Here's another one that goes out to Jesper Halmerchute, and I apologize Jesper for pronouncing\n\n[21:56] your name slightly wrong, as I'm sure I've done, if not very wrong, but your fact nonetheless\n\n[22:01] is that heart surgeons now perform surgery while wearing 3D glasses.\n\n[22:07] Really?\n\n[22:08] Pretty cool, because they're watching Avatar 3 at the same time, because they can't concentrate\n\n[22:14] and they've done surgery before.\n\n[22:15] It's all robots now doing it.\n\n[22:17] Interesting.\n\n[22:18] probably a fight that was done in the era of 3D movies and avatars and all that kind\n\n[22:24] of stuff, which has kind of gone by the by a little bit now.\n\n[22:28] Every time 3D movies come up, almost everyone forms a wordless compact to kill this technology\n\n[22:33] again.\n\n[22:34] Every time it comes back, we will kill it again.\n\n[22:36] It does keep coming back, but it comes back in moments of stagnant technology with films.\n\n[22:40] That's apparently what it does.\n\n[22:41] It has its moment, disappears and comes back.\n\n[22:44] I remember talking to my friend who is a surgeon, brain surgeon, but he said, yeah, we use 3D\n\n[22:49] glasses as well.\n\n[22:50] Interesting.\n\n[22:51] Brain surgery.\n\n[22:52] So yeah, it is.\n\n[22:53] Oh, this was your fake down.\n\n[22:54] Apparently the idea is that lots of heart surgery, you have a camera anyway, or you're\n\n[22:56] inside with a camera and you need to wear 3D glasses just to get better perception\n\n[22:59] of what...\n\n[23:00] I see.\n\n[23:01] Your depth perception of how close...\n\n[23:02] So it's like, it is a camera that's doing and you're looking at a screen because otherwise\n\n[23:07] the person you're doing surgery on is 3D anyway, so you wouldn't necessarily need\n\n[23:10] the glasses.\n\n[23:11] No, that's...\n\n[23:12] So it chops someone's leg off.\n\n[23:13] Exactly.\n\n[23:14] Yeah, exactly.\n\n[23:15] Oddly, they've gone into two dimensions and then they have to go back into three.\n\n[23:19] Yeah.\n\n[23:20] That's mad.\n\n[23:21] Isn't that nuts?\n\n[23:22] Yeah.\n\n[23:23] It is wild.\n\n[23:24] Clever sausages.\n\n[23:25] And I think they use just the standard 3D glasses that you would get at the cinema.\n\n[23:29] They're not like specially made.\n\n[23:30] They're like Jurassic Park themed little cardboard jobbies.\n\n[23:32] Yes, exactly.\n\n[23:33] Minions.\n\n[23:34] That's incredible.\n\n[23:35] Your doctor comes in wearing minion glasses.\n\n[23:37] Hello!\n\n[23:38] They pull out of your spleen and put it in a popcorn bucket.\n\n[23:43] Okay, here is one more. This one is under the custodianship now of Karen Venkabach. And\n\n[23:51] Karen, your fact is that one day we may all be drinking pigeon milk.\n\n[23:57] Mmm, roll up that day. It's been years. I've been waiting, eagerly.\n\n[24:01] SC, it says in our thing. It says Steve Colgan.\n\n[24:04] Yeah.\n\n[24:05] Steve Colgan, who has a new book out, by the way.\n\n[24:07] He does.\n\n[24:08] He does.\n\n[24:09] About British folklore.\n\n[24:10] Yeah, it looks really good.\n\n[24:12] So, if you don't know who Steve is, then definitely Google his name.\n\n[24:15] He worked for QI for many years, and yet he thought that we would all be drinking pigeon\n\n[24:21] milk in the future.\n\n[24:22] So he's bullshit, forget the milk.\n\n[24:25] The fact remains true that one day we may all be drinking pigeon milk.\n\n[24:29] He doesn't specify what year, it could be the year 5000.\n\n[24:31] There might be more pigeons than cows out there, I wouldn't like to call it, and now\n\n[24:35] you'll get less milk per pigeon.\n\n[24:37] But if you strap enough pigeons together, much like the Porsche 550 Spiders, imagine pulling\n\n[24:46] up in your Spidermobile to the pigeon milk parlor, a better future than we could have\n\n[24:50] had.\n\n[24:51] I think that pigeon milk contains more of certain nutrients, doesn't it?\n\n[24:55] I bet it does.\n\n[24:56] But also, I don't think it's milk per se.\n\n[24:59] I think it's very milky, but they're not mammals.\n\n[25:03] So I think it's a different thing to mammalian milk.\n\n[25:08] Yes, in fact it's regurgitated from their crop, which is a little pouch.\n\n[25:17] In fairness, is that any more weird than pulling on the teat of a cow?\n\n[25:21] Do you know what yes it is?\n\n[25:27] But is it just culture that's making you think that way?\n\n[25:29] Yes, I think it is culture.\n\n[25:31] B vomit, we eat B vomit on our toast without a second thought.\n\n[25:34] Yeah, okay.\n\n[25:36] So what's wrong with pigeon vomit?\n\n[25:37] What's wrong with pigeon vomit?\n\n[25:38] Maybe we can accelerate it one day being available.\n\n[25:41] If everyone listening to this right now, next time you go into Starbucks and they say,\n\n[25:44] what kind of milk?\n\n[25:45] Oak.\n\n[25:45] Oak?\n\n[25:46] Oak.\n\n[25:47] Sorry.\n\n[25:49] You don't drink oak?\n\n[25:51] Do you know what?\n\n[25:52] Margate has changed you.\n\n[25:56] Just ask for pigeon next time you're in Starbucks,\n\n[25:58] and let's see if they suddenly bring it in.\n\n[26:00] I think that's a really good idea. All right, let me read one here. This is for Lucy Moore.\n\n[26:05] Your fact is now books used to be stacked with their spines facing inwards. Yes, that's good.\n\n[26:12] Oh, it's terrible. Oh, I mean, it's a good fact. Great fact. Stupid idea. Horrible situation.\n\n[26:17] Oh, but is it just culture change that's made you think that that's a bad idea?\n\n[26:21] No, I think practically it's a terrible idea, because how would you know what was in the\n\n[26:25] books? You don't. And also, this is a thing that I don't know if I said it at the time\n\n[26:29] when we recorded this, I feel like it was a few years later, this became a trend. A lot of people,\n\n[26:33] when they were posting what their houses and rooms looked like on Instagram, there's a whole\n\n[26:37] thing of just having your books facing inward. There's a whole thing of colour coding your\n\n[26:41] bookshelves now, so that they all sit with the same oranges and blues and so on.\n\n[26:45] I don't mind that.\n\n[26:46] No, that's fair enough. I do.\n\n[26:47] But as long as you, I think as long as you don't, as long as you know where your books are,\n\n[26:52] I think you should do what you like with them.\n\n[26:53] You do whatever you want, absolutely.\n\n[26:55] But don't expect that to come round and compliment them.\n\n[26:58] And just walk around clapping your brilliant colour codes.\n\n[27:02] Oh, very nice.\n\n[27:03] Oh, spine inwards.\n\n[27:04] Oh, it's bullshit.\n\n[27:07] Come on.\n\n[27:08] I saw a picture of someone who had colour-coded bucks,\n\n[27:13] and for Christmas, they had shaped the colour coding,\n\n[27:16] so all the green ones were in the shape of a Christmas tree.\n\n[27:20] Dan, we'll see a few of you on that.\n\n[27:22] Three years in jail.\n\n[27:23] Wow!\n\n[27:24] You're such a relaxed guy, you're a bit of an old book fascist, eh?\n\n[27:29] Book fascist?\n\n[27:30] Or just someone with taste?\n\n[27:32] No, I have seen that, that looks cool.\n\n[27:34] I can imagine in Dan's fascist world where Dan is the fascist leader of Britain, instead\n\n[27:40] of having book burnings, they would just have book turnings.\n\n[27:46] I think I would really stick out as the fascist get-together, as someone who shouldn't really\n\n[27:50] be there.\n\n[27:51] Kim Jong Un, Putin, the Ayatollah, yeah, yeah.\n\n[27:56] What have you got going on, Dan?\n\n[27:57] Oh man, this guy did a tree shape with his bookshelf.\n\n[28:01] Anyway, we're going to have like some oak milk.\n\n[28:07] This one goes out to Alex Smick, a great name.\n\n[28:12] The fact is, in 2015, the Egyptian government\n\n[28:15] accidentally sent an internal memo\n\n[28:17] on how to crush the press to the press.\n\n[28:21] Brilliant.\n\n[28:22] Probably it's that thing where you accidentally send the text to the person the text is about,\n\n[28:27] which we've all done.\n\n[28:28] Oh yeah.\n\n[28:29] It's so embarrassing when it happens.\n\n[28:30] I think the trick is not to say anything bad in the texts or emails.\n\n[28:34] Just be nice to everyone all the time and it doesn't matter who you send them to.\n\n[28:38] I know, but that would be me cutting off one of my main gifts, which is thinking and saying\n\n[28:42] cruel and hurtful things.\n\n[28:44] It is a gift.\n\n[28:50] What would you say are your main attributes you can bring to this job?\n\n[28:54] Oh well, you won't know about them, but I'm going to be immensely hurtful about you and\n\n[28:59] the company once.\n\n[29:01] You might accidentally read one of them, or you'll read them at the tribunal, no doubt.\n\n[29:06] Okay, here is one more.\n\n[29:07] This one is now under the custodianship of Donna Bruma.\n\n[29:11] And Donna, your fact is that the way to defeat the British Royal Navy's most advanced\n\n[29:16] destroyer is to put it in warm water it's made out of bath bombs oh my god i had my first bath bomb\n\n[29:26] the other day your first bath bomb yeah really uh it was a pretty cool one it was called james bomb\n\n[29:32] and it was black and white and i had a little tie on the front really looked like a kind of super\n\n[29:37] cool like underlying misogynist yeah that's what they told the does yeah yeah i thought they were\n\n[29:46] I've only seen them for kids, but are they for adults as well?\n\n[29:48] I guess I are.\n\n[29:49] Those are for rabbits as well?\n\n[29:50] For sure.\n\n[29:50] Yeah, right, cool.\n\n[29:51] Now I've only used them for the kids, so I didn't...\n\n[29:53] I can see what all the fuss was about.\n\n[29:54] I'm sorry if that makes me sound old-fashioned.\n\n[29:56] It feels grotty to me when I see it going all through.\n\n[29:59] It feels like chemicals when I see a bath bomb go off in the...\n\n[30:01] Here we are.\n\n[30:03] But I didn't...\n\n[30:03] It was a bit like, you know, when you get a fruity tea or a herbal tea,\n\n[30:07] and it smells incredible, but it tastes a bit more muted.\n\n[30:10] You shouldn't have been tasting your bath water.\n\n[30:12] That's a bit weird.\n\n[30:13] Well, I had to sample it before I bottle it for the cameo fans.\n\n[30:20] I'm a bit extreme for cameo, but I'm not extreme enough for any fans, so I found a happy medium.\n\n[30:25] Amazing.\n\n[30:26] Let's do another one.\n\n[30:27] This is for Karen Wong.\n\n[30:28] Karen, your fact is, in 1998, Singapore held a beauty contest where 60% of the judging\n\n[30:34] marks were for how good the contestants' website was.\n\n[30:38] Brilliant.\n\n[30:39] I mean, this is 1998, but we still have beauty contests, don't we?\n\n[30:43] I never looked into well, we we know that there's ones for animals like camels and stuff like that\n\n[30:50] I think I think this world and stuff is still going on those haven't been cancelled yet for\n\n[30:54] Sexism think the camel ones. No, no, but I think a miss world is still going. I think it is\n\n[30:58] Yeah, I think there was a bit of controversy in the news a while back because one of the the guy running it was\n\n[31:05] Was was calling them all stupid and like really hounding them and they all walked out\n\n[31:08] Right. Was it Donald Trump? It would very well have been, but it wasn't in this case.\n\n[31:13] I think he said this year, like they said, how are you doing in Venezuela? Because they ousted\n\n[31:18] Maduro or whatever it was. And he said, oh, well, I'm really, I know a lot about Venezuela,\n\n[31:24] because I used to run the beauty contest and a lot of Venezuelans used to win them.\n\n[31:31] Okay.\n\n[31:32] Steady hand at the tiller of world events, isn't it?\n\n[31:34] Yeah.\n\n[31:34] Oh my God. Well, I think this is nice, an idea for judging how good your website is.\n\n[31:38] I think that's clever. 60% of the points is quite a lot.\n\n[31:42] It is. It does suggest that someone who's very low on all of the other metrics could\n\n[31:47] just come through in the final minute. Because they've got an amazing banner advert.\n\n[31:54] Well, you don't believe in world peace. You're not going to do anything with the\n\n[31:57] winnings, but your shop facility is so good. That's really funny.\n\n[32:04] let's get one more one more okay this one goes out to ben wadsley ben congratulations because\n\n[32:12] your fact is that there is a network of fully furnished fake apartments in the uk whose sole\n\n[32:18] purpose is to get burgled wow trap houses the police have trap houses yes of course you never\n\n[32:25] know when you're breaking into a place and other traps in there like home yeah there is a\n\n[32:31] resourceful eight-year-old who's been left in charge of every single one. He's been given\n\n[32:35] a tarantula and a heavy iron. He will mess you up.\n\n[32:40] Interestingly, Donald Trump is very good on crime because he was in Home Alone 2.\n\n[32:47] Is the thing that if you go to sort of like just an area of any town in England, which\n\n[32:53] has a load of houses, one of them might be a trap?\n\n[32:55] Yeah.\n\n[32:56] Is it?\n\n[32:57] I think that's the idea, and I don't know how many there are. And I don't even know\n\n[33:00] if they're still running it, this was 10 years ago, but I think the idea is that you, you\n\n[33:03] have this network and then you might make it as a leering as possible to a burglar.\n\n[33:07] And again, I don't know how you do that, like hang up a picture of a Rolex in the window\n\n[33:11] and say, no neighborhood watch in this area. Don't be aware of the dog. We don't have\n\n[33:16] one. All of that. And then he should leave the door slightly on the latch, the key in\n\n[33:25] the door. Leave the key in the door. At a certain point, this is a honey trap for burglars, isn't it?\n\n[33:33] Yeah. Would it be that they would then have cameras and sort of bust them, or is it more\n\n[33:39] interesting to them to watch how they burgle and then just review the tapes afterwards?\n\n[33:44] That's it. It's mostly for feedback purposes. I don't. I think they're trying to catch the\n\n[33:47] back. And I said in the show, the police will often set up a capture house to try and\n\n[33:50] catch one particular burglar which is incredibly funny because you do get like one or two or\n\n[33:58] small groups of people who are causing lots of burglaries in areas don't you yeah so it\n\n[34:02] would make sense to do that yeah if you're looking for naughty Jimmy and you know that\n\n[34:05] he likes fridges that's the least burglable item a man called naughty Jimmy has been\n\n[34:12] seen leaving a premises with another fridge police said they're looking for someone with\n\n[34:18] very bad back. A trail of peace led towards the offender. Oh, God.\n\n[34:34] All right, well, listen, we need to wrap up. Thank you to all our new custodians. That is Ben,\n\n[34:40] Karen, Donna, Alex, Lucy, Karen, Jasper, and Kenny. Congratulations. You're also going to\n\n[34:46] to be getting a digital certificate of all of these facts, so please print it out, frame it,\n\n[34:51] put it on your wall, put it in your trap house, put it wherever you like, and if you want to\n\n[34:56] join and get your own fact, as I said before, head to patreon.com slash clubfish. It's the highest\n\n[35:02] tier of our clubfish membership. It's called Friend of the Podcast, and there are lots of\n\n[35:07] other great perks that you can get when you're up that high. Everyone else, if you're not a\n\n[35:10] member of that yet, why not give it a go? You get Excel episodes that James puts together, so\n\n[35:16] whatever the main episode of Phish is, you get a lot more from the recording that the others\n\n[35:20] weren't here on the free version. You get online quizzes that we do every quarter of the year.\n\n[35:25] It's so much fun. Do check it out. Otherwise, come back on Friday for a main Phish episode\n\n[35:30] or come back again next Monday and send us your facts. Podcasts at qi.com will read out another\n\n[35:35] bunch. But thanks for now. That's all from me, James, and Andy. We'll see you again. Goodbye."
+}
