@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-15T12:34:41.595776+00:00",
+  "generated_at": "2026-12-21T23:09:51.861146+00:00",
   "transcript_source_url": "https://podscripts.co/podcasts/no-such-thing-as-a-fish",
   "podcast_feed_url": "https://audioboom.com/channels/2399216.rss",
   "latest_transcript": {
-    "title": "No Such Thing As A Fish - Little Fish: Naughty Jimmy",
-    "date": "December 13, 2026",
-    "date_iso": "2026-12-13",
-    "url": "https://audioboom.com/posts/8992309",
-    "slug": "little-fish-naughty-jimmy"
+    "title": "No Such Thing As A Fish - Little Fish: The Skittles-Packet-Eating Anna",
+    "date": "December 20, 2026",
+    "date_iso": "2026-12-20",
+    "url": "https://audioboom.com/posts/8993471",
+    "slug": "little-fish-the-skittles-packet-eating-anna"
   },
   "latest_podcast_episode": {
-    "title": "Little Fish: Naughty Jimmy",
-    "published_at": "2026-12-13T23:59:00+00:00",
-    "published_date": "2026-12-13",
-    "url": "https://audioboom.com/posts/8992309",
-    "audio_url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8992309.mp3?modified=1797204680&sid=2399216&source=rss"
+    "title": "Little Fish: The Skittles-Packet-Eating Anna",
+    "published_at": "2026-12-20T23:59:00+00:00",
+    "published_date": "2026-12-20",
+    "url": "https://audioboom.com/posts/8993471",
+    "audio_url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8993471.mp3?modified=1797357430&sid=2399216&source=rss"
   },
   "is_transcript_source_lagging": false,
   "lag_days": 0,
